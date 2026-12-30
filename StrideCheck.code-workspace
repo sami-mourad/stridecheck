@@ -1,0 +1,892 @@
+{
+  "folders": [
+    {
+      "name": "Source",
+      "path": "."
+    }
+  ],
+  "extensions": {
+    "recommendations": [
+      "ms-python.python",
+      "ms-python.debugpy"
+    ]
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "04  TRAIN    | real M1 teacher and probe on CPU",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/run_m1.py",
+        "args": [
+          "runs/wsl-debug-${input:slot}",
+          "--stage",
+          "teacher"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg"
+        }
+      },
+      {
+        "name": "05  SMOKE    | student, both audits and checks on CPU",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/run_m1.py",
+        "args": [
+          "runs/wsl-debug-${input:slot}",
+          "--stage",
+          "smoke"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg"
+        }
+      },
+      {
+        "name": "12  M2 TRAIN     | four CPU checkpoints",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/run_m2.py",
+        "args": [
+          "runs/progress-${input:slot}/privileged",
+          "--execute"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg"
+        }
+      },
+      {
+        "name": "13  M2 SCORE     | matched native checks",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/score_m2.py",
+        "args": [
+          "--fit",
+          "runs/progress-${input:slot}/privileged/fit",
+          "--output",
+          "runs/progress-${input:slot}/scores"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg"
+        }
+      },
+      {
+        "name": "14  M2 FILM      | matched straight command",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/film.py",
+        "args": [
+          "--teachers",
+          "runs/progress-${input:slot}/privileged/fit/u000002",
+          "runs/progress-${input:slot}/privileged/fit/u000128",
+          "runs/progress-${input:slot}/privileged/fit/u000512",
+          "--output",
+          "runs/progress-${input:slot}/film",
+          "--straight"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg"
+        }
+      },
+      {
+        "name": "15  M3 BLIND     | optional CPU fit",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/run_m2.py",
+        "args": [
+          "runs/progress-${input:slot}/blind",
+          "--blind",
+          "--execute"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg"
+        }
+      },
+      {
+        "name": "16  M3 SCORE     | blind native checks",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/score_m2.py",
+        "args": [
+          "--fit",
+          "runs/progress-${input:slot}/blind/fit",
+          "--output",
+          "runs/progress-${input:slot}/blind-scores"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg"
+        }
+      },
+      {
+        "name": "17  M3 PLOT      | both PPO arms",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/plot_m2.py",
+        "args": [
+          "runs/progress-${input:slot}/scores",
+          "--blind",
+          "runs/progress-${input:slot}/blind-scores",
+          "--output",
+          "runs/progress-${input:slot}/paired"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg"
+        }
+      },
+      {
+        "name": "18  M4 STUDENTS  | four equal-budget fits",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/run_m4.py",
+        "args": [
+          "runs/progress-${input:slot}/privileged/fit/u000512",
+          "runs/progress-${input:slot}/students",
+          "--full"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg"
+        }
+      },
+      {
+        "name": "19  M4 PLOT      | action error and outcomes",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/plot_m4.py",
+        "args": [
+          "runs/progress-${input:slot}/students",
+          "runs/progress-${input:slot}/student-figures"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg"
+        }
+      },
+      {
+        "name": "20  M4 FILM      | teacher and two students",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/film_m4.py",
+        "args": [
+          "runs/progress-${input:slot}/privileged/fit/u000512",
+          "runs/progress-${input:slot}/students",
+          "runs/progress-${input:slot}/student-film"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg"
+        }
+      },
+      {
+        "name": "21  M5 REHEARSE  | development starts only",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/run_m5.py",
+        "args": [
+          "runs/progress-${input:slot}/privileged/fit/u000512",
+          "runs/progress-${input:slot}/stress",
+          "--students",
+          "runs/progress-${input:slot}/students"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg"
+        }
+      },
+      {
+        "name": "22  STEP FILM    | replay fixed trajectory plans",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/plan_steps.py",
+        "args": [
+          "--replay",
+          "results/development/steps",
+          "--output",
+          "runs/progress-${input:slot}/plans"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg"
+        }
+      },
+      {
+        "name": "23  RESEARCH     | run one pilot stage on CPU",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/study.py",
+        "args": [
+          "runs/study-${input:slot}",
+          "${input:researchStage}",
+          "--execute"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg"
+        }
+      },
+      {
+        "name": "24  WALK FEEDBACK | inspect learned gait from demonstrations",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/learn_walk.py",
+        "args": [
+          "runs/feedback-${input:slot}",
+          "--film"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg"
+        }
+      },
+      {
+        "name": "25  M1 RECEIPT   | audit the 04 and 05 pair",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/audit_m1.py",
+        "args": [
+          "runs/wsl-debug-${input:slot}",
+          "--require-current",
+          "--self-test"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg"
+        }
+      },
+      {
+        "name": "26  RESTART FIT  | resume one interrupted pilot teacher",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/study.py",
+        "args": [
+          "runs/study-${input:slot}",
+          "${input:researchArm}",
+          "--execute",
+          "--resume"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg"
+        }
+      },
+      {
+        "name": "27  PHASE FIT  | learn the motion",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/run_phase.py",
+        "args": [
+          "runs/phase-${input:slot}/${input:phaseArm}-s${input:phaseFit}",
+          "--execute",
+          "--arm",
+          "${input:phaseArm}",
+          "--seed",
+          "${input:phaseFit}"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg",
+          "OMP_WAIT_POLICY": "PASSIVE"
+        }
+      },
+      {
+        "name": "28  PHASE SCORE  | paired controls and stress",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/score_phase.py",
+        "args": [
+          "runs/phase-${input:slot}/${input:phaseArm}-s${input:phaseFit}",
+          "runs/phase-${input:slot}/${input:phaseArm}-s${input:phaseFit}-score",
+          "--stress"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg",
+          "OMP_WAIT_POLICY": "PASSIVE"
+        }
+      },
+      {
+        "name": "29  PHASE FILM  | six checkpoints on reset 83",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/film_phase.py",
+        "args": [
+          "runs/phase-${input:slot}/${input:phaseArm}-s${input:phaseFit}",
+          "runs/phase-${input:slot}/${input:phaseArm}-s${input:phaseFit}-score",
+          "runs/phase-${input:slot}/${input:phaseArm}-s${input:phaseFit}-film",
+          "--seed",
+          "83",
+          "--updates",
+          "0",
+          "40",
+          "80",
+          "120",
+          "160",
+          "480"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg",
+          "OMP_WAIT_POLICY": "PASSIVE"
+        }
+      },
+      {
+        "name": "30  PHASE DIFF  | compare with local evidence",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/diff_phase.py",
+        "args": [
+          "${input:phaseArm}-s${input:phaseFit}",
+          "runs/phase-${input:slot}/${input:phaseArm}-s${input:phaseFit}-score"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg",
+          "OMP_WAIT_POLICY": "PASSIVE"
+        }
+      },
+      {
+        "name": "31  DEMO  | forecast on the earlier PPO weights",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/run_delay.py",
+        "args": [
+          "demo",
+          "runs/control-${input:slot}/demo",
+          "--film"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg",
+          "OMP_WAIT_POLICY": "PASSIVE"
+        }
+      },
+      {
+        "name": "32  DELAY FIT  | one policy for 0, 20 and 40 ms",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/run_delay.py",
+        "args": [
+          "fit",
+          "runs/control-${input:slot}/fit",
+          "--execute"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg",
+          "OMP_WAIT_POLICY": "PASSIVE"
+        }
+      },
+      {
+        "name": "33  DELAY SCORE  | reset pairs and ablations",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/run_delay.py",
+        "args": [
+          "score",
+          "runs/control-${input:slot}/fit",
+          "runs/control-${input:slot}/score",
+          "--workers",
+          "1"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg",
+          "OMP_WAIT_POLICY": "PASSIVE"
+        }
+      },
+      {
+        "name": "34  DELAY FILM  | learning with 40 ms delay",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/run_delay.py",
+        "args": [
+          "film",
+          "runs/control-${input:slot}/fit",
+          "runs/control-${input:slot}/score",
+          "runs/control-${input:slot}/film"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg",
+          "OMP_WAIT_POLICY": "PASSIVE"
+        }
+      },
+      {
+        "name": "35  DELAY DIFF  | compare all 565 episodes",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/compare_delay.py",
+        "args": [
+          "native-calibrated-0",
+          "runs/control-${input:slot}/score"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg",
+          "OMP_WAIT_POLICY": "PASSIVE"
+        }
+      },
+      {
+        "name": "36  MJX  | verify fixed physics on CPU",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/check_delay_mjx.py",
+        "args": [
+          "runs/control-${input:slot}/parity"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg",
+          "OMP_WAIT_POLICY": "PASSIVE"
+        }
+      },
+      {
+        "name": "37  MJX FIT  | requires profile 36",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/run_delay.py",
+        "args": [
+          "fit",
+          "runs/control-${input:slot}/mjx",
+          "--backend",
+          "mjx",
+          "--parity",
+          "runs/control-${input:slot}/parity",
+          "--execute"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg",
+          "OMP_WAIT_POLICY": "PASSIVE"
+        }
+      },
+      {
+        "name": "38  M3  | information audit and contrasts",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": true,
+        "program": "${workspaceFolder:Source}/scripts/run_m3.py",
+        "args": [
+          "runs/control-${input:slot}/m3",
+          "--execute"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg",
+          "OMP_WAIT_POLICY": "PASSIVE"
+        }
+      },
+      {
+        "name": "39  RELEASE  | local CPU rehearsal",
+        "type": "debugpy",
+        "request": "launch",
+        "cwd": "${workspaceFolder:Source}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "subProcess": false,
+        "program": "${workspaceFolder:Source}/scripts/release.py",
+        "args": [
+          "runs/control-${input:slot}/rehearsal",
+          "--execute"
+        ],
+        "env": {
+          "PYTHONPATH": "${workspaceFolder:Source}/src",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+          "JAX_PLATFORMS": "cpu",
+          "MKL_NUM_THREADS": "1",
+          "MPLBACKEND": "Agg",
+          "OMP_WAIT_POLICY": "PASSIVE"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "slot",
+        "type": "pickString",
+        "description": "Keep the same slot across stages. Select a fresh slot for a repeat.",
+        "options": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05",
+          "06",
+          "07",
+          "08",
+          "09",
+          "10"
+        ],
+        "default": "01"
+      },
+      {
+        "id": "researchStage",
+        "type": "pickString",
+        "description": "Choose the next research stage in order",
+        "options": [
+          "m0",
+          "m1",
+          "restart",
+          "size",
+          "prior",
+          "walk",
+          "challenge",
+          "walk-stress",
+          "full",
+          "amp",
+          "critic-only",
+          "blind",
+          "access",
+          "students",
+          "stress",
+          "films",
+          "receipt"
+        ],
+        "default": "m0"
+      },
+      {
+        "id": "researchArm",
+        "type": "pickString",
+        "description": "Resume the original interrupted teacher",
+        "options": [
+          "full",
+          "amp",
+          "critic-only",
+          "blind"
+        ],
+        "default": "full"
+      },
+      {
+        "id": "phaseArm",
+        "type": "pickString",
+        "description": "PPO training reward",
+        "options": [
+          "tracking",
+          "task"
+        ],
+        "default": "tracking"
+      },
+      {
+        "id": "phaseFit",
+        "type": "pickString",
+        "description": "Independent training seed",
+        "options": [
+          "0",
+          "1",
+          "2"
+        ],
+        "default": "0"
+      }
+    ]
+  },
+  "settings": {
+    "python.terminal.activateEnvironment": true,
+    "debug.openDebug": "openOnSessionStart",
+    "search.exclude": {
+      "**/runs/**": true
+    },
+    "terminal.integrated.env.linux": {
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "JAX_PLATFORMS": "cpu"
+    }
+  }
+}

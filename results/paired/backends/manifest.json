@@ -1,0 +1,11 @@
+{
+  "protocol": "backend-audit-v1",
+  "sha256": {
+    "training.csv": "df57cec1c695dc9bf4b0534a525592cf691d89c8befb9997cdd0698ef53a2bc0",
+    "longer.json": "ae978774832fa3fa9f569697a1bd3297c9aa79d2e30eb5e9f141b2c5dfcae698",
+    "prefix.json": "cc0d833330e6d4e95c03c57d48276779134573fe524f722e2a582fc9ac694dc3",
+    "solver.json": "7333a1962cbbc0ba42b7a5ed6195e75183e4fbfdef216676a8ab7611f545a997",
+    "parity.json": "ad9bb7a178bed6647f4b9bb124175e793910dc6f7070c0a67a8a126756ac0bb5",
+    "report.json": "200b7f734f42ea1f64f62a0b81ae129d62ebdc73d973627e411f6b05960dbaa8"
+  }
+}

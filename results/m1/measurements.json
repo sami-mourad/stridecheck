@@ -1,0 +1,142 @@
+{
+  "training": {
+    "seed": 0,
+    "steps": 128,
+    "batch": 4,
+    "updates": 2,
+    "horizon": 16,
+    "prior": "disabled",
+    "backend": "cpu",
+    "systems_telemetry": {
+      "batch_size": 4,
+      "horizon": 16,
+      "transitions_per_update": 64,
+      "update_1_wall_s": 59.21309160000237,
+      "cold_updates": [
+        1
+      ],
+      "steady_state_updates": 1,
+      "steady_state_median_update_s": 0.0801659999997355,
+      "steady_state_steps_per_sec": 798.3434373700966,
+      "peak_gpu_memory_mib": null,
+      "gpu_memory_scope": "JAX allocator peak_bytes_in_use on the first device",
+      "checkpoint_save_ms": 7.3818000018945895,
+      "budgets": {
+        "env_steps": 128,
+        "teacher_queries": 0,
+        "student_grad_steps": 0
+      }
+    }
+  },
+  "student": {
+    "budgets": {
+      "env_steps": 128,
+      "teacher_queries": 128,
+      "student_grad_steps": 4
+    },
+    "evaluation_budgets": {
+      "env_steps": 16,
+      "teacher_queries": 16,
+      "student_grad_steps": 0
+    },
+    "arch_contract": {
+      "history_len": 16,
+      "train_delays": [
+        0,
+        1,
+        2
+      ],
+      "public_features": 63
+    },
+    "heldout_action_mse": 0.0003180777421221137,
+    "fit_loss": 0.13420775189297274,
+    "onnx_max_abs_diff": 1.043081283569336e-07,
+    "onnx_p50_ms": 0.0361,
+    "onnx_p95_ms": 0.04200999999999999,
+    "onnx_p99_ms": 0.12572599999999987,
+    "student": "student.onnx",
+    "seed": 11,
+    "epochs_per_round": 2,
+    "rounds": [
+      {
+        "visiting_policy": "teacher",
+        "episodes_started": 1,
+        "aggregate_rows": 64,
+        "env_steps": 64,
+        "teacher_queries": 64,
+        "student_grad_steps": 2,
+        "fit_loss": 0.1649439879693091,
+        "train_action_mse": 0.0031905421055853367,
+        "train_latent_mse": 0.3235068917274475
+      },
+      {
+        "visiting_policy": "student",
+        "episodes_started": 1,
+        "aggregate_rows": 128,
+        "env_steps": 128,
+        "teacher_queries": 128,
+        "student_grad_steps": 4,
+        "fit_loss": 0.13420775189297274,
+        "train_action_mse": 0.0005737508763559163,
+        "train_latent_mse": 0.26726800203323364
+      }
+    ],
+    "holdout_rows": 16,
+    "holdout_action_mse": 0.0003180777421221137,
+    "holdout_zero_mse": 0.00026158461696468294,
+    "max_abs_export_error": 1.043081283569336e-07,
+    "onnx_cpu_batch1_ms": {
+      "p50": 0.0361,
+      "p95": 0.04200999999999999,
+      "p99": 0.12572599999999987
+    },
+    "onnx_calls": 1000
+  },
+  "probe": [
+    {
+      "steps": 128,
+      "checkpoint": "5f1d1c8f2cc9b3bc3f7b6a34f66007185802b751634492798c341e17034af47d",
+      "verified_against_weights": true,
+      "training_seed": 0,
+      "prior": "disabled",
+      "n": 5,
+      "teacher_minus_neutral": {
+        "steps": -18.4,
+        "mean_reach_error": -0.0016768140549134058,
+        "tracking_rmse": 0.05003064228107281,
+        "return": -59.81224984119849,
+        "terminated": 0.0
+      }
+    }
+  ],
+  "parity": {
+    "pre_contact_max": 2.3458237258558916e-07,
+    "first_contact_tick": 5,
+    "tau_div": 250,
+    "ticks_from_contact": 245,
+    "censored": true,
+    "passed": true,
+    "backend": "cpu",
+    "device": "cpu",
+    "ticks": 250,
+    "dt_seconds": 0.02,
+    "height_limit_m": 0.05,
+    "position_limit": 0.0001,
+    "minimum_ticks": 25
+  },
+  "max_height_error_m": 3.0130828145402688e-05,
+  "sha256": {
+    "episodes.json": "b317bd9228c31ed455045935874fbd2dcd783fe8f353755aab9a832513ed3c9f",
+    "probe_2.json": "dae9bd21735cace27c492e1b51cbdaf96dc05144b1f59eddf41a66cd36b34c12",
+    "probe_2.msgpack": "5f1d1c8f2cc9b3bc3f7b6a34f66007185802b751634492798c341e17034af47d",
+    "student.onnx": "33b9c39d668662b73a70b9e1750601b25edb50eed0bc07d179cc00a3a27a58d8",
+    "student_metrics.json": "df1ce9dc99c78217a810b9f4e7791a74a8838a947ea1e12012b5f00dc59a56d0",
+    "summary.json": "feaaff66f571ccfd730eb5d94624ac2787c1e0f7e9be98c6d618a960d190d760",
+    "teacher.json": "1555f4e1ed4a9ab5f739412a74eb88453bd077628924e95573cbb4ff1afbca1d",
+    "teacher.msgpack": "5f1d1c8f2cc9b3bc3f7b6a34f66007185802b751634492798c341e17034af47d"
+  },
+  "audits": {
+    "50": "1 training seed(s), 128 teacher transitions each. Evaluation horizon 50 ticks. At friction 0.8 with no pulse or delay, median paired seed differences (student minus teacher) were +0.00 ticks in duration and +4.10 mm in reach error. The student terminated in 0/3 trials. The smallest duration difference was +0 ticks at training seed 0, reset 201. One fitted teacher cannot estimate between-seed uncertainty. Check equal-duration tracking windows before interpreting full-episode errors.",
+    "250": "1 training seed(s), 128 teacher transitions each. Evaluation horizon 250 ticks. At friction 0.8 with no pulse or delay, median paired seed differences (student minus teacher) were -4.33 ticks in duration and +5.71 mm in reach error. The student terminated in 3/3 trials. The smallest duration difference was -10 ticks at training seed 0, reset 202. One fitted teacher cannot estimate between-seed uncertainty. Check equal-duration tracking windows before interpreting full-episode errors."
+  }
+}

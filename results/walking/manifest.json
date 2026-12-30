@@ -1,0 +1,12 @@
+{
+  "protocol": "phase-transfer-v1",
+  "kind": "tables",
+  "sha256": {
+    "information.json": "b29563e118ebce768b8f39976325c3851f20869fadd51146170d7cf97af6c600",
+    "plan.json": "13eae86d109ea7efbad75af4352ebc64722cc1642ea5aae1b71465da6a17640b",
+    "recovery.json": "b6812c3ff574ea0f7b21198254625422cfa92df4abda3827fdad9c711299d0f5",
+    "report.json": "bbab7dd29cf4b17c545b8af22aa42e0273917d8089eb3cdede210f88839edb2f",
+    "training.json": "81cd9fde764ede8852c3ed76fc0efddaf5c5f7ca292b2dea0be295761a20728d",
+    "transfer.json": "2741e4a0eedb33aa1dea38b71626c1c61fa85d42c54943c3aaafb688b6b4b4db"
+  }
+}

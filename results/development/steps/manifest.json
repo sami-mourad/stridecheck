@@ -1,0 +1,17 @@
+{
+  "history": [
+    {
+      "search_seed": 2,
+      "reset": 81,
+      "beam": 52,
+      "samples": 11,
+      "chunk_ticks": 5
+    }
+  ],
+  "sha256": {
+    "plan-50.csv": "630744073b733f95f38d100ad45068896f118ad9daf4fec228f11ed94d8cdeee",
+    "plan-125.csv": "2a87e7e1f46cbd6e95c6c699894176264c3fa98134f89e15768b517bf0deb6fb",
+    "plan-200.csv": "25c15b6fa41a3d4ec76b760a07b2e2b255a41c321b1b2497ca2a1f68aba8a3f0",
+    "plan-250.csv": "601a26e72c173a2fc355a36fe5e3cae6c141bb190970de447c4aee0a24c9264b"
+  }
+}

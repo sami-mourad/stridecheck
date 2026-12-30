@@ -1,0 +1,77 @@
+{
+  "protocol": "phase-mjx-gate-v1",
+  "backend": "cpu",
+  "device": "cpu",
+  "versions": {
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "mujoco": "3.3.7",
+    "mujoco-mjx": "3.3.7",
+    "numpy": "2.2.6"
+  },
+  "source": {
+    "check_delay_mjx.py": "7e5315f406bb497a7e4658279871f417125734326dba7eb363fe9be2742cfe5b",
+    "mjx.py": "985deec709dfb0c6a73c6a744a93927119a148f61dcd03503291a5a182b188d0"
+  },
+  "reference": "601a26e72c173a2fc355a36fe5e3cae6c141bb190970de447c4aee0a24c9264b",
+  "hashes": {
+    "inputs": "e9dd2a6b9aa7a5704fd7fa545515b67e54fe535d002581afbf0931adb25a9158",
+    "native": "e2776c667770a0d8deab74070edadd0bb4aac09d3205c16cdcda4bff20f61331",
+    "anchored": "38c7431ea39fd832eaf424242c12e4784a5c7b526f72428bee78b00feac8ab80",
+    "open_loop": "fcaf3097d44440ec976f75c8d56dd84868b01342ae9618bf20467ba576c72367"
+  },
+  "dtype": "float64",
+  "lanes": 9,
+  "ticks": 250,
+  "substeps": 10,
+  "dt": 0.002,
+  "shapes": {
+    "x": [
+      9,
+      47
+    ],
+    "u": [
+      9,
+      17
+    ],
+    "p": [
+      9,
+      3
+    ],
+    "z": [
+      9,
+      59
+    ]
+  },
+  "anchored_steps": 2250,
+  "limits": {
+    "q": 1e-07,
+    "v": 1e-06,
+    "landmarks": 1e-07,
+    "contact": 0.0,
+    "effort": 1e-08,
+    "task": 1e-07,
+    "fall": 0.0
+  },
+  "max_abs_error": {
+    "q": 5.2735593669694936e-15,
+    "v": 3.643751966819764e-13,
+    "landmarks": 1.7208456881689926e-15,
+    "contact": 0.0,
+    "effort": 2.0539125955565396e-15,
+    "task": 2.0872192862952943e-13,
+    "fall": 0
+  },
+  "open_loop_max_abs_height_m": 1.5412116027846423e-12,
+  "open_loop_fall_disagreements": 0,
+  "native_falls": 16,
+  "native_masks_seen": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "first_batch_s": 26.095697807999386,
+  "warm_mean_batch_s": 0.021405995706764627,
+  "passed": true
+}

@@ -1,0 +1,115 @@
+{
+  "env_id": "Humanoid-v5",
+  "algorithm": "PPO",
+  "seed": 0,
+  "requested_steps": 4096,
+  "actual_steps": 4096,
+  "n_envs": 2,
+  "n_steps": 128,
+  "batch_size": 64,
+  "device": "cpu",
+  "model": "policy.zip",
+  "cloning": {
+    "env_id": "Humanoid-v5",
+    "student": "student.npz",
+    "samples": 1024,
+    "epochs": 5,
+    "seed": 10,
+    "holdout_seed": 11,
+    "holdout_samples": 256,
+    "action_mse": 0.0025505165103822947,
+    "zero_action_mse": 0.018524181097745895
+  },
+  "summary": [
+    {
+      "policy": "ppo",
+      "friction": null,
+      "delay": 0,
+      "episodes": 5,
+      "endings": 5,
+      "steps": 35.2,
+      "return": 163.0563155834971,
+      "mean_x_velocity": -0.0543686014854145
+    },
+    {
+      "policy": "ppo",
+      "friction": null,
+      "delay": 1,
+      "episodes": 5,
+      "endings": 5,
+      "steps": 37.4,
+      "return": 176.0430502572411,
+      "mean_x_velocity": 0.009517553129116488
+    },
+    {
+      "policy": "ppo",
+      "friction": null,
+      "delay": 2,
+      "episodes": 5,
+      "endings": 5,
+      "steps": 29.6,
+      "return": 136.01529522634019,
+      "mean_x_velocity": -0.041299003606955535
+    },
+    {
+      "policy": "student",
+      "friction": null,
+      "delay": 0,
+      "episodes": 5,
+      "endings": 5,
+      "steps": 34.8,
+      "return": 162.05017955644203,
+      "mean_x_velocity": -0.04057239581860002
+    },
+    {
+      "policy": "student",
+      "friction": null,
+      "delay": 1,
+      "episodes": 5,
+      "endings": 5,
+      "steps": 42.2,
+      "return": 206.90590394358395,
+      "mean_x_velocity": 0.14506787765465357
+    },
+    {
+      "policy": "student",
+      "friction": null,
+      "delay": 2,
+      "episodes": 5,
+      "endings": 5,
+      "steps": 48.6,
+      "return": 236.8772691448258,
+      "mean_x_velocity": 0.1010385487428646
+    },
+    {
+      "policy": "zero",
+      "friction": null,
+      "delay": 0,
+      "episodes": 5,
+      "endings": 5,
+      "steps": 40.2,
+      "return": 199.79539395721855,
+      "mean_x_velocity": 0.13690796600737215
+    },
+    {
+      "policy": "zero",
+      "friction": null,
+      "delay": 1,
+      "episodes": 5,
+      "endings": 5,
+      "steps": 40.2,
+      "return": 199.79539395721855,
+      "mean_x_velocity": 0.13690796600737215
+    },
+    {
+      "policy": "zero",
+      "friction": null,
+      "delay": 2,
+      "episodes": 5,
+      "endings": 5,
+      "steps": 40.2,
+      "return": 199.79539395721855,
+      "mean_x_velocity": 0.13690796600737215
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stridecheck"
+version = "0.1.0"
+description = "Experiments in simulated locomotion, reaching and teacher-to-student transfer"
+requires-python = ">=3.11,<3.14"
+dependencies = ["numpy>=1.26,<2.3", "mujoco==3.3.7", "gymnasium[mujoco]==1.2.3", "stable-baselines3==2.7.1", "torch>=2.5,<3"]
+
+[project.optional-dependencies]
+research = ["jax==0.6.2", "jaxlib==0.6.2", "flax==0.10.7", "optax==0.2.5", "chex==0.1.89", "orbax-checkpoint==0.11.13", "mujoco-mjx==3.3.7", "onnx==1.18.0", "onnxruntime==1.22.1", "pillow>=10.1", "imageio-ffmpeg>=0.5", "scipy>=1.12,<1.18"]
+dev = ["ruff>=0.9"]
+plots = ["seaborn>=0.13.2,<0.14", "matplotlib>=3.8,<4", "pandas>=2.1,<3"]
+[project.scripts]
+stridecheck = "stridecheck.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.ruff]
+line-length = 100
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I","B","UP"]
+
+[tool.setuptools.package-data]
+"stridecheck.phase" = ["step.c"]

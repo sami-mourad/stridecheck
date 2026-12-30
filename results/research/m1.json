@@ -1,0 +1,343 @@
+{
+  "scope": "M1 saved summaries and bytes only. No model execution or skill certification.",
+  "fit": {
+    "backend_reported": "cpu",
+    "ppo_transitions": 128,
+    "student_budget": {
+      "env_steps": 128,
+      "teacher_queries": 128,
+      "student_grad_steps": 4
+    },
+    "probe_teacher_minus_neutral_ticks": -18.4,
+    "student_holdout_mse": 0.00031807771301828325,
+    "zero_holdout_mse": 0.0002615849953144789,
+    "export_max_abs_error_reported": 8.940696716308594e-08,
+    "onnx_cpu_action_p99_ms_reported": 0.07217015999999998,
+    "weight_hashes": {
+      "teacher.msgpack": "5e4072ed4d73990eb6f6a997fe7fb0ad62498a4eff5adfcd375713063abfdbea",
+      "student.onnx": "4c7a8be107b543e626c69f33c67748b1ae940687ffa0fbb678bfb5b294686321"
+    }
+  },
+  "identity": {
+    "device": "cpu",
+    "source_by_stage": {
+      "teacher/teacher": "3e446ddcc4d6fb54bdf2e5730d017864953839a0a15a44283cddea2b0b5d67be",
+      "teacher/probe": "3e446ddcc4d6fb54bdf2e5730d017864953839a0a15a44283cddea2b0b5d67be",
+      "smoke/teacher": "3e446ddcc4d6fb54bdf2e5730d017864953839a0a15a44283cddea2b0b5d67be",
+      "smoke/probe": "3e446ddcc4d6fb54bdf2e5730d017864953839a0a15a44283cddea2b0b5d67be",
+      "smoke/student": "3e446ddcc4d6fb54bdf2e5730d017864953839a0a15a44283cddea2b0b5d67be",
+      "smoke/audit": "3e446ddcc4d6fb54bdf2e5730d017864953839a0a15a44283cddea2b0b5d67be",
+      "replay250/teacher": "3e446ddcc4d6fb54bdf2e5730d017864953839a0a15a44283cddea2b0b5d67be",
+      "replay250/probe": "3e446ddcc4d6fb54bdf2e5730d017864953839a0a15a44283cddea2b0b5d67be",
+      "replay250/student": "3e446ddcc4d6fb54bdf2e5730d017864953839a0a15a44283cddea2b0b5d67be",
+      "replay250/audit": "3e446ddcc4d6fb54bdf2e5730d017864953839a0a15a44283cddea2b0b5d67be"
+    },
+    "matches_auditor_package": true,
+    "versions_by_stage": {
+      "teacher/teacher": {
+        "python": "3.12.3",
+        "system": "Linux",
+        "machine": "x86_64",
+        "numpy": "2.2.6",
+        "torch": "2.15.0+cpu",
+        "mujoco": "3.3.7",
+        "mujoco-mjx": "3.3.7",
+        "jax": "0.6.2",
+        "jaxlib": "0.6.2",
+        "flax": "0.10.7",
+        "optax": "0.2.5",
+        "onnxruntime": "1.22.1",
+        "stable-baselines3": "2.7.1",
+        "gymnasium": "1.2.3"
+      },
+      "teacher/probe": {
+        "python": "3.12.3",
+        "system": "Linux",
+        "machine": "x86_64",
+        "numpy": "2.2.6",
+        "torch": "2.15.0+cpu",
+        "mujoco": "3.3.7",
+        "mujoco-mjx": "3.3.7",
+        "jax": "0.6.2",
+        "jaxlib": "0.6.2",
+        "flax": "0.10.7",
+        "optax": "0.2.5",
+        "onnxruntime": "1.22.1",
+        "stable-baselines3": "2.7.1",
+        "gymnasium": "1.2.3"
+      },
+      "smoke/teacher": {
+        "python": "3.12.3",
+        "system": "Linux",
+        "machine": "x86_64",
+        "numpy": "2.2.6",
+        "torch": "2.15.0+cpu",
+        "mujoco": "3.3.7",
+        "mujoco-mjx": "3.3.7",
+        "jax": "0.6.2",
+        "jaxlib": "0.6.2",
+        "flax": "0.10.7",
+        "optax": "0.2.5",
+        "onnxruntime": "1.22.1",
+        "stable-baselines3": "2.7.1",
+        "gymnasium": "1.2.3"
+      },
+      "smoke/probe": {
+        "python": "3.12.3",
+        "system": "Linux",
+        "machine": "x86_64",
+        "numpy": "2.2.6",
+        "torch": "2.15.0+cpu",
+        "mujoco": "3.3.7",
+        "mujoco-mjx": "3.3.7",
+        "jax": "0.6.2",
+        "jaxlib": "0.6.2",
+        "flax": "0.10.7",
+        "optax": "0.2.5",
+        "onnxruntime": "1.22.1",
+        "stable-baselines3": "2.7.1",
+        "gymnasium": "1.2.3"
+      },
+      "smoke/student": {
+        "python": "3.12.3",
+        "system": "Linux",
+        "machine": "x86_64",
+        "numpy": "2.2.6",
+        "torch": "2.15.0+cpu",
+        "mujoco": "3.3.7",
+        "mujoco-mjx": "3.3.7",
+        "jax": "0.6.2",
+        "jaxlib": "0.6.2",
+        "flax": "0.10.7",
+        "optax": "0.2.5",
+        "onnxruntime": "1.22.1",
+        "stable-baselines3": "2.7.1",
+        "gymnasium": "1.2.3"
+      },
+      "smoke/audit": {
+        "python": "3.12.3",
+        "system": "Linux",
+        "machine": "x86_64",
+        "numpy": "2.2.6",
+        "torch": "2.15.0+cpu",
+        "mujoco": "3.3.7",
+        "mujoco-mjx": "3.3.7",
+        "jax": "0.6.2",
+        "jaxlib": "0.6.2",
+        "flax": "0.10.7",
+        "optax": "0.2.5",
+        "onnxruntime": "1.22.1",
+        "stable-baselines3": "2.7.1",
+        "gymnasium": "1.2.3"
+      },
+      "replay250/teacher": {
+        "python": "3.12.3",
+        "system": "Linux",
+        "machine": "x86_64",
+        "numpy": "2.2.6",
+        "torch": "2.15.0+cpu",
+        "mujoco": "3.3.7",
+        "mujoco-mjx": "3.3.7",
+        "jax": "0.6.2",
+        "jaxlib": "0.6.2",
+        "flax": "0.10.7",
+        "optax": "0.2.5",
+        "onnxruntime": "1.22.1",
+        "stable-baselines3": "2.7.1",
+        "gymnasium": "1.2.3"
+      },
+      "replay250/probe": {
+        "python": "3.12.3",
+        "system": "Linux",
+        "machine": "x86_64",
+        "numpy": "2.2.6",
+        "torch": "2.15.0+cpu",
+        "mujoco": "3.3.7",
+        "mujoco-mjx": "3.3.7",
+        "jax": "0.6.2",
+        "jaxlib": "0.6.2",
+        "flax": "0.10.7",
+        "optax": "0.2.5",
+        "onnxruntime": "1.22.1",
+        "stable-baselines3": "2.7.1",
+        "gymnasium": "1.2.3"
+      },
+      "replay250/student": {
+        "python": "3.12.3",
+        "system": "Linux",
+        "machine": "x86_64",
+        "numpy": "2.2.6",
+        "torch": "2.15.0+cpu",
+        "mujoco": "3.3.7",
+        "mujoco-mjx": "3.3.7",
+        "jax": "0.6.2",
+        "jaxlib": "0.6.2",
+        "flax": "0.10.7",
+        "optax": "0.2.5",
+        "onnxruntime": "1.22.1",
+        "stable-baselines3": "2.7.1",
+        "gymnasium": "1.2.3"
+      },
+      "replay250/audit": {
+        "python": "3.12.3",
+        "system": "Linux",
+        "machine": "x86_64",
+        "numpy": "2.2.6",
+        "torch": "2.15.0+cpu",
+        "mujoco": "3.3.7",
+        "mujoco-mjx": "3.3.7",
+        "jax": "0.6.2",
+        "jaxlib": "0.6.2",
+        "flax": "0.10.7",
+        "optax": "0.2.5",
+        "onnxruntime": "1.22.1",
+        "stable-baselines3": "2.7.1",
+        "gymnasium": "1.2.3"
+      }
+    },
+    "same_package_within_run": true,
+    "parity_tau": 250,
+    "max_abs_height_gap_m": 0.0007565447929548386,
+    "parity_sha256": "d39b16ebb9be70cfa037bfab5195f7bba3404d3edd4019cbb4210f391b9ef1c7"
+  },
+  "vs_published": {
+    "fields": [
+      "push_tick",
+      "steps",
+      "fell",
+      "push_ticks"
+    ],
+    "compared": 324,
+    "changed": 0,
+    "differences": []
+  },
+  "episode_sha256": {
+    "50": "d2f3b5092abeb68d5e97420aaffb68f2493e7e4a1307764958976178fc9f9727",
+    "250": "f676872ffc4385e6187691626b9af7a8a9258206db721353bb74de0adabab7ea"
+  },
+  "by_cap": {
+    "50": {
+      "total": 162,
+      "upright_at_cap": 162,
+      "pulse_assigned": 81,
+      "pulse_began": 27,
+      "pulse_complete": 27
+    },
+    "250": {
+      "total": 162,
+      "upright_at_cap": 0,
+      "pulse_assigned": 81,
+      "pulse_began": 81,
+      "pulse_complete": 81
+    }
+  },
+  "long_observed_fall_tick_range": [
+    102,
+    167
+  ],
+  "neutral_pairs_equal_except_delay_and_timing": 72,
+  "exploratory_long_cap": {
+    "neutral": {
+      "episodes": 54,
+      "mean_steps": 126.222222,
+      "eligible_to_begin_tick_150": 6,
+      "survival_counts_from_long_records": {
+        "50": 54,
+        "100": 54,
+        "110": 48,
+        "120": 21,
+        "125": 18,
+        "150": 6,
+        "250": 0
+      },
+      "delay_40_minus_0_ticks": {
+        "pairs": 18,
+        "mean": 0,
+        "longer": 0,
+        "same": 18,
+        "shorter": 0
+      }
+    },
+    "teacher": {
+      "episodes": 54,
+      "mean_steps": 113.592593,
+      "eligible_to_begin_tick_150": 0,
+      "survival_counts_from_long_records": {
+        "50": 54,
+        "100": 54,
+        "110": 22,
+        "120": 17,
+        "125": 7,
+        "150": 0,
+        "250": 0
+      },
+      "delay_40_minus_0_ticks": {
+        "pairs": 18,
+        "mean": 1.944444,
+        "longer": 16,
+        "same": 2,
+        "shorter": 0
+      }
+    },
+    "student": {
+      "episodes": 54,
+      "mean_steps": 108.074074,
+      "eligible_to_begin_tick_150": 0,
+      "survival_counts_from_long_records": {
+        "50": 54,
+        "100": 54,
+        "110": 15,
+        "120": 0,
+        "125": 0,
+        "150": 0,
+        "250": 0
+      },
+      "delay_40_minus_0_ticks": {
+        "pairs": 18,
+        "mean": 0.611111,
+        "longer": 10,
+        "same": 8,
+        "shorter": 0
+      }
+    }
+  },
+  "in_memory_corruptions_rejected": 6,
+  "changes": {
+    "fit.student_holdout_mse": {
+      "reference": 0.0003180777421221137,
+      "observed": 0.00031807771301828325,
+      "observed_minus_reference": -2.9103830456733704e-11
+    },
+    "fit.zero_holdout_mse": {
+      "reference": 0.00026158461696468294,
+      "observed": 0.0002615849953144789,
+      "observed_minus_reference": 3.7834979593753815e-10
+    },
+    "fit.export_max_abs_error_reported": {
+      "reference": 1.043081283569336e-07,
+      "observed": 8.940696716308594e-08,
+      "observed_minus_reference": -1.4901161193847656e-08
+    },
+    "fit.onnx_cpu_action_p99_ms_reported": {
+      "reference": 0.12572599999999987,
+      "observed": 0.07217015999999998,
+      "observed_minus_reference": -0.05355583999999988
+    },
+    "fit.weight_hashes.teacher.msgpack": {
+      "reference": "5f1d1c8f2cc9b3bc3f7b6a34f66007185802b751634492798c341e17034af47d",
+      "observed": "5e4072ed4d73990eb6f6a997fe7fb0ad62498a4eff5adfcd375713063abfdbea"
+    },
+    "fit.weight_hashes.student.onnx": {
+      "reference": "33b9c39d668662b73a70b9e1750601b25edb50eed0bc07d179cc00a3a27a58d8",
+      "observed": "4c7a8be107b543e626c69f33c67748b1ae940687ffa0fbb678bfb5b294686321"
+    },
+    "episode_sha256.50": {
+      "reference": "54165475e391a88d14c7ed8527c44fe82c8acf84516587da896c9fb5e4459d30",
+      "observed": "d2f3b5092abeb68d5e97420aaffb68f2493e7e4a1307764958976178fc9f9727"
+    },
+    "episode_sha256.250": {
+      "reference": "b317bd9228c31ed455045935874fbd2dcd783fe8f353755aab9a832513ed3c9f",
+      "observed": "f676872ffc4385e6187691626b9af7a8a9258206db721353bb74de0adabab7ea"
+    }
+  }
+}

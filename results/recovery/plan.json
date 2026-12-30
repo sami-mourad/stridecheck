@@ -1,0 +1,425 @@
+{
+  "protocol": "M5-controlled-v1",
+  "assignments": [
+    {
+      "cohort": "stance",
+      "seed": 201,
+      "friction": 0.4,
+      "delay_ms": 0,
+      "push": 0,
+      "donor": "script",
+      "onset": 20
+    },
+    {
+      "cohort": "stance",
+      "seed": 201,
+      "friction": 0.4,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "script",
+      "onset": 20
+    },
+    {
+      "cohort": "stance",
+      "seed": 201,
+      "friction": 0.8,
+      "delay_ms": 0,
+      "push": 0,
+      "donor": "script",
+      "onset": 20
+    },
+    {
+      "cohort": "stance",
+      "seed": 201,
+      "friction": 0.8,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "script",
+      "onset": 20
+    },
+    {
+      "cohort": "stance",
+      "seed": 202,
+      "friction": 0.4,
+      "delay_ms": 0,
+      "push": 0,
+      "donor": "script",
+      "onset": 20
+    },
+    {
+      "cohort": "stance",
+      "seed": 202,
+      "friction": 0.4,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "script",
+      "onset": 20
+    },
+    {
+      "cohort": "stance",
+      "seed": 202,
+      "friction": 0.8,
+      "delay_ms": 0,
+      "push": 0,
+      "donor": "script",
+      "onset": 20
+    },
+    {
+      "cohort": "stance",
+      "seed": 202,
+      "friction": 0.8,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "script",
+      "onset": 20
+    },
+    {
+      "cohort": "stance",
+      "seed": 203,
+      "friction": 0.4,
+      "delay_ms": 0,
+      "push": 0,
+      "donor": "script",
+      "onset": 20
+    },
+    {
+      "cohort": "stance",
+      "seed": 203,
+      "friction": 0.4,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "script",
+      "onset": 20
+    },
+    {
+      "cohort": "stance",
+      "seed": 203,
+      "friction": 0.8,
+      "delay_ms": 0,
+      "push": 0,
+      "donor": "script",
+      "onset": 20
+    },
+    {
+      "cohort": "stance",
+      "seed": 203,
+      "friction": 0.8,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "script",
+      "onset": 20
+    },
+    {
+      "cohort": "mission",
+      "seed": 201,
+      "friction": 0.4,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "temporal",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 201,
+      "friction": 0.4,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "delay",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 201,
+      "friction": 0.4,
+      "delay_ms": 40,
+      "push": 1,
+      "donor": "temporal",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 201,
+      "friction": 0.4,
+      "delay_ms": 40,
+      "push": 1,
+      "donor": "delay",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 201,
+      "friction": 0.8,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "temporal",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 201,
+      "friction": 0.8,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "delay",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 201,
+      "friction": 0.8,
+      "delay_ms": 40,
+      "push": 1,
+      "donor": "temporal",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 201,
+      "friction": 0.8,
+      "delay_ms": 40,
+      "push": 1,
+      "donor": "delay",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 202,
+      "friction": 0.4,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "temporal",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 202,
+      "friction": 0.4,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "delay",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 202,
+      "friction": 0.4,
+      "delay_ms": 40,
+      "push": 1,
+      "donor": "temporal",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 202,
+      "friction": 0.4,
+      "delay_ms": 40,
+      "push": 1,
+      "donor": "delay",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 202,
+      "friction": 0.8,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "temporal",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 202,
+      "friction": 0.8,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "delay",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 202,
+      "friction": 0.8,
+      "delay_ms": 40,
+      "push": 1,
+      "donor": "temporal",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 202,
+      "friction": 0.8,
+      "delay_ms": 40,
+      "push": 1,
+      "donor": "delay",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 203,
+      "friction": 0.4,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "temporal",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 203,
+      "friction": 0.4,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "delay",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 203,
+      "friction": 0.4,
+      "delay_ms": 40,
+      "push": 1,
+      "donor": "temporal",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 203,
+      "friction": 0.4,
+      "delay_ms": 40,
+      "push": 1,
+      "donor": "delay",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 203,
+      "friction": 0.8,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "temporal",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 203,
+      "friction": 0.8,
+      "delay_ms": 40,
+      "push": 0,
+      "donor": "delay",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 203,
+      "friction": 0.8,
+      "delay_ms": 40,
+      "push": 1,
+      "donor": "temporal",
+      "onset": 150
+    },
+    {
+      "cohort": "mission",
+      "seed": 203,
+      "friction": 0.8,
+      "delay_ms": 40,
+      "push": 1,
+      "donor": "delay",
+      "onset": 150
+    }
+  ],
+  "policies": [
+    "temporal",
+    "delay"
+  ],
+  "seconds_per_tick": 0.02,
+  "stance_command": [
+    0,
+    0,
+    0
+  ],
+  "stance_action": [
+    0.0,
+    0.0,
+    0.0,
+    -0.25,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "response_ticks": 100,
+  "load_n": -147,
+  "durations": {
+    "control": 0,
+    "transient": 3,
+    "sustained": 100
+  },
+  "columns": [
+    "hand_z_n",
+    "tracking_error",
+    "reach_error",
+    "upright",
+    "height",
+    "pelvis_x_n",
+    "pelvis_y_n",
+    "issued_0",
+    "issued_1",
+    "issued_2",
+    "issued_3",
+    "issued_4",
+    "issued_5",
+    "issued_6",
+    "issued_7",
+    "issued_8",
+    "issued_9",
+    "issued_10",
+    "issued_11",
+    "issued_12",
+    "issued_13",
+    "issued_14",
+    "issued_15",
+    "issued_16",
+    "applied_0",
+    "applied_1",
+    "applied_2",
+    "applied_3",
+    "applied_4",
+    "applied_5",
+    "applied_6",
+    "applied_7",
+    "applied_8",
+    "applied_9",
+    "applied_10",
+    "applied_11",
+    "applied_12",
+    "applied_13",
+    "applied_14",
+    "applied_15",
+    "applied_16"
+  ],
+  "dwell": 10,
+  "deadline": 50,
+  "track": 0.3,
+  "reach": 0.15,
+  "upright": 0.9,
+  "primary": "stance at 40 ms, transient minus control restricted steps, delay minus temporal",
+  "roster": {
+    "models": {
+      "temporal": "3e3a03daec4287fd230076b0f7d7196996ab56f86239b82db931592139b9931b",
+      "delay": "c36e029678998d5d71b9afc2db51ee2c029fcdab2bccd53c62308d18f269d672"
+    },
+    "report_sha256": "6febe13f4f94c1be66faf9dd3f62409b9ac48cb6ed8a4c8c4d1f60d014623d22",
+    "teacher_sha256": "ea34a77d81702e623cd065c686996d47aea9d200e2980fad5524894e3e484642",
+    "teacher_seed": 0,
+    "student_seed": 11,
+    "teacher_steps": 196608
+  }
+}

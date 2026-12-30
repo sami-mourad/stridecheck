@@ -1,0 +1,166 @@
+{
+  "fit-64": {
+    "control": {
+      "n": 24,
+      "survivors": 6,
+      "survival_rate": 0.25,
+      "mean_steps": 152.75
+    },
+    "assigned_load": {
+      "n": 24,
+      "survivors": 0,
+      "survival_rate": 0.0,
+      "mean_steps": 137.5
+    },
+    "received_load": {
+      "n": 12,
+      "survivors": 0,
+      "survival_rate": 0.0,
+      "mean_steps": 194.25
+    },
+    "matched_exposed_control": {
+      "n": 12,
+      "survivors": 6,
+      "survival_rate": 0.5,
+      "mean_steps": 224.75
+    },
+    "loaded_minus_control_steps": -15.25,
+    "assigned_push": {
+      "n": 24,
+      "survivors": 2,
+      "survival_rate": 0.08333333333333333,
+      "mean_steps": 140.41666666666666
+    },
+    "received_push": {
+      "n": 24,
+      "survivors": 2,
+      "survival_rate": 0.08333333333333333,
+      "mean_steps": 140.41666666666666
+    },
+    "full_push_count": 24,
+    "matched_load_minus_control": {
+      "steps": -30.5,
+      "survived": -0.5,
+      "walking": -0.4166666666666667,
+      "dx_m": -0.08064593166690433
+    },
+    "exposed_ticks": 531,
+    "walking": 5,
+    "by_delay_and_load": [
+      {
+        "delay_ms": 0,
+        "load_z_n": 0,
+        "n": 12,
+        "walk": 5,
+        "upright": 6,
+        "mean_steps": 224.75
+      },
+      {
+        "delay_ms": 0,
+        "load_z_n": -147,
+        "n": 12,
+        "walk": 0,
+        "upright": 0,
+        "mean_steps": 194.25
+      },
+      {
+        "delay_ms": 40,
+        "load_z_n": 0,
+        "n": 12,
+        "walk": 0,
+        "upright": 0,
+        "mean_steps": 80.75
+      },
+      {
+        "delay_ms": 40,
+        "load_z_n": -147,
+        "n": 12,
+        "walk": 0,
+        "upright": 0,
+        "mean_steps": 80.75
+      }
+    ]
+  },
+  "clock": {
+    "control": {
+      "n": 24,
+      "survivors": 0,
+      "survival_rate": 0.0,
+      "mean_steps": 91.75
+    },
+    "assigned_load": {
+      "n": 24,
+      "survivors": 0,
+      "survival_rate": 0.0,
+      "mean_steps": 91.75
+    },
+    "received_load": {
+      "n": 0,
+      "survivors": 0,
+      "survival_rate": null,
+      "mean_steps": null
+    },
+    "matched_exposed_control": {
+      "n": 0,
+      "survivors": 0,
+      "survival_rate": null,
+      "mean_steps": null
+    },
+    "loaded_minus_control_steps": 0.0,
+    "assigned_push": {
+      "n": 24,
+      "survivors": 0,
+      "survival_rate": 0.0,
+      "mean_steps": 91.33333333333333
+    },
+    "received_push": {
+      "n": 24,
+      "survivors": 0,
+      "survival_rate": 0.0,
+      "mean_steps": 91.33333333333333
+    },
+    "full_push_count": 24,
+    "matched_load_minus_control": {
+      "steps": null,
+      "survived": null,
+      "walking": null,
+      "dx_m": null
+    },
+    "exposed_ticks": 0,
+    "walking": 0,
+    "by_delay_and_load": [
+      {
+        "delay_ms": 0,
+        "load_z_n": 0,
+        "n": 12,
+        "walk": 0,
+        "upright": 0,
+        "mean_steps": 91.5
+      },
+      {
+        "delay_ms": 0,
+        "load_z_n": -147,
+        "n": 12,
+        "walk": 0,
+        "upright": 0,
+        "mean_steps": 91.5
+      },
+      {
+        "delay_ms": 40,
+        "load_z_n": 0,
+        "n": 12,
+        "walk": 0,
+        "upright": 0,
+        "mean_steps": 92.0
+      },
+      {
+        "delay_ms": 40,
+        "load_z_n": -147,
+        "n": 12,
+        "walk": 0,
+        "upright": 0,
+        "mean_steps": 92.0
+      }
+    ]
+  }
+}

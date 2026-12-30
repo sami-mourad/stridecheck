@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "source_sha256": "601a26e72c173a2fc355a36fe5e3cae6c141bb190970de447c4aee0a24c9264b",
+  "reset": 81,
+  "friction": 0.8,
+  "hz": 50,
+  "episodes": 1,
+  "screen": {
+    "command": [
+      0.5,
+      0.0,
+      0.0
+    ],
+    "steps": 250,
+    "progress_m": 1.5990295079404384,
+    "truncated": true,
+    "tracking_rmse": 0.28983729496196703,
+    "contact_fraction": 0.996,
+    "slip_m_s": 0.03833597246422264,
+    "switch_ticks": [
+      27,
+      51,
+      71,
+      96,
+      121,
+      136,
+      159,
+      182,
+      208,
+      232
+    ],
+    "support_switches": 10
+  },
+  "shape": [
+    250,
+    2,
+    41
+  ],
+  "features_sha256": "1d6755435352ae2d19bd945ab0e913891e6c40b4e19f47747efabee83490334d"
+}

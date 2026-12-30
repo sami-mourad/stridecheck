@@ -1,0 +1,62 @@
+{
+  "scope": "development only",
+  "fits": {
+    "0": {
+      "teacher": "ea34a77d81702e623cd065c686996d47aea9d200e2980fad5524894e3e484642",
+      "student_seed": 11,
+      "primary": {
+        "first": {
+          "n": 24,
+          "survivors": 0,
+          "survival_rate": 0.0,
+          "mean_steps": 129.79166666666666
+        },
+        "second": {
+          "n": 24,
+          "survivors": 0,
+          "survival_rate": 0.0,
+          "mean_steps": 128.29166666666666
+        },
+        "wins": 0,
+        "losses": 0,
+        "tied": 24,
+        "survival_pp": 0.0,
+        "mean_restricted_seconds": 0.03,
+        "early_complete_pairs": 24,
+        "differences": {
+          "steps": 1.5,
+          "mean_issued_delta": -0.04164897931248116,
+          "mean_applied_delta": -0.03857949831163167,
+          "mean_action_gap": -0.01431810177125308,
+          "first_25_tracking_rmse": 0.01860797453444458,
+          "first_25_reach_m": -0.0021364527424612262,
+          "dx_m": -0.01714322691636379,
+          "dy_m": -0.1540549126999168
+        }
+      },
+      "checks": {
+        "nominal_survival": false,
+        "tracking": false,
+        "reach": true,
+        "minimum_effect": false
+      },
+      "adverse": {
+        "condition": {
+          "seed": 203,
+          "friction": 0.4,
+          "delay_ms": 40,
+          "push_scale": 1,
+          "load_z_n": 0
+        },
+        "delay_steps": 125,
+        "temporal_steps": 177
+      }
+    }
+  },
+  "median_pp": 0.0,
+  "range_pp": [
+    0.0,
+    0.0
+  ],
+  "candidate_for_review": false
+}

@@ -1,0 +1,52 @@
+{
+  "history": [
+    {
+      "versions": {
+        "python": "3.12.3",
+        "system": "Linux",
+        "machine": "x86_64",
+        "numpy": "2.2.6",
+        "torch": "2.15.0+cpu",
+        "mujoco": "3.3.7",
+        "mujoco-mjx": "3.3.7",
+        "jax": "0.6.2",
+        "jaxlib": "0.6.2",
+        "flax": "0.10.7",
+        "optax": "0.2.5",
+        "onnxruntime": "1.22.1",
+        "stable-baselines3": "2.7.1",
+        "gymnasium": "1.2.3"
+      },
+      "source": {
+        "recovery/__init__.py": "1b21a8db40913fb2af33cdc0c734d6f896cb61d3d04861876b70153060e08f95",
+        "recovery/evidence.py": "623abe75e4850395098dda4a66d62db6d4d655d914f85f0c34619ef15bb35b07",
+        "recovery/experiment.py": "1ada108da3b3a8744808020371aea317359d469ef1abe6717c46c577713c9e65",
+        "recovery/protocol.py": "42a39ccb3a588cc7da7941f06165d7a9eff0b4ce2c0168eecece78e65014b79b",
+        "world.py": "a8949627a838f3eac4b927def0aa3322a840f9a280b417586a7412046531b9e2",
+        "student.py": "08de0468fd5eca3afd273a40fb675316f43a4da609b4773aca3076c2b02a647b",
+        "body.py": "64730b125ea3fea4c787732eaa4e023bb54c6c36c7d6986a593b6b4a92097ec3",
+        "stress.py": "7089d1f8834e2834b1f0235f7e63b6913e439f9352ec93f42e032bed0d40d620",
+        "distillation.py": "72f5d0121a313a0dcb95ba43c8050953a1cdf17d0b2612ecded2d6873989d97a"
+      },
+      "roster": {
+        "models": {
+          "temporal": "3e3a03daec4287fd230076b0f7d7196996ab56f86239b82db931592139b9931b",
+          "delay": "c36e029678998d5d71b9afc2db51ee2c029fcdab2bccd53c62308d18f269d672"
+        },
+        "report_sha256": "6febe13f4f94c1be66faf9dd3f62409b9ac48cb6ed8a4c8c4d1f60d014623d22",
+        "teacher_sha256": "ea34a77d81702e623cd065c686996d47aea9d200e2980fad5524894e3e484642",
+        "teacher_seed": 0,
+        "student_seed": 11,
+        "teacher_steps": 196608
+      }
+    }
+  ],
+  "sha256": {
+    "plan.json": "77bb15c0130a23363fa9304b7f963a41cd6cdeca88bec6698b6511cb5fbb9798",
+    "prefixes.csv": "2b85bd03f1c4177a3f61917cf730cac8dd5d000791c8c7441850c3de99f1435b",
+    "episodes.csv": "e245d452b29e94cb7b74bed6f196bf3f2a94e4e71f652ce426720be60b8b3b9b",
+    "paired.csv": "606788a1b105bce4bf74f917ae64a9757d10d5eaa1e2491e113768f45902772f",
+    "traces.npz": "e974063c9ce2ece5a464e48d01eeb2bf9595ca547c4d7fb985280fc979759eba",
+    "report.json": "a0cfad4fd61ccaa7da141dbc20b180ef29af45fc8b275f9f749740f6c60ddcc5"
+  }
+}

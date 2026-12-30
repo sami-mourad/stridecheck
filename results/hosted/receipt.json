@@ -1,0 +1,159 @@
+{
+  "accelerator": "Tesla T4, 580.82.07",
+  "archive_sha256": "895a20edabf4cf26521f791956e08b47418b756b0edbaee41c814555a8ef7cf0",
+  "files_verified": 101,
+  "gpu_runtime": {
+    "jax": "0.6.2",
+    "jax-cuda12-pjrt": "0.6.2",
+    "jax-cuda12-plugin": "0.6.2",
+    "jaxlib": "0.6.2",
+    "mujoco": "3.3.7",
+    "mujoco-mjx": "3.3.7",
+    "numpy": "2.2.6",
+    "nvidia-cublas-cu12": "12.9.3.13",
+    "nvidia-cuda-cccl-cu12": "12.9.27",
+    "nvidia-cuda-cupti-cu12": "12.9.79",
+    "nvidia-cuda-nvcc-cu12": "12.9.86",
+    "nvidia-cuda-nvrtc-cu12": "12.9.86",
+    "nvidia-cuda-runtime-cu12": "12.9.79",
+    "nvidia-cudnn-cu12": "9.29.0.40",
+    "nvidia-cufft-cu12": "11.4.1.4",
+    "nvidia-cusolver-cu12": "11.7.5.82",
+    "nvidia-cusparse-cu12": "12.5.10.65",
+    "nvidia-nccl-cu12": "2.32.7",
+    "nvidia-nvjitlink-cu12": "12.9.86",
+    "nvidia-nvshmem-cu12": "3.9.1",
+    "torch": "2.16.0+cpu"
+  },
+  "m0": [
+    {
+      "baseline_manifest_sha256": "dfbc63ce332a2c01fa4986cc91b7e20dfcac8d2416ad112d5c279a3565ee3740",
+      "changed_durations_vs_archive": 30,
+      "conditions": 45,
+      "device": "cpu",
+      "environment": "Humanoid-v5",
+      "receipt_sha256": "f35fac2e257b2899d39e64b04814f104eaa008b20504ae6c1fa52957e7f92c09",
+      "total_ticks": 1171,
+      "trace_script_sha256": "6b97e3a1a63c4901923b9141278e837e69b92f0d6f49b42fb93554f3a5c6d16b",
+      "traces_sha256": "8c85c0508dca81d8d18a5f5a11fa25b4f700a793cd0cbb1bd280e2ad75b78dd0",
+      "train_steps": 4096
+    },
+    {
+      "baseline_manifest_sha256": "8bd9e43f0b3b20438e3e71b9ecbc4f96bfd42bf75815e669a3c7ab95316d9e83",
+      "changed_durations_vs_archive": 30,
+      "conditions": 45,
+      "device": "cpu",
+      "environment": "Humanoid-v5",
+      "receipt_sha256": "b7ab230bc35f057c16defacabc1cfd02cf7480d9ebf9e02263636519706fcaf7",
+      "total_ticks": 1171,
+      "trace_script_sha256": "6b97e3a1a63c4901923b9141278e837e69b92f0d6f49b42fb93554f3a5c6d16b",
+      "traces_sha256": "8c85c0508dca81d8d18a5f5a11fa25b4f700a793cd0cbb1bd280e2ad75b78dd0",
+      "train_steps": 4096
+    }
+  ],
+  "m1": {
+    "by_cap": {
+      "250": {
+        "pulse_assigned": 81,
+        "pulse_began": 81,
+        "pulse_complete": 81,
+        "total": 162,
+        "upright_at_cap": 0
+      },
+      "50": {
+        "pulse_assigned": 81,
+        "pulse_began": 27,
+        "pulse_complete": 27,
+        "total": 162,
+        "upright_at_cap": 162
+      }
+    },
+    "episode_sha256": {
+      "250": "3603b8336564909703dff08e1be6f2bfaafeb79a2624a3a5e6688b141946e8ee",
+      "50": "d2f227ef0197b95fe7316e2f7cc55db75298e23a7d50201246a0f6f76023615e"
+    },
+    "fit": {
+      "backend_reported": "gpu",
+      "export_max_abs_error_reported": 8.940696716308594e-08,
+      "onnx_cpu_action_p99_ms_reported": 0.10618770999999998,
+      "ppo_transitions": 128,
+      "probe_teacher_minus_neutral_ticks": -18.4,
+      "student_budget": {
+        "env_steps": 128,
+        "student_grad_steps": 4,
+        "teacher_queries": 128
+      },
+      "student_holdout_mse": 0.00031807771301828325,
+      "weight_hashes": {
+        "student.onnx": "025824dc7b48b96a88d383ccb13f587b6f9febd4e2b3778d53281e4a82445262",
+        "teacher.msgpack": "458c5b5504c41fa0e2524036fb9a5ea0b97ae8ae86804fb8c54cfd354d30d2f3"
+      },
+      "zero_holdout_mse": 0.00026158610126003623
+    },
+    "parity": {
+      "backend": "gpu",
+      "censored": true,
+      "device": "Tesla T4",
+      "first_contact_tick": 5,
+      "passed": true,
+      "pre_contact_max": 2.3466106536147516e-07,
+      "ticks": 250,
+      "ticks_from_contact": 245
+    }
+  },
+  "manifest_sha256": "e975458e6bc1ec90234c596e4ca24d55bf53b353f3f47d03128f6fccc3dfaca1",
+  "protocol": "paired-v1",
+  "raw_gate_csv_sha256": "3b2f59badaae0ba427855d8b9dbeea9e51c6bc7c9841c6c1f5d0b166fcdb3076",
+  "settings": {
+    "DELAY_FIT": false,
+    "FILMS": true,
+    "FULL_STUDY": false,
+    "PAIRED_SEEDS": [],
+    "WALKING": false,
+    "mixed_benchmark": false
+  },
+  "sha256": {
+    "demo.json": "ba40a11b37753d66759a2e42f2d3b28eb266f9ade80917d06f13effc70a169ee",
+    "gate.csv": "d6557b3c0060be5a740792ad39d92ffd68901b086ed10f95ff8913dc48768383",
+    "gate.json": "686dd72e065c04d3cf54944db43b630954332db5c7e478a17dd6348b74149350",
+    "m0.csv": "e451fe43a6640746734fdf8c9bbc4a11a341bc5d07628813ed847b0cade34428",
+    "m1_pairs.csv": "2875b70c00e91f3fba5a3ad72dbca22a4541d4d1fb86f57922ff1dda4077c6b9"
+  },
+  "software": {
+    "flax": "0.10.7",
+    "gymnasium": "1.2.3",
+    "jax": "0.6.2",
+    "jax-cuda12-pjrt": "0.6.2",
+    "jax-cuda12-plugin": "0.6.2",
+    "jaxlib": "0.6.2",
+    "machine": "x86_64",
+    "mujoco": "3.3.7",
+    "mujoco-mjx": "3.3.7",
+    "numpy": "2.2.6",
+    "onnxruntime": "1.22.1",
+    "optax": "0.2.5",
+    "python": "3.13.18",
+    "stable-baselines3": "2.7.1",
+    "system": "Linux",
+    "torch": "2.16.0+cpu"
+  },
+  "source_sha256": "47e4ea4b54a05dbf7f17f4db9700d60efa85eaad17aead72eea4501ec3087664",
+  "stages": {
+    "demo": {
+      "output_sha256": "ba40a11b37753d66759a2e42f2d3b28eb266f9ade80917d06f13effc70a169ee",
+      "seconds": 10.02
+    },
+    "gate": {
+      "output_sha256": "686dd72e065c04d3cf54944db43b630954332db5c7e478a17dd6348b74149350",
+      "seconds": 64.57
+    },
+    "study-m0": {
+      "output_sha256": "b7ab230bc35f057c16defacabc1cfd02cf7480d9ebf9e02263636519706fcaf7",
+      "seconds": 42.07
+    },
+    "study-m1": {
+      "output_sha256": "07ffaa5054fcb9bdaa7c1f715d974b23a392052a587c249d91e70697b7ced938",
+      "seconds": 225.88
+    }
+  }
+}

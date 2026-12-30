@@ -1,0 +1,4700 @@
+[
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 115,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.41190360735532916,
+    "mean_reach_error": 0.1374051598276921,
+    "tracking_rmse": 0.6075382681970911,
+    "effort": 0.005611179488700727,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 278.61627083164416
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 110,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.42353100118522735,
+    "mean_reach_error": 0.14406090581375772,
+    "tracking_rmse": 0.6068806293395541,
+    "effort": 0.005762471149843512,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 268.23745379632294
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 108,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4237976871952425,
+    "mean_reach_error": 0.14919766090536754,
+    "tracking_rmse": 0.6001225074313887,
+    "effort": 0.005630319847166996,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 253.63762212428483
+  },
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 115,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.41190360735532916,
+    "mean_reach_error": 0.1374051598276921,
+    "tracking_rmse": 0.6075382681970911,
+    "effort": 0.005611179488700727,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 278.61627083164416
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 112,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.41441350302818974,
+    "mean_reach_error": 0.14379096563339586,
+    "tracking_rmse": 0.6021154412270143,
+    "effort": 0.005706795795530764,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 272.8373806121533
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 108,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.42269522151651157,
+    "mean_reach_error": 0.14905300764008358,
+    "tracking_rmse": 0.5995540783131419,
+    "effort": 0.005626882626368336,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 253.3487555673321
+  },
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 115,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.41190360735532916,
+    "mean_reach_error": 0.1374051598276921,
+    "tracking_rmse": 0.6075382681970911,
+    "effort": 0.005611179488700727,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 278.61627083164416
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 114,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4112043673041415,
+    "mean_reach_error": 0.14336623584069558,
+    "tracking_rmse": 0.6049644600240525,
+    "effort": 0.005645585667481065,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 277.2748256904679
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 108,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4202047059653268,
+    "mean_reach_error": 0.14890741961345627,
+    "tracking_rmse": 0.5967176522148343,
+    "effort": 0.005626943953139061,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 253.3353641460751
+  },
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 116,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.41022239030822527,
+    "mean_reach_error": 0.13771087633509801,
+    "tracking_rmse": 0.6004246505779488,
+    "effort": 0.005789862726310367,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 282.12361635828006
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 111,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.42807466804623673,
+    "mean_reach_error": 0.14419534989523516,
+    "tracking_rmse": 0.6088043495341473,
+    "effort": 0.005963975721373075,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 268.8143629212536
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 109,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4257338131151528,
+    "mean_reach_error": 0.1494655898551127,
+    "tracking_rmse": 0.5973938355507029,
+    "effort": 0.005816373737445818,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 256.7337801827366
+  },
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 116,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.41022239030822527,
+    "mean_reach_error": 0.13771087633509801,
+    "tracking_rmse": 0.6004246505779488,
+    "effort": 0.005789862726310367,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 282.12361635828006
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 113,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.42215384550240304,
+    "mean_reach_error": 0.14397932779873832,
+    "tracking_rmse": 0.6085348580481937,
+    "effort": 0.005900651451307165,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 273.28199214447767
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 109,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4242214001821537,
+    "mean_reach_error": 0.14933976182920533,
+    "tracking_rmse": 0.5959305047000732,
+    "effort": 0.005817991152846459,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 256.50458560442297
+  },
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 116,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.41022239030822527,
+    "mean_reach_error": 0.13771087633509801,
+    "tracking_rmse": 0.6004246505779488,
+    "effort": 0.005789862726310367,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 282.12361635828006
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 115,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.41800744020641184,
+    "mean_reach_error": 0.14362107383488917,
+    "tracking_rmse": 0.6102189355823906,
+    "effort": 0.005832699681656947,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 277.77186001498336
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 109,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.42184966723394907,
+    "mean_reach_error": 0.1492076841899577,
+    "tracking_rmse": 0.5931615646364614,
+    "effort": 0.005823918521918806,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 256.4591980300042
+  },
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 119,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.40321456702178754,
+    "mean_reach_error": 0.13773241751999515,
+    "tracking_rmse": 0.6015867329119634,
+    "effort": 0.005580184291839542,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 288.5496713533756
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 113,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4163988447699718,
+    "mean_reach_error": 0.14435426494879403,
+    "tracking_rmse": 0.6027169430480108,
+    "effort": 0.005830440746130073,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 273.37013178298554
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 111,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.41500692468834405,
+    "mean_reach_error": 0.14949305464718088,
+    "tracking_rmse": 0.5902519600838074,
+    "effort": 0.005639944800491367,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 261.5234457676113
+  },
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 119,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.40321456702178754,
+    "mean_reach_error": 0.13773241751999515,
+    "tracking_rmse": 0.6015867329119634,
+    "effort": 0.005580184291839542,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 288.5496713533756
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 115,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.41139229398722055,
+    "mean_reach_error": 0.14420347212988452,
+    "tracking_rmse": 0.6034389776967648,
+    "effort": 0.00576985601469171,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 277.77949363530047
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 112,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.43200829735102725,
+    "mean_reach_error": 0.1492261668655001,
+    "tracking_rmse": 0.618388632464011,
+    "effort": 0.005600075746016788,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 262.31012457254076
+  },
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 119,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.40321456702178754,
+    "mean_reach_error": 0.13773241751999515,
+    "tracking_rmse": 0.6015867329119634,
+    "effort": 0.005580184291839542,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 288.5496713533756
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 117,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4040149560429797,
+    "mean_reach_error": 0.14392325199899492,
+    "tracking_rmse": 0.6003121133184747,
+    "effort": 0.005702374413587112,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 282.36750199362973
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 112,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4295313877138809,
+    "mean_reach_error": 0.14910231184879283,
+    "tracking_rmse": 0.6154535168333366,
+    "effort": 0.005606633075964933,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      0.0,
+      0.0
+    ],
+    "return": 262.213686025739
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 137,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3516499093327975,
+    "mean_reach_error": 0.14049963564977022,
+    "tracking_rmse": 0.6626162078951838,
+    "effort": 0.004787298623486502,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 290.36783159337546
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 125,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3483577188421041,
+    "mean_reach_error": 0.14706679541127476,
+    "tracking_rmse": 0.6558355726001186,
+    "effort": 0.005409858304635905,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 267.3154514985211
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 116,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.404367249198708,
+    "mean_reach_error": 0.15301523029142003,
+    "tracking_rmse": 0.6821857904386773,
+    "effort": 0.005157132054886749,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 232.39911741844483
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 137,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3516499093327975,
+    "mean_reach_error": 0.14049963564977022,
+    "tracking_rmse": 0.6626162078951838,
+    "effort": 0.004787298623486502,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 290.36783159337546
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 129,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.33254595128475234,
+    "mean_reach_error": 0.14688719374619327,
+    "tracking_rmse": 0.6561202026803321,
+    "effort": 0.005321262168947937,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 274.4550820526883
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 116,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4051761898560637,
+    "mean_reach_error": 0.15285615960764018,
+    "tracking_rmse": 0.6849168474005966,
+    "effort": 0.005166164676955167,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 232.04950403572482
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 137,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3516499093327975,
+    "mean_reach_error": 0.14049963564977022,
+    "tracking_rmse": 0.6626162078951838,
+    "effort": 0.004787298623486502,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 290.36783159337546
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 134,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.32758853146967054,
+    "mean_reach_error": 0.14649321891081363,
+    "tracking_rmse": 0.6686264039859292,
+    "effort": 0.005200493965102013,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 282.9828957262787
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 116,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.39452671668085687,
+    "mean_reach_error": 0.15283108097304754,
+    "tracking_rmse": 0.6749201089109448,
+    "effort": 0.005155960342470823,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 232.36922876129637
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 140,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.35476080531329024,
+    "mean_reach_error": 0.1406138870597918,
+    "tracking_rmse": 0.6685073241379907,
+    "effort": 0.0047945879246721786,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 297.10256376237044
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 127,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.35495994992010216,
+    "mean_reach_error": 0.14702115341863495,
+    "tracking_rmse": 0.6625447524598356,
+    "effort": 0.0059968489670857395,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 273.04143981854355
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 117,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3993751065190574,
+    "mean_reach_error": 0.15331837083857244,
+    "tracking_rmse": 0.6716015238285867,
+    "effort": 0.005287109150835673,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 236.04220307948572
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 140,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.35476080531329024,
+    "mean_reach_error": 0.1406138870597918,
+    "tracking_rmse": 0.6685073241379907,
+    "effort": 0.0047945879246721786,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 297.10256376237044
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 131,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3417751734661002,
+    "mean_reach_error": 0.1468811966156659,
+    "tracking_rmse": 0.666425692556679,
+    "effort": 0.005948468044090342,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 279.8828242624579
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 117,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.39992080160907295,
+    "mean_reach_error": 0.1531646713705822,
+    "tracking_rmse": 0.6734847812370762,
+    "effort": 0.005296439152952534,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 235.6557447722839
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 140,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.35476080531329024,
+    "mean_reach_error": 0.1406138870597918,
+    "tracking_rmse": 0.6685073241379907,
+    "effort": 0.0047945879246721786,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 297.10256376237044
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 136,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3334222431372608,
+    "mean_reach_error": 0.146551550169327,
+    "tracking_rmse": 0.6763857211177894,
+    "effort": 0.005855638196623471,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 288.61742982013027
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 118,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.40656447006724633,
+    "mean_reach_error": 0.15295264689973942,
+    "tracking_rmse": 0.6851711400072104,
+    "effort": 0.005268519098879232,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 236.88654857102628
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 151,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.31961614258172744,
+    "mean_reach_error": 0.14088441887336162,
+    "tracking_rmse": 0.6611782817841982,
+    "effort": 0.004398024026004811,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 318.313020646679
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 132,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3204637566468762,
+    "mean_reach_error": 0.14732474994630848,
+    "tracking_rmse": 0.6836766433933801,
+    "effort": 0.006045014099383879,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 275.961965705895
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 121,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.38939097648877147,
+    "mean_reach_error": 0.15332002765033223,
+    "tracking_rmse": 0.6813272954977707,
+    "effort": 0.005078278376898309,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 242.08070825521995
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 151,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.31961614258172744,
+    "mean_reach_error": 0.14088441887336162,
+    "tracking_rmse": 0.6611782817841982,
+    "effort": 0.004398024026004811,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 318.313020646679
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 136,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.2939985977585993,
+    "mean_reach_error": 0.14734283852521082,
+    "tracking_rmse": 0.6849714229025837,
+    "effort": 0.006034728857091027,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 281.0536129446322
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 121,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3899184323322893,
+    "mean_reach_error": 0.15317158857872815,
+    "tracking_rmse": 0.6829485777076588,
+    "effort": 0.005085902099246811,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 241.7921251137769
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 151,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.31961614258172744,
+    "mean_reach_error": 0.14088441887336162,
+    "tracking_rmse": 0.6611782817841982,
+    "effort": 0.004398024026004811,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 318.313020646679
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 142,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.27229267968209203,
+    "mean_reach_error": 0.14713548564995982,
+    "tracking_rmse": 0.7020816756642151,
+    "effort": 0.005984172536712596,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 288.5212691157984
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 121,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3777338013780363,
+    "mean_reach_error": 0.15312282568870855,
+    "tracking_rmse": 0.6708174686221156,
+    "effort": 0.0050819305610605965,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      -0.0
+    ],
+    "return": 242.3173655817617
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 115,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4081118550138119,
+    "mean_reach_error": 0.1522878229433406,
+    "tracking_rmse": 0.6066310092557347,
+    "effort": 0.005029755104402829,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 290.22779193539156
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 108,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.37815118569904604,
+    "mean_reach_error": 0.1546535275346669,
+    "tracking_rmse": 0.6301456145187921,
+    "effort": 0.005190186671091279,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 260.43923400329743
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 109,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4073242894968956,
+    "mean_reach_error": 0.16189804416967973,
+    "tracking_rmse": 0.5853900317644726,
+    "effort": 0.0050517446924659365,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 266.3374413152109
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 115,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4081118550138119,
+    "mean_reach_error": 0.1522878229433406,
+    "tracking_rmse": 0.6066310092557347,
+    "effort": 0.005029755104402829,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 290.22779193539156
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 110,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3751365153547081,
+    "mean_reach_error": 0.1545616354341928,
+    "tracking_rmse": 0.6309750085407964,
+    "effort": 0.005140176663478936,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 265.5110553999507
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 109,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.41119814330186183,
+    "mean_reach_error": 0.16178006164738096,
+    "tracking_rmse": 0.5920931272966706,
+    "effort": 0.005054354671340423,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 265.8457474144978
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 115,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4081118550138119,
+    "mean_reach_error": 0.1522878229433406,
+    "tracking_rmse": 0.6066310092557347,
+    "effort": 0.005029755104402829,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 290.22779193539156
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 112,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.36741930736344114,
+    "mean_reach_error": 0.15452673115011334,
+    "tracking_rmse": 0.6196835024926335,
+    "effort": 0.005079679404786008,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 271.2404229360805
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 110,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4217901834068343,
+    "mean_reach_error": 0.16162306333051782,
+    "tracking_rmse": 0.6144214213906196,
+    "effort": 0.00501646163761792,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 266.41034778028074
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 116,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4057710324650962,
+    "mean_reach_error": 0.1524830480858164,
+    "tracking_rmse": 0.596094110607784,
+    "effort": 0.005277415532289158,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 292.65473373987953
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 110,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3983455160834004,
+    "mean_reach_error": 0.15460175373054702,
+    "tracking_rmse": 0.658590078313563,
+    "effort": 0.005901612730755533,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 265.64889064249815
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 110,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4078305132440438,
+    "mean_reach_error": 0.16207870378043474,
+    "tracking_rmse": 0.5787621706170445,
+    "effort": 0.005317916628448237,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 269.36144772130547
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 116,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4057710324650962,
+    "mean_reach_error": 0.1524830480858164,
+    "tracking_rmse": 0.596094110607784,
+    "effort": 0.005277415532289158,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 292.65473373987953
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 111,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3800429132914213,
+    "mean_reach_error": 0.15473211478882684,
+    "tracking_rmse": 0.6291349420042052,
+    "effort": 0.005845060433353847,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 269.65077632911505
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 110,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4107007065440943,
+    "mean_reach_error": 0.16194916758896918,
+    "tracking_rmse": 0.5835881507976881,
+    "effort": 0.005323212833127035,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 268.9114904442221
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 116,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4057710324650962,
+    "mean_reach_error": 0.1524830480858164,
+    "tracking_rmse": 0.596094110607784,
+    "effort": 0.005277415532289158,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 292.65473373987953
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 113,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.37239935273224056,
+    "mean_reach_error": 0.15469249539351523,
+    "tracking_rmse": 0.6198422980633744,
+    "effort": 0.005754463917934098,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 275.4771762346636
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 111,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.42145116890616025,
+    "mean_reach_error": 0.16180947478200283,
+    "tracking_rmse": 0.6048438204438645,
+    "effort": 0.005282900097896319,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 269.74520541623457
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 119,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.39712059196717264,
+    "mean_reach_error": 0.15246224070603215,
+    "tracking_rmse": 0.5933040986375727,
+    "effort": 0.005102737107061755,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 299.97298167217787
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 111,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3680505392701416,
+    "mean_reach_error": 0.15469686882035413,
+    "tracking_rmse": 0.6387330961101417,
+    "effort": 0.005859490478610007,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 265.7534265717354
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 0.0,
+    "steps": 113,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4123370524666083,
+    "mean_reach_error": 0.16203824233272504,
+    "tracking_rmse": 0.5964962149703003,
+    "effort": 0.005135051445751582,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 275.5613527266607
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 119,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.39712059196717264,
+    "mean_reach_error": 0.15246224070603215,
+    "tracking_rmse": 0.5933040986375727,
+    "effort": 0.005102737107061755,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 299.97298167217787
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 113,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3668292737784435,
+    "mean_reach_error": 0.15467976685385706,
+    "tracking_rmse": 0.6435894791939596,
+    "effort": 0.005796341566693609,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 270.5096761684777
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 0.0,
+    "steps": 112,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.39661147363545346,
+    "mean_reach_error": 0.16196635110248803,
+    "tracking_rmse": 0.5693630442221379,
+    "effort": 0.005178933218477356,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 274.16077362195966
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 119,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.39712059196717264,
+    "mean_reach_error": 0.15246224070603215,
+    "tracking_rmse": 0.5933040986375727,
+    "effort": 0.005102737107061755,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 299.97298167217787
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 115,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3559177154118915,
+    "mean_reach_error": 0.15466671030203066,
+    "tracking_rmse": 0.6304373892421999,
+    "effort": 0.005709355108872559,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 276.1373300144625
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 0.0,
+    "steps": 113,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.40643410499120963,
+    "mean_reach_error": 0.16184509872285632,
+    "tracking_rmse": 0.5889615335014483,
+    "effort": 0.005144739912504954,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 0,
+    "pulse_xy_newtons": [
+      -0.0,
+      0.0
+    ],
+    "return": 275.18143510900427
+  },
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 109,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.42400856040139134,
+    "mean_reach_error": 0.13725898088515745,
+    "tracking_rmse": 0.599530944147067,
+    "effort": 0.005868040427598592,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 265.3618299620386
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 105,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.43411083328333827,
+    "mean_reach_error": 0.1438874538731196,
+    "tracking_rmse": 0.5988032527906174,
+    "effort": 0.005963062180915404,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 257.11532407205294
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 104,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.44869460769495717,
+    "mean_reach_error": 0.14889891828506097,
+    "tracking_rmse": 0.6170501214472776,
+    "effort": 0.005803960450711178,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 244.2115449786931
+  },
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 109,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.42400856040139134,
+    "mean_reach_error": 0.13725898088515745,
+    "tracking_rmse": 0.599530944147067,
+    "effort": 0.005868040427598592,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 265.3618299620386
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 107,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4342721151129904,
+    "mean_reach_error": 0.14352504767798727,
+    "tracking_rmse": 0.6073652340446012,
+    "effort": 0.005908001260926671,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 261.38697392622555
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 104,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.44740922834224656,
+    "mean_reach_error": 0.14875703560138345,
+    "tracking_rmse": 0.6161964902594897,
+    "effort": 0.005799935518557993,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 243.88856128814433
+  },
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 109,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.42400856040139134,
+    "mean_reach_error": 0.13725898088515745,
+    "tracking_rmse": 0.599530944147067,
+    "effort": 0.005868040427598592,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 265.3618299620386
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 109,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.43995459895093697,
+    "mean_reach_error": 0.14297620588652682,
+    "tracking_rmse": 0.6230780589084731,
+    "effort": 0.0058424318847243055,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 265.523853879238
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 104,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4450268752232899,
+    "mean_reach_error": 0.14865998330965396,
+    "tracking_rmse": 0.6139042145067286,
+    "effort": 0.005805269453773258,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 243.5876538918316
+  },
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 110,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.42645104042472826,
+    "mean_reach_error": 0.13751563659383664,
+    "tracking_rmse": 0.5982145484243393,
+    "effort": 0.006055805340447432,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 268.6316294128587
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 106,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4410727706984616,
+    "mean_reach_error": 0.14402710135439384,
+    "tracking_rmse": 0.6041565760639658,
+    "effort": 0.006165871786834701,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 257.7971554205764
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 105,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4529266565748848,
+    "mean_reach_error": 0.14919751735055375,
+    "tracking_rmse": 0.6168617503999542,
+    "effort": 0.005995877502031606,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 247.21646483091928
+  },
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 110,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.42645104042472826,
+    "mean_reach_error": 0.13751563659383664,
+    "tracking_rmse": 0.5982145484243393,
+    "effort": 0.006055805340447432,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 268.6316294128587
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 108,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4440804933142469,
+    "mean_reach_error": 0.14371351351389738,
+    "tracking_rmse": 0.616548297012633,
+    "effort": 0.006096708883087249,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 261.93253433065274
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 105,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.45143756970538834,
+    "mean_reach_error": 0.14907341709354094,
+    "tracking_rmse": 0.6155200516367508,
+    "effort": 0.0059978020841067415,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 246.97602930502117
+  },
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 110,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.42645104042472826,
+    "mean_reach_error": 0.13751563659383664,
+    "tracking_rmse": 0.5982145484243393,
+    "effort": 0.006055805340447432,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 268.6316294128587
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 109,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4291485182253329,
+    "mean_reach_error": 0.14347539752032817,
+    "tracking_rmse": 0.6000983443226049,
+    "effort": 0.006071978929449137,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 264.67068419126684
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 105,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4491906244073366,
+    "mean_reach_error": 0.14896040432902874,
+    "tracking_rmse": 0.6130446013932862,
+    "effort": 0.0060037508294539825,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 246.79079047279353
+  },
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 112,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.41852088692636935,
+    "mean_reach_error": 0.13755091247909948,
+    "tracking_rmse": 0.5951166072268094,
+    "effort": 0.005878027606006824,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 272.9884978980723
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 108,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4415871015149023,
+    "mean_reach_error": 0.1440577970821987,
+    "tracking_rmse": 0.6144015502990584,
+    "effort": 0.006012363098319257,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 261.91514138081345
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 107,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4535778348602159,
+    "mean_reach_error": 0.14919388736380104,
+    "tracking_rmse": 0.6261566263049893,
+    "effort": 0.005813757220854484,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 251.21768087156275
+  },
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 112,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.41852088692636935,
+    "mean_reach_error": 0.13755091247909948,
+    "tracking_rmse": 0.5951166072268094,
+    "effort": 0.005878027606006824,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 272.9884978980723
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 110,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4462717717668938,
+    "mean_reach_error": 0.14380646568417413,
+    "tracking_rmse": 0.6289363650192676,
+    "effort": 0.0059447911769255945,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 265.92719866311444
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 107,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.45154479632531136,
+    "mean_reach_error": 0.14906791772926228,
+    "tracking_rmse": 0.6239981280268793,
+    "effort": 0.00581764634957061,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 250.99975245924375
+  },
+  {
+    "policy": "neutral",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 112,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.41852088692636935,
+    "mean_reach_error": 0.13755091247909948,
+    "tracking_rmse": 0.5951166072268094,
+    "effort": 0.005878027606006824,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 272.9884978980723
+  },
+  {
+    "policy": "teacher",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 111,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.42977412073267096,
+    "mean_reach_error": 0.14362753888612612,
+    "tracking_rmse": 0.6100028090913836,
+    "effort": 0.005918002454881854,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 268.7044047473799
+  },
+  {
+    "policy": "student",
+    "seed": 201,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 107,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.44928758359379284,
+    "mean_reach_error": 0.14893604534540805,
+    "tracking_rmse": 0.6214343041798452,
+    "effort": 0.005824690732177464,
+    "command": [
+      0.47995684294818997,
+      0.0777806580026614,
+      0.18305804325611685
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 29,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      23.92954544425922,
+      2.5615435855292503
+    ],
+    "return": 250.88701837260783
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 144,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.32999901615338517,
+    "mean_reach_error": 0.14075709723877963,
+    "tracking_rmse": 0.6561459445411677,
+    "effort": 0.004599861867219092,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 306.53205236821
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 129,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.32986980573738434,
+    "mean_reach_error": 0.1472311289600198,
+    "tracking_rmse": 0.6727806014955644,
+    "effort": 0.005394946613628375,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 270.64852370485266
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 119,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.39820274028802133,
+    "mean_reach_error": 0.15308146216611668,
+    "tracking_rmse": 0.680362125393045,
+    "effort": 0.005101835137520854,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 238.97913024579947
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 144,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.32999901615338517,
+    "mean_reach_error": 0.14075709723877963,
+    "tracking_rmse": 0.6561459445411677,
+    "effort": 0.004599861867219092,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 306.53205236821
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 134,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3124129866917287,
+    "mean_reach_error": 0.1470356468473765,
+    "tracking_rmse": 0.6801120878514864,
+    "effort": 0.005293913259856272,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 278.361603863645
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 118,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3817601117599654,
+    "mean_reach_error": 0.15309269645410195,
+    "tracking_rmse": 0.6606194286386148,
+    "effort": 0.005143495940728355,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 237.84191842957534
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 144,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.32999901615338517,
+    "mean_reach_error": 0.14075709723877963,
+    "tracking_rmse": 0.6561459445411677,
+    "effort": 0.004599861867219092,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 306.53205236821
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 139,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.28627641806330945,
+    "mean_reach_error": 0.14686108147750307,
+    "tracking_rmse": 0.674542413775846,
+    "effort": 0.00518244314320046,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 286.89400757117994
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 119,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.38748304299567027,
+    "mean_reach_error": 0.1529263411494511,
+    "tracking_rmse": 0.6718522548104646,
+    "effort": 0.005101069243025997,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 238.87595817553287
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 148,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3324375687698616,
+    "mean_reach_error": 0.14083050536815417,
+    "tracking_rmse": 0.6634689709689177,
+    "effort": 0.00457382665170394,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 314.44612812926806
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 131,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.33121845280593754,
+    "mean_reach_error": 0.14716674195491988,
+    "tracking_rmse": 0.6745493270804038,
+    "effort": 0.006154899530137453,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 277.0425865857665
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 120,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3906580286771477,
+    "mean_reach_error": 0.15338634097395937,
+    "tracking_rmse": 0.6675076759306457,
+    "effort": 0.005208198021933354,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 242.74651700507061
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 148,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3324375687698616,
+    "mean_reach_error": 0.14083050536815417,
+    "tracking_rmse": 0.6634689709689177,
+    "effort": 0.00457382665170394,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 314.44612812926806
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 136,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3155833016377865,
+    "mean_reach_error": 0.14701826933019907,
+    "tracking_rmse": 0.6859908282077967,
+    "effort": 0.006115310943554006,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 283.9326786737134
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 120,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3914116653695119,
+    "mean_reach_error": 0.15323629604209016,
+    "tracking_rmse": 0.6695215700221869,
+    "effort": 0.005216601702125055,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 242.33827997227314
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 148,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3324375687698616,
+    "mean_reach_error": 0.14083050536815417,
+    "tracking_rmse": 0.6634689709689177,
+    "effort": 0.00457382665170394,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 314.44612812926806
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 141,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.28413848380957396,
+    "mean_reach_error": 0.14687331954007304,
+    "tracking_rmse": 0.6800272688311088,
+    "effort": 0.006052871282021217,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 292.1213317251942
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 121,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3966689293063554,
+    "mean_reach_error": 0.1530551740799329,
+    "tracking_rmse": 0.6794965618835045,
+    "effort": 0.0051832195007456795,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 243.51235728246868
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 167,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.2879741080531542,
+    "mean_reach_error": 0.14114378809840228,
+    "tracking_rmse": 0.6592869224577833,
+    "effort": 0.0040170325919985286,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 351.8705443462723
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 137,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.28225818119223767,
+    "mean_reach_error": 0.1475409783939341,
+    "tracking_rmse": 0.7152892629621291,
+    "effort": 0.006212675773814543,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 276.72327704401556
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 125,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3857013432753527,
+    "mean_reach_error": 0.15335774145318332,
+    "tracking_rmse": 0.6845918148720784,
+    "effort": 0.00495689740641061,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 250.36284008994178
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 167,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.2879741080531542,
+    "mean_reach_error": 0.14114378809840228,
+    "tracking_rmse": 0.6592869224577833,
+    "effort": 0.0040170325919985286,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 351.8705443462723
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 142,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.24286016470632713,
+    "mean_reach_error": 0.1476408886213945,
+    "tracking_rmse": 0.7284602428796135,
+    "effort": 0.006168443089704473,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 280.54387241681036
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 125,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3865073367249109,
+    "mean_reach_error": 0.15320893728649418,
+    "tracking_rmse": 0.686494589509477,
+    "effort": 0.0049643258979015425,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 250.04703720301998
+  },
+  {
+    "policy": "neutral",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 167,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.2879741080531542,
+    "mean_reach_error": 0.14114378809840228,
+    "tracking_rmse": 0.6592869224577833,
+    "effort": 0.0040170325919985286,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 351.8705443462723
+  },
+  {
+    "policy": "teacher",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 149,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.18864410605527016,
+    "mean_reach_error": 0.14774525257196336,
+    "tracking_rmse": 0.7599250218343787,
+    "effort": 0.005913891788682356,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 286.0534218785143
+  },
+  {
+    "policy": "student",
+    "seed": 202,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 125,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3725621863306361,
+    "mean_reach_error": 0.1531770215896505,
+    "tracking_rmse": 0.6723613315276762,
+    "effort": 0.004959524570928945,
+    "command": [
+      0.6857171699663462,
+      -0.057520238918451067,
+      0.16580110796944364
+    ],
+    "chest_mass_factor": 1.0,
+    "pulse_start_tick": 53,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -25.944621142570576,
+      -7.781574090117012
+    ],
+    "return": 250.66176126584995
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 116,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3865514580664037,
+    "mean_reach_error": 0.15349396627234088,
+    "tracking_rmse": 0.5998930873287618,
+    "effort": 0.004944477766876928,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 281.99750747845604
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 111,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.40103111374672507,
+    "mean_reach_error": 0.15563614441510776,
+    "tracking_rmse": 0.623344084087906,
+    "effort": 0.00520188277149579,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 273.13257713509495
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 110,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3928798832011223,
+    "mean_reach_error": 0.1629118314559425,
+    "tracking_rmse": 0.5990949585892547,
+    "effort": 0.004898467237710074,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 261.5869995095925
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 116,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3865514580664037,
+    "mean_reach_error": 0.15349396627234088,
+    "tracking_rmse": 0.5998930873287618,
+    "effort": 0.004944477766876928,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 281.99750747845604
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 113,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3951251042208734,
+    "mean_reach_error": 0.15561934726079957,
+    "tracking_rmse": 0.6167676103666083,
+    "effort": 0.0051460026960867475,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 278.860861813687
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 110,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3963758042437209,
+    "mean_reach_error": 0.16276623090029865,
+    "tracking_rmse": 0.6067653345533073,
+    "effort": 0.0048981211340433884,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 261.2185869871227
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 116,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3865514580664037,
+    "mean_reach_error": 0.15349396627234088,
+    "tracking_rmse": 0.5998930873287618,
+    "effort": 0.004944477766876928,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 281.99750747845604
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 115,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.38340022355566755,
+    "mean_reach_error": 0.15564831508146626,
+    "tracking_rmse": 0.5978081669477524,
+    "effort": 0.0050860041407267435,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 285.88973112460764
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 0.4,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 110,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.38729279033390435,
+    "mean_reach_error": 0.16270426678128228,
+    "tracking_rmse": 0.5957051928210646,
+    "effort": 0.004879287028494426,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 261.4681166576475
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 117,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.383349614002159,
+    "mean_reach_error": 0.15361503855241732,
+    "tracking_rmse": 0.5839086216159717,
+    "effort": 0.005289146266907157,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 286.60568964602464
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 112,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.40362705087118034,
+    "mean_reach_error": 0.1557514015952404,
+    "tracking_rmse": 0.619009867442712,
+    "effort": 0.005647734638378705,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 278.0671595482711
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 112,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.410237861506107,
+    "mean_reach_error": 0.16297321834095838,
+    "tracking_rmse": 0.6184996952612621,
+    "effort": 0.00523219958104292,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 265.5730629112602
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 117,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.383349614002159,
+    "mean_reach_error": 0.15361503855241732,
+    "tracking_rmse": 0.5839086216159717,
+    "effort": 0.005289146266907157,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 286.60568964602464
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 114,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3997805204409593,
+    "mean_reach_error": 0.15575618799258836,
+    "tracking_rmse": 0.6164125663473069,
+    "effort": 0.005557353482892324,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 283.64311717894003
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 112,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.4131429150336798,
+    "mean_reach_error": 0.1628403338358613,
+    "tracking_rmse": 0.6244963477122248,
+    "effort": 0.005240144233566841,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 265.1810322992359
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 117,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.383349614002159,
+    "mean_reach_error": 0.15361503855241732,
+    "tracking_rmse": 0.5839086216159717,
+    "effort": 0.005289146266907157,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 286.60568964602464
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 116,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.38822570009819474,
+    "mean_reach_error": 0.15577907131362403,
+    "tracking_rmse": 0.5997600818951326,
+    "effort": 0.005454494132397279,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 289.978114180364
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 0.8,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 112,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.40442656017368817,
+    "mean_reach_error": 0.16275726644779903,
+    "tracking_rmse": 0.6138801426373984,
+    "effort": 0.00524575470530183,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 265.29817332719176
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 121,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3857094353260781,
+    "mean_reach_error": 0.153579766730462,
+    "tracking_rmse": 0.6064584985652013,
+    "effort": 0.005112437788541211,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 293.77615962128516
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 114,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.38691402188351365,
+    "mean_reach_error": 0.15573128097668368,
+    "tracking_rmse": 0.6157016016595992,
+    "effort": 0.005566194779833839,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 280.57180855674835
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 0,
+    "delay_ms": 0,
+    "push_scale": 1.0,
+    "steps": 114,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3917224775500944,
+    "mean_reach_error": 0.16300441725430986,
+    "tracking_rmse": 0.6016489461137327,
+    "effort": 0.005108632653048195,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 270.2888792384768
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 121,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3857094353260781,
+    "mean_reach_error": 0.153579766730462,
+    "tracking_rmse": 0.6064584985652013,
+    "effort": 0.005112437788541211,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 293.77615962128516
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 116,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.38307679641138653,
+    "mean_reach_error": 0.15577535504653503,
+    "tracking_rmse": 0.6127885794299376,
+    "effort": 0.00548196935131472,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 286.1799606479799
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 1,
+    "delay_ms": 20,
+    "push_scale": 1.0,
+    "steps": 114,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3947346551705602,
+    "mean_reach_error": 0.1628849262279728,
+    "tracking_rmse": 0.6075825010228939,
+    "effort": 0.0051167546677320635,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 269.91538563652506
+  },
+  {
+    "policy": "neutral",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 121,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3857094353260781,
+    "mean_reach_error": 0.153579766730462,
+    "tracking_rmse": 0.6064584985652013,
+    "effort": 0.005112437788541211,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 293.77615962128516
+  },
+  {
+    "policy": "teacher",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 119,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.3845971325822649,
+    "mean_reach_error": 0.15568118241125312,
+    "tracking_rmse": 0.6205348949963988,
+    "effort": 0.005359710961912569,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 293.93635747725926
+  },
+  {
+    "policy": "student",
+    "seed": 203,
+    "friction": 1.2,
+    "delay": 2,
+    "delay_ms": 40,
+    "push_scale": 1.0,
+    "steps": 114,
+    "terminated": true,
+    "truncated": false,
+    "survived_horizon": false,
+    "mean_x_velocity": 0.38573865284025627,
+    "mean_reach_error": 0.16280459851254644,
+    "tracking_rmse": 0.5965559891273489,
+    "effort": 0.005119311592170016,
+    "command": [
+      0.40754331092455254,
+      0.04290310242838494,
+      0.15368211630916478
+    ],
+    "chest_mass_factor": 1.2,
+    "pulse_start_tick": 57,
+    "pulse_ticks_observed": 3,
+    "pulse_xy_newtons": [
+      -23.789090665376193,
+      47.076489540337874
+    ],
+    "return": 270.1196865275781
+  }
+]

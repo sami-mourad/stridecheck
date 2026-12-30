@@ -1,0 +1,8 @@
+{
+  "protocol": "paired-ppo-v1",
+  "sha256": {
+    "episodes.json": "fcc9efb915bd306355ae69836884fed9812561678675c438839f9b1e1598e6c2",
+    "plan.json": "b004095c48e958fe1ee4b76949067cc23dc5c6c812a75d0531190ab15d04c8ec",
+    "report.json": "fc1b99843e2cf4b68c7f466520348490388f13956a1cbdfd107acbcc558f346b"
+  }
+}

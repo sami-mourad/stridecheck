@@ -1,0 +1,31 @@
+{
+  "student": "student.onnx",
+  "seed": 11,
+  "epochs_per_round": 2,
+  "rounds": [
+    {
+      "visiting_policy": "teacher",
+      "episodes_started": 1,
+      "aggregate_rows": 32,
+      "train_action_mse": 0.002687946893274784,
+      "train_latent_mse": 0.3251389265060425
+    },
+    {
+      "visiting_policy": "student",
+      "episodes_started": 1,
+      "aggregate_rows": 64,
+      "train_action_mse": 0.00045946610043756664,
+      "train_latent_mse": 0.27073371410369873
+    }
+  ],
+  "holdout_rows": 16,
+  "holdout_action_mse": 0.0005652713589370251,
+  "holdout_zero_mse": 0.00037393110687844455,
+  "max_abs_export_error": 8.940696716308594e-08,
+  "onnx_cpu_batch1_ms": {
+    "p50": 0.06465,
+    "p95": 0.1213,
+    "p99": 0.16842599999999996
+  },
+  "onnx_calls": 1000
+}

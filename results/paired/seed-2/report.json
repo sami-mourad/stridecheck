@@ -1,0 +1,179 @@
+{
+  "protocol": "paired-ppo-v1",
+  "seed": 2,
+  "backend": "native",
+  "episodes": 360,
+  "contrasts": [
+    {
+      "mode": "calibrated",
+      "delay_ms": 0,
+      "n": 20,
+      "clean": 17,
+      "mixed": 11,
+      "gains": [],
+      "losses": [
+        1001,
+        1004,
+        1008,
+        1010,
+        1011,
+        1016
+      ],
+      "ties": 14,
+      "mean_tick_delta": -0.75,
+      "mean_progress_delta_m": 0.04031011390591057,
+      "mean_rmse_delta": 0.03389229351075944
+    },
+    {
+      "mode": "calibrated",
+      "delay_ms": 20,
+      "n": 20,
+      "clean": 17,
+      "mixed": 11,
+      "gains": [
+        1017
+      ],
+      "losses": [
+        1001,
+        1002,
+        1004,
+        1007,
+        1010,
+        1016,
+        1019
+      ],
+      "ties": 12,
+      "mean_tick_delta": -6.75,
+      "mean_progress_delta_m": 0.07233787281107448,
+      "mean_rmse_delta": 0.05698198416777793
+    },
+    {
+      "mode": "nominal",
+      "delay_ms": 20,
+      "n": 20,
+      "clean": 18,
+      "mixed": 10,
+      "gains": [
+        1015
+      ],
+      "losses": [
+        1002,
+        1004,
+        1007,
+        1008,
+        1009,
+        1010,
+        1012,
+        1016,
+        1019
+      ],
+      "ties": 10,
+      "mean_tick_delta": -3.8,
+      "mean_progress_delta_m": 0.1157106187636372,
+      "mean_rmse_delta": 0.08128883791840227
+    },
+    {
+      "mode": "advance",
+      "delay_ms": 20,
+      "n": 20,
+      "clean": 2,
+      "mixed": 0,
+      "gains": [],
+      "losses": [
+        1010,
+        1014
+      ],
+      "ties": 18,
+      "mean_tick_delta": -74.15,
+      "mean_progress_delta_m": -0.8370631721923815,
+      "mean_rmse_delta": 0.1883756319804238
+    },
+    {
+      "mode": "unaware",
+      "delay_ms": 20,
+      "n": 20,
+      "clean": 0,
+      "mixed": 0,
+      "gains": [],
+      "losses": [],
+      "ties": 20,
+      "mean_tick_delta": 13.4,
+      "mean_progress_delta_m": 0.3656503483720767,
+      "mean_rmse_delta": 0.015156695929910532
+    },
+    {
+      "mode": "calibrated",
+      "delay_ms": 40,
+      "n": 20,
+      "clean": 15,
+      "mixed": 14,
+      "gains": [
+        1006,
+        1014,
+        1018
+      ],
+      "losses": [
+        1001,
+        1004,
+        1011,
+        1016
+      ],
+      "ties": 13,
+      "mean_tick_delta": -0.05,
+      "mean_progress_delta_m": 0.053992842892957735,
+      "mean_rmse_delta": 0.009775379695239872
+    },
+    {
+      "mode": "nominal",
+      "delay_ms": 40,
+      "n": 20,
+      "clean": 12,
+      "mixed": 9,
+      "gains": [
+        1001,
+        1013,
+        1014,
+        1018
+      ],
+      "losses": [
+        1004,
+        1005,
+        1008,
+        1010,
+        1012,
+        1016,
+        1017
+      ],
+      "ties": 9,
+      "mean_tick_delta": 9.6,
+      "mean_progress_delta_m": 0.16363405950908544,
+      "mean_rmse_delta": -0.02535427046039604
+    },
+    {
+      "mode": "advance",
+      "delay_ms": 40,
+      "n": 20,
+      "clean": 0,
+      "mixed": 0,
+      "gains": [],
+      "losses": [],
+      "ties": 20,
+      "mean_tick_delta": 12.6,
+      "mean_progress_delta_m": 0.4930986203419718,
+      "mean_rmse_delta": -0.0385379896282433
+    },
+    {
+      "mode": "unaware",
+      "delay_ms": 40,
+      "n": 20,
+      "clean": 0,
+      "mixed": 0,
+      "gains": [],
+      "losses": [],
+      "ties": 20,
+      "mean_tick_delta": 14.2,
+      "mean_progress_delta_m": 0.3604116210071791,
+      "mean_rmse_delta": -0.20971508181900886
+    }
+  ]
+}

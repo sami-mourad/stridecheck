@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "batch": 2,
+  "horizon": 4,
+  "seed": 0,
+  "amp": true,
+  "prior": "synthetic",
+  "prior_sha256": "71a2b2ac907ca444ec352a5eeceb106279def4d3c8869c4f54a16361d5f70a6a",
+  "backend": "cpu",
+  "updates": 2,
+  "steps": 16,
+  "metrics": [
+    {
+      "approx_kl": 0.030771471560001373,
+      "discriminator_loss": 4.513463973999023,
+      "mean_reach_error": 0.14067895710468292,
+      "mean_velocity": -0.040111541748046875,
+      "policy_loss": -0.1056169867515564,
+      "task_reward_per_step": 2.2744853496551514,
+      "terminations": 0,
+      "total_reward_per_step": 2.3579633235931396,
+      "truncations": 0,
+      "update": 1,
+      "value_loss": 16.46246337890625
+    },
+    {
+      "update": 2,
+      "approx_kl": 0.008747609332203865,
+      "discriminator_loss": 4.3306498527526855,
+      "mean_reach_error": 0.14668768644332886,
+      "mean_velocity": -0.008621783927083015,
+      "policy_loss": -0.06921499967575073,
+      "task_reward_per_step": 2.414893865585327,
+      "terminations": 0,
+      "total_reward_per_step": 2.516969680786133,
+      "truncations": 0,
+      "value_loss": 22.605125427246094
+    }
+  ]
+}

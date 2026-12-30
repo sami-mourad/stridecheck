@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+.ruff_cache/
+runs/
+dist/
+build/
+*.msgpack
+*.onnx
+*.npz
+*.mp4
+.env
+!results/recovery/traces.npz
+
+# Local editor settings are separate from the portable workspace.
+.vscode/

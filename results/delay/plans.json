@@ -1,0 +1,430 @@
+{
+  "native-calibrated-0": {
+    "points": [
+      0,
+      80,
+      160,
+      240,
+      320,
+      480,
+      640
+    ],
+    "arm": "tracking",
+    "mode": "calibrated",
+    "batch": 64,
+    "horizon": 8,
+    "seed": 0,
+    "threads": 6,
+    "noise": 0.27,
+    "lr": 0.09,
+    "reference": "601a26e72c173a2fc355a36fe5e3cae6c141bb190970de447c4aee0a24c9264b",
+    "protocol": "delay-ppo-v1",
+    "backend": "native",
+    "source": {
+      "world.py": "a8949627a838f3eac4b927def0aa3322a840f9a280b417586a7412046531b9e2",
+      "body.py": "64730b125ea3fea4c787732eaa4e023bb54c6c36c7d6986a593b6b4a92097ec3",
+      "motion.py": "65cf1e92046865d2e21b141df2bece45fae28d2713fdfcedc39d2ac30bbacb0e",
+      "planning.py": "cdf0de8c39ec8d3f850415b9ae8dbbd31ab7f9c7fa29c8f1f837219a0ea7b587",
+      "gait.py": "6a4c37e776237dc9dd812291568cf8b17d849a6f7278ae0dc3bf01e8c37f470b",
+      "phase/ppo.py": "65b5b653484162a587b76693a5d8f2f1b9aa530cef956dce74519eaba3b11517",
+      "phase/native.py": "3447e7e3e57e7e9d0e22085db094b220055c09d7e06e156580da34a54aaae80b",
+      "phase/step.c": "70beb5953a681430f9a611ba7ba158795db79d08b31cf6c9f536ff29365ea243",
+      "delay/control.py": "2786e9cca249411deafc470bd7364d0a2fe5873603b37ffdb54c1e374e66ff2b",
+      "delay/train.py": "749a2b62797435f20735c9d064dc90e140f1c1541bf8382cf80b3a44cf9539a5"
+    },
+    "parity_sha256": null,
+    "lanes": [
+      16,
+      16,
+      32
+    ],
+    "delays_ms": [
+      0,
+      20,
+      40
+    ],
+    "epochs": 4,
+    "minibatch": 256,
+    "gamma": 0.98,
+    "gae": 0.95,
+    "clip": 0.2,
+    "platform": {
+      "python": "3.12.3",
+      "mujoco": "3.3.7",
+      "numpy": "2.2.6",
+      "torch": "2.15.0+cpu",
+      "optimizer": "cpu",
+      "forecast": "native-cpu",
+      "device": "cpu",
+      "plant": "cpu",
+      "machine": "x86_64"
+    }
+  },
+  "native-calibrated-1": {
+    "points": [
+      0,
+      80,
+      160,
+      240,
+      320,
+      480,
+      640
+    ],
+    "arm": "tracking",
+    "mode": "calibrated",
+    "batch": 64,
+    "horizon": 8,
+    "seed": 1,
+    "threads": 6,
+    "noise": 0.27,
+    "lr": 0.09,
+    "reference": "601a26e72c173a2fc355a36fe5e3cae6c141bb190970de447c4aee0a24c9264b",
+    "protocol": "delay-ppo-v1",
+    "backend": "native",
+    "source": {
+      "world.py": "a8949627a838f3eac4b927def0aa3322a840f9a280b417586a7412046531b9e2",
+      "body.py": "64730b125ea3fea4c787732eaa4e023bb54c6c36c7d6986a593b6b4a92097ec3",
+      "motion.py": "65cf1e92046865d2e21b141df2bece45fae28d2713fdfcedc39d2ac30bbacb0e",
+      "planning.py": "cdf0de8c39ec8d3f850415b9ae8dbbd31ab7f9c7fa29c8f1f837219a0ea7b587",
+      "gait.py": "6a4c37e776237dc9dd812291568cf8b17d849a6f7278ae0dc3bf01e8c37f470b",
+      "phase/ppo.py": "65b5b653484162a587b76693a5d8f2f1b9aa530cef956dce74519eaba3b11517",
+      "phase/native.py": "3447e7e3e57e7e9d0e22085db094b220055c09d7e06e156580da34a54aaae80b",
+      "phase/step.c": "70beb5953a681430f9a611ba7ba158795db79d08b31cf6c9f536ff29365ea243",
+      "delay/control.py": "2786e9cca249411deafc470bd7364d0a2fe5873603b37ffdb54c1e374e66ff2b",
+      "delay/train.py": "749a2b62797435f20735c9d064dc90e140f1c1541bf8382cf80b3a44cf9539a5"
+    },
+    "parity_sha256": null,
+    "lanes": [
+      16,
+      16,
+      32
+    ],
+    "delays_ms": [
+      0,
+      20,
+      40
+    ],
+    "epochs": 4,
+    "minibatch": 256,
+    "gamma": 0.98,
+    "gae": 0.95,
+    "clip": 0.2,
+    "platform": {
+      "python": "3.12.3",
+      "mujoco": "3.3.7",
+      "numpy": "2.2.6",
+      "torch": "2.15.0+cpu",
+      "optimizer": "cpu",
+      "forecast": "native-cpu",
+      "device": "cpu",
+      "plant": "cpu",
+      "machine": "x86_64"
+    }
+  },
+  "native-calibrated-2": {
+    "points": [
+      0,
+      80,
+      160,
+      240,
+      320,
+      480,
+      640
+    ],
+    "arm": "tracking",
+    "mode": "calibrated",
+    "batch": 64,
+    "horizon": 8,
+    "seed": 2,
+    "threads": 6,
+    "noise": 0.27,
+    "lr": 0.09,
+    "reference": "601a26e72c173a2fc355a36fe5e3cae6c141bb190970de447c4aee0a24c9264b",
+    "protocol": "delay-ppo-v1",
+    "backend": "native",
+    "source": {
+      "world.py": "a8949627a838f3eac4b927def0aa3322a840f9a280b417586a7412046531b9e2",
+      "body.py": "64730b125ea3fea4c787732eaa4e023bb54c6c36c7d6986a593b6b4a92097ec3",
+      "motion.py": "65cf1e92046865d2e21b141df2bece45fae28d2713fdfcedc39d2ac30bbacb0e",
+      "planning.py": "cdf0de8c39ec8d3f850415b9ae8dbbd31ab7f9c7fa29c8f1f837219a0ea7b587",
+      "gait.py": "6a4c37e776237dc9dd812291568cf8b17d849a6f7278ae0dc3bf01e8c37f470b",
+      "phase/ppo.py": "65b5b653484162a587b76693a5d8f2f1b9aa530cef956dce74519eaba3b11517",
+      "phase/native.py": "3447e7e3e57e7e9d0e22085db094b220055c09d7e06e156580da34a54aaae80b",
+      "phase/step.c": "70beb5953a681430f9a611ba7ba158795db79d08b31cf6c9f536ff29365ea243",
+      "delay/control.py": "2786e9cca249411deafc470bd7364d0a2fe5873603b37ffdb54c1e374e66ff2b",
+      "delay/train.py": "749a2b62797435f20735c9d064dc90e140f1c1541bf8382cf80b3a44cf9539a5"
+    },
+    "parity_sha256": null,
+    "lanes": [
+      16,
+      16,
+      32
+    ],
+    "delays_ms": [
+      0,
+      20,
+      40
+    ],
+    "epochs": 4,
+    "minibatch": 256,
+    "gamma": 0.98,
+    "gae": 0.95,
+    "clip": 0.2,
+    "platform": {
+      "python": "3.12.3",
+      "mujoco": "3.3.7",
+      "numpy": "2.2.6",
+      "torch": "2.15.0+cpu",
+      "optimizer": "cpu",
+      "forecast": "native-cpu",
+      "device": "cpu",
+      "plant": "cpu",
+      "machine": "x86_64"
+    }
+  },
+  "native-unaware-0": {
+    "points": [
+      0,
+      80,
+      160,
+      240,
+      320,
+      480,
+      640
+    ],
+    "arm": "tracking",
+    "mode": "unaware",
+    "batch": 64,
+    "horizon": 8,
+    "seed": 0,
+    "threads": 6,
+    "noise": 0.27,
+    "lr": 0.09,
+    "reference": "601a26e72c173a2fc355a36fe5e3cae6c141bb190970de447c4aee0a24c9264b",
+    "protocol": "delay-ppo-v1",
+    "backend": "native",
+    "source": {
+      "world.py": "a8949627a838f3eac4b927def0aa3322a840f9a280b417586a7412046531b9e2",
+      "body.py": "64730b125ea3fea4c787732eaa4e023bb54c6c36c7d6986a593b6b4a92097ec3",
+      "motion.py": "65cf1e92046865d2e21b141df2bece45fae28d2713fdfcedc39d2ac30bbacb0e",
+      "planning.py": "cdf0de8c39ec8d3f850415b9ae8dbbd31ab7f9c7fa29c8f1f837219a0ea7b587",
+      "gait.py": "6a4c37e776237dc9dd812291568cf8b17d849a6f7278ae0dc3bf01e8c37f470b",
+      "phase/ppo.py": "65b5b653484162a587b76693a5d8f2f1b9aa530cef956dce74519eaba3b11517",
+      "phase/native.py": "3447e7e3e57e7e9d0e22085db094b220055c09d7e06e156580da34a54aaae80b",
+      "phase/step.c": "70beb5953a681430f9a611ba7ba158795db79d08b31cf6c9f536ff29365ea243",
+      "delay/control.py": "2786e9cca249411deafc470bd7364d0a2fe5873603b37ffdb54c1e374e66ff2b",
+      "delay/train.py": "749a2b62797435f20735c9d064dc90e140f1c1541bf8382cf80b3a44cf9539a5"
+    },
+    "parity_sha256": null,
+    "lanes": [
+      16,
+      16,
+      32
+    ],
+    "delays_ms": [
+      0,
+      20,
+      40
+    ],
+    "epochs": 4,
+    "minibatch": 256,
+    "gamma": 0.98,
+    "gae": 0.95,
+    "clip": 0.2,
+    "platform": {
+      "python": "3.12.3",
+      "mujoco": "3.3.7",
+      "numpy": "2.2.6",
+      "torch": "2.15.0+cpu",
+      "optimizer": "cpu",
+      "forecast": "native-cpu",
+      "device": "cpu",
+      "plant": "cpu",
+      "machine": "x86_64"
+    }
+  },
+  "native-unaware-1": {
+    "points": [
+      0,
+      80,
+      160,
+      240,
+      320,
+      480,
+      640
+    ],
+    "arm": "tracking",
+    "mode": "unaware",
+    "batch": 64,
+    "horizon": 8,
+    "seed": 1,
+    "threads": 6,
+    "noise": 0.27,
+    "lr": 0.09,
+    "reference": "601a26e72c173a2fc355a36fe5e3cae6c141bb190970de447c4aee0a24c9264b",
+    "protocol": "delay-ppo-v1",
+    "backend": "native",
+    "source": {
+      "world.py": "a8949627a838f3eac4b927def0aa3322a840f9a280b417586a7412046531b9e2",
+      "body.py": "64730b125ea3fea4c787732eaa4e023bb54c6c36c7d6986a593b6b4a92097ec3",
+      "motion.py": "65cf1e92046865d2e21b141df2bece45fae28d2713fdfcedc39d2ac30bbacb0e",
+      "planning.py": "cdf0de8c39ec8d3f850415b9ae8dbbd31ab7f9c7fa29c8f1f837219a0ea7b587",
+      "gait.py": "6a4c37e776237dc9dd812291568cf8b17d849a6f7278ae0dc3bf01e8c37f470b",
+      "phase/ppo.py": "65b5b653484162a587b76693a5d8f2f1b9aa530cef956dce74519eaba3b11517",
+      "phase/native.py": "3447e7e3e57e7e9d0e22085db094b220055c09d7e06e156580da34a54aaae80b",
+      "phase/step.c": "70beb5953a681430f9a611ba7ba158795db79d08b31cf6c9f536ff29365ea243",
+      "delay/control.py": "2786e9cca249411deafc470bd7364d0a2fe5873603b37ffdb54c1e374e66ff2b",
+      "delay/train.py": "749a2b62797435f20735c9d064dc90e140f1c1541bf8382cf80b3a44cf9539a5"
+    },
+    "parity_sha256": null,
+    "lanes": [
+      16,
+      16,
+      32
+    ],
+    "delays_ms": [
+      0,
+      20,
+      40
+    ],
+    "epochs": 4,
+    "minibatch": 256,
+    "gamma": 0.98,
+    "gae": 0.95,
+    "clip": 0.2,
+    "platform": {
+      "python": "3.12.3",
+      "mujoco": "3.3.7",
+      "numpy": "2.2.6",
+      "torch": "2.15.0+cpu",
+      "optimizer": "cpu",
+      "forecast": "native-cpu",
+      "device": "cpu",
+      "plant": "cpu",
+      "machine": "x86_64"
+    }
+  },
+  "native-unaware-2": {
+    "points": [
+      0,
+      80,
+      160,
+      240,
+      320,
+      480,
+      640
+    ],
+    "arm": "tracking",
+    "mode": "unaware",
+    "batch": 64,
+    "horizon": 8,
+    "seed": 2,
+    "threads": 6,
+    "noise": 0.27,
+    "lr": 0.09,
+    "reference": "601a26e72c173a2fc355a36fe5e3cae6c141bb190970de447c4aee0a24c9264b",
+    "protocol": "delay-ppo-v1",
+    "backend": "native",
+    "source": {
+      "world.py": "a8949627a838f3eac4b927def0aa3322a840f9a280b417586a7412046531b9e2",
+      "body.py": "64730b125ea3fea4c787732eaa4e023bb54c6c36c7d6986a593b6b4a92097ec3",
+      "motion.py": "65cf1e92046865d2e21b141df2bece45fae28d2713fdfcedc39d2ac30bbacb0e",
+      "planning.py": "cdf0de8c39ec8d3f850415b9ae8dbbd31ab7f9c7fa29c8f1f837219a0ea7b587",
+      "gait.py": "6a4c37e776237dc9dd812291568cf8b17d849a6f7278ae0dc3bf01e8c37f470b",
+      "phase/ppo.py": "65b5b653484162a587b76693a5d8f2f1b9aa530cef956dce74519eaba3b11517",
+      "phase/native.py": "3447e7e3e57e7e9d0e22085db094b220055c09d7e06e156580da34a54aaae80b",
+      "phase/step.c": "70beb5953a681430f9a611ba7ba158795db79d08b31cf6c9f536ff29365ea243",
+      "delay/control.py": "2786e9cca249411deafc470bd7364d0a2fe5873603b37ffdb54c1e374e66ff2b",
+      "delay/train.py": "749a2b62797435f20735c9d064dc90e140f1c1541bf8382cf80b3a44cf9539a5"
+    },
+    "parity_sha256": null,
+    "lanes": [
+      16,
+      16,
+      32
+    ],
+    "delays_ms": [
+      0,
+      20,
+      40
+    ],
+    "epochs": 4,
+    "minibatch": 256,
+    "gamma": 0.98,
+    "gae": 0.95,
+    "clip": 0.2,
+    "platform": {
+      "python": "3.12.3",
+      "mujoco": "3.3.7",
+      "numpy": "2.2.6",
+      "torch": "2.15.0+cpu",
+      "optimizer": "cpu",
+      "forecast": "native-cpu",
+      "device": "cpu",
+      "plant": "cpu",
+      "machine": "x86_64"
+    }
+  },
+  "mjx-calibrated-0": {
+    "points": [
+      0,
+      80,
+      160,
+      240,
+      320,
+      480,
+      640
+    ],
+    "arm": "tracking",
+    "mode": "calibrated",
+    "batch": 64,
+    "horizon": 8,
+    "seed": 0,
+    "threads": 6,
+    "noise": 0.27,
+    "lr": 0.09,
+    "reference": "601a26e72c173a2fc355a36fe5e3cae6c141bb190970de447c4aee0a24c9264b",
+    "protocol": "delay-ppo-v1",
+    "backend": "mjx",
+    "source": {
+      "world.py": "a8949627a838f3eac4b927def0aa3322a840f9a280b417586a7412046531b9e2",
+      "body.py": "64730b125ea3fea4c787732eaa4e023bb54c6c36c7d6986a593b6b4a92097ec3",
+      "motion.py": "65cf1e92046865d2e21b141df2bece45fae28d2713fdfcedc39d2ac30bbacb0e",
+      "planning.py": "cdf0de8c39ec8d3f850415b9ae8dbbd31ab7f9c7fa29c8f1f837219a0ea7b587",
+      "gait.py": "6a4c37e776237dc9dd812291568cf8b17d849a6f7278ae0dc3bf01e8c37f470b",
+      "phase/ppo.py": "65b5b653484162a587b76693a5d8f2f1b9aa530cef956dce74519eaba3b11517",
+      "phase/native.py": "3447e7e3e57e7e9d0e22085db094b220055c09d7e06e156580da34a54aaae80b",
+      "phase/step.c": "70beb5953a681430f9a611ba7ba158795db79d08b31cf6c9f536ff29365ea243",
+      "delay/control.py": "2786e9cca249411deafc470bd7364d0a2fe5873603b37ffdb54c1e374e66ff2b",
+      "delay/train.py": "749a2b62797435f20735c9d064dc90e140f1c1541bf8382cf80b3a44cf9539a5",
+      "delay/mjx.py": "985deec709dfb0c6a73c6a744a93927119a148f61dcd03503291a5a182b188d0"
+    },
+    "parity_sha256": "7a27ba075bda08f23443ca042a5300f50030323916d06f15738e8507591d452e",
+    "lanes": [
+      16,
+      16,
+      32
+    ],
+    "delays_ms": [
+      0,
+      20,
+      40
+    ],
+    "epochs": 4,
+    "minibatch": 256,
+    "gamma": 0.98,
+    "gae": 0.95,
+    "clip": 0.2,
+    "platform": {
+      "python": "3.12.3",
+      "mujoco": "3.3.7",
+      "numpy": "2.2.6",
+      "torch": "2.15.0+cpu",
+      "optimizer": "cpu",
+      "forecast": "native-cpu",
+      "device": "cpu",
+      "plant": "cpu",
+      "machine": "x86_64"
+    }
+  }
+}

@@ -1,0 +1,1019 @@
+artifact,path,read_at,definition_id,term,unit_or_kind,observed_in
+audit_N.json,bootstrap.nominal.student_minus_neutral.mean_reach_error.ci95,Across independent fits,D260,ci95,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_neutral.mean_reach_error.median,Across independent fits,D259,median,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_neutral.mean_reach_error.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+audit_N.json,bootstrap.nominal.student_minus_neutral.return.ci95,Across independent fits,D260,ci95,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_neutral.return.median,Across independent fits,D259,median,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_neutral.return.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+audit_N.json,bootstrap.nominal.student_minus_neutral.steps.ci95,Across independent fits,D260,ci95,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_neutral.steps.median,Across independent fits,D259,median,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_neutral.steps.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+audit_N.json,bootstrap.nominal.student_minus_neutral.terminated.ci95,Across independent fits,D260,ci95,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_neutral.terminated.median,Across independent fits,D259,median,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_neutral.terminated.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+audit_N.json,bootstrap.nominal.student_minus_neutral.tracking_rmse.ci95,Across independent fits,D260,ci95,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_neutral.tracking_rmse.median,Across independent fits,D259,median,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_neutral.tracking_rmse.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+audit_N.json,bootstrap.nominal.student_minus_teacher.mean_reach_error.ci95,Across independent fits,D260,ci95,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_teacher.mean_reach_error.median,Across independent fits,D259,median,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_teacher.mean_reach_error.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+audit_N.json,bootstrap.nominal.student_minus_teacher.return.ci95,Across independent fits,D260,ci95,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_teacher.return.median,Across independent fits,D259,median,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_teacher.return.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+audit_N.json,bootstrap.nominal.student_minus_teacher.steps.ci95,Across independent fits,D260,ci95,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_teacher.steps.median,Across independent fits,D259,median,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_teacher.steps.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+audit_N.json,bootstrap.nominal.student_minus_teacher.terminated.ci95,Across independent fits,D260,ci95,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_teacher.terminated.median,Across independent fits,D259,median,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_teacher.terminated.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+audit_N.json,bootstrap.nominal.student_minus_teacher.tracking_rmse.ci95,Across independent fits,D260,ci95,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_teacher.tracking_rmse.median,Across independent fits,D259,median,metric units,M1
+audit_N.json,bootstrap.nominal.student_minus_teacher.tracking_rmse.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+audit_N.json,bootstrap.nominal.teacher_minus_neutral.mean_reach_error.ci95,Across independent fits,D260,ci95,metric units,M1
+audit_N.json,bootstrap.nominal.teacher_minus_neutral.mean_reach_error.median,Across independent fits,D259,median,metric units,M1
+audit_N.json,bootstrap.nominal.teacher_minus_neutral.mean_reach_error.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+audit_N.json,bootstrap.nominal.teacher_minus_neutral.return.ci95,Across independent fits,D260,ci95,metric units,M1
+audit_N.json,bootstrap.nominal.teacher_minus_neutral.return.median,Across independent fits,D259,median,metric units,M1
+audit_N.json,bootstrap.nominal.teacher_minus_neutral.return.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+audit_N.json,bootstrap.nominal.teacher_minus_neutral.steps.ci95,Across independent fits,D260,ci95,metric units,M1
+audit_N.json,bootstrap.nominal.teacher_minus_neutral.steps.median,Across independent fits,D259,median,metric units,M1
+audit_N.json,bootstrap.nominal.teacher_minus_neutral.steps.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+audit_N.json,bootstrap.nominal.teacher_minus_neutral.terminated.ci95,Across independent fits,D260,ci95,metric units,M1
+audit_N.json,bootstrap.nominal.teacher_minus_neutral.terminated.median,Across independent fits,D259,median,metric units,M1
+audit_N.json,bootstrap.nominal.teacher_minus_neutral.terminated.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+audit_N.json,bootstrap.nominal.teacher_minus_neutral.tracking_rmse.ci95,Across independent fits,D260,ci95,metric units,M1
+audit_N.json,bootstrap.nominal.teacher_minus_neutral.tracking_rmse.median,Across independent fits,D259,median,metric units,M1
+audit_N.json,bootstrap.nominal.teacher_minus_neutral.tracking_rmse.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+audit_N.json,bootstrap.resamples,Resampling configuration,D256,bootstrap / resamples,draws,M1
+audit_N.json,bootstrap.seed,Resampling configuration,D256,bootstrap / resamples,RNG seed,M1
+audit_N.json,bootstrap.unit,Resampling configuration,D257,unit,label,M1
+audit_N.json,config.amp,Shared configuration,D117,amp,flag,M1
+audit_N.json,config.backend,Shared configuration,D159,backend,label,M1
+audit_N.json,config.batch,Shared configuration,D162,batch / batch_size,slots,M1
+audit_N.json,config.evaluation_horizon[],Shared configuration,D230,evaluation_horizon,ticks,M1
+audit_N.json,config.horizon,Shared configuration,D057,horizon,ticks,M1
+audit_N.json,config.prior,Shared configuration,D118,prior,label,M1
+audit_N.json,config.prior_sha256,Shared configuration,D119,prior_sha256,digest,M1
+audit_N.json,config.steps,Shared configuration,D167,env_steps,transitions,M1
+audit_N.json,config.updates,Shared configuration,D163,updates,blocks,M1
+audit_N.json,minimal_results,Report metadata or summary,D262,minimal_results,text,M1
+audit_N.json,runs[].checkpoint,One training seed,D204,checkpoint,digest,M1
+audit_N.json,runs[].contrasts.student_minus_neutral.mean_reach_error,Mean paired difference within fit,D070,mean_reach_error,m,M1
+audit_N.json,runs[].contrasts.student_minus_neutral.return,Mean paired difference within fit,D061,return,reward,M1
+audit_N.json,runs[].contrasts.student_minus_neutral.steps,Mean paired difference within fit,D056,steps,ticks,M1
+audit_N.json,runs[].contrasts.student_minus_neutral.terminated,Mean paired difference within fit,D058,terminated,fraction,M1
+audit_N.json,runs[].contrasts.student_minus_neutral.tracking_rmse,Mean paired difference within fit,D072,tracking_rmse,m/s,M1
+audit_N.json,runs[].contrasts.student_minus_teacher.mean_reach_error,Mean paired difference within fit,D070,mean_reach_error,m,M1
+audit_N.json,runs[].contrasts.student_minus_teacher.return,Mean paired difference within fit,D061,return,reward,M1
+audit_N.json,runs[].contrasts.student_minus_teacher.steps,Mean paired difference within fit,D056,steps,ticks,M1
+audit_N.json,runs[].contrasts.student_minus_teacher.terminated,Mean paired difference within fit,D058,terminated,fraction,M1
+audit_N.json,runs[].contrasts.student_minus_teacher.tracking_rmse,Mean paired difference within fit,D072,tracking_rmse,m/s,M1
+audit_N.json,runs[].contrasts.teacher_minus_neutral.mean_reach_error,Mean paired difference within fit,D070,mean_reach_error,m,M1
+audit_N.json,runs[].contrasts.teacher_minus_neutral.return,Mean paired difference within fit,D061,return,reward,M1
+audit_N.json,runs[].contrasts.teacher_minus_neutral.steps,Mean paired difference within fit,D056,steps,ticks,M1
+audit_N.json,runs[].contrasts.teacher_minus_neutral.terminated,Mean paired difference within fit,D058,terminated,fraction,M1
+audit_N.json,runs[].contrasts.teacher_minus_neutral.tracking_rmse,Mean paired difference within fit,D072,tracking_rmse,m/s,M1
+audit_N.json,runs[].export.budgets.env_steps,Student fit or export,D167,env_steps,transitions,M1
+audit_N.json,runs[].export.budgets.student_grad_steps,Student fit or export,D169,student_grad_steps,updates,M1
+audit_N.json,runs[].export.budgets.teacher_queries,Student fit or export,D168,teacher_queries,calls,M1
+audit_N.json,runs[].export.fit_loss,Student fit or export,D144,fit_loss,loss,M1
+audit_N.json,runs[].export.holdout_action_mse,Student fit or export,D146,holdout_action_mse / heldout_action_mse,normalised²,M1
+audit_N.json,runs[].export.max_abs_export_error,Student fit or export,D149,max_abs_export_error / onnx_max_abs_diff,absolute,M1
+audit_N.json,runs[].export.onnx_cpu_batch1_ms.p50,Student fit or export,D152,p50 / onnx_p50_ms,ms,M1
+audit_N.json,runs[].export.onnx_cpu_batch1_ms.p95,Student fit or export,D153,p95 / onnx_p95_ms,ms,M1
+audit_N.json,runs[].export.onnx_cpu_batch1_ms.p99,Student fit or export,D154,p99 / onnx_p99_ms,ms,M1
+audit_N.json,runs[].manifest_verified,One training seed,D207,manifest_verified,flag,M1
+audit_N.json,runs[].nominal.neutral.early_window_n,Nominal group within fit,D083,early_window_n,episodes,M1
+audit_N.json,runs[].nominal.neutral.falls,Nominal group within fit,D234,falls,events,M1
+audit_N.json,runs[].nominal.neutral.falls_per_100_ticks,Nominal group within fit,D238,falls_per_100_ticks,events/100 ticks,M1
+audit_N.json,runs[].nominal.neutral.first_25_reach_m,Nominal group within fit,D081,first_25_reach_m,m,M1
+audit_N.json,runs[].nominal.neutral.first_25_tracking_rmse,Nominal group within fit,D082,first_25_tracking_rmse,m/s,M1
+audit_N.json,runs[].nominal.neutral.mean_return,Nominal group within fit,D239,mean_return,reward,M1
+audit_N.json,runs[].nominal.neutral.mean_steps,Nominal group within fit,D236,mean_steps,ticks,M1
+audit_N.json,runs[].nominal.neutral.median_steps,Nominal group within fit,D237,median_steps,ticks,M1
+audit_N.json,runs[].nominal.neutral.n,Nominal group within fit,D231,n,count,M1
+audit_N.json,runs[].nominal.neutral.pooled_tracking_rmse,Nominal group within fit,D243,pooled_tracking_rmse,m/s,M1
+audit_N.json,runs[].nominal.neutral.reach_m,Nominal group within fit,D241,reach_m,m,M1
+audit_N.json,runs[].nominal.neutral.reward_per_tick,Nominal group within fit,D240,reward_per_tick,reward/tick,M1
+audit_N.json,runs[].nominal.neutral.survival_rate,Nominal group within fit,D235,survival_rate,fraction,M1
+audit_N.json,runs[].nominal.neutral.tick_weighted_reach_m,Nominal group within fit,D242,tick_weighted_reach_m,m,M1
+audit_N.json,runs[].nominal.neutral.tracking_rmse,Nominal group within fit,D072,tracking_rmse,m/s,M1
+audit_N.json,runs[].nominal.student.early_window_n,Nominal group within fit,D083,early_window_n,episodes,M1
+audit_N.json,runs[].nominal.student.falls,Nominal group within fit,D234,falls,events,M1
+audit_N.json,runs[].nominal.student.falls_per_100_ticks,Nominal group within fit,D238,falls_per_100_ticks,events/100 ticks,M1
+audit_N.json,runs[].nominal.student.first_25_reach_m,Nominal group within fit,D081,first_25_reach_m,m,M1
+audit_N.json,runs[].nominal.student.first_25_tracking_rmse,Nominal group within fit,D082,first_25_tracking_rmse,m/s,M1
+audit_N.json,runs[].nominal.student.mean_return,Nominal group within fit,D239,mean_return,reward,M1
+audit_N.json,runs[].nominal.student.mean_steps,Nominal group within fit,D236,mean_steps,ticks,M1
+audit_N.json,runs[].nominal.student.median_steps,Nominal group within fit,D237,median_steps,ticks,M1
+audit_N.json,runs[].nominal.student.n,Nominal group within fit,D231,n,count,M1
+audit_N.json,runs[].nominal.student.pooled_tracking_rmse,Nominal group within fit,D243,pooled_tracking_rmse,m/s,M1
+audit_N.json,runs[].nominal.student.reach_m,Nominal group within fit,D241,reach_m,m,M1
+audit_N.json,runs[].nominal.student.reward_per_tick,Nominal group within fit,D240,reward_per_tick,reward/tick,M1
+audit_N.json,runs[].nominal.student.survival_rate,Nominal group within fit,D235,survival_rate,fraction,M1
+audit_N.json,runs[].nominal.student.tick_weighted_reach_m,Nominal group within fit,D242,tick_weighted_reach_m,m,M1
+audit_N.json,runs[].nominal.student.tracking_rmse,Nominal group within fit,D072,tracking_rmse,m/s,M1
+audit_N.json,runs[].nominal.teacher.early_window_n,Nominal group within fit,D083,early_window_n,episodes,M1
+audit_N.json,runs[].nominal.teacher.falls,Nominal group within fit,D234,falls,events,M1
+audit_N.json,runs[].nominal.teacher.falls_per_100_ticks,Nominal group within fit,D238,falls_per_100_ticks,events/100 ticks,M1
+audit_N.json,runs[].nominal.teacher.first_25_reach_m,Nominal group within fit,D081,first_25_reach_m,m,M1
+audit_N.json,runs[].nominal.teacher.first_25_tracking_rmse,Nominal group within fit,D082,first_25_tracking_rmse,m/s,M1
+audit_N.json,runs[].nominal.teacher.mean_return,Nominal group within fit,D239,mean_return,reward,M1
+audit_N.json,runs[].nominal.teacher.mean_steps,Nominal group within fit,D236,mean_steps,ticks,M1
+audit_N.json,runs[].nominal.teacher.median_steps,Nominal group within fit,D237,median_steps,ticks,M1
+audit_N.json,runs[].nominal.teacher.n,Nominal group within fit,D231,n,count,M1
+audit_N.json,runs[].nominal.teacher.pooled_tracking_rmse,Nominal group within fit,D243,pooled_tracking_rmse,m/s,M1
+audit_N.json,runs[].nominal.teacher.reach_m,Nominal group within fit,D241,reach_m,m,M1
+audit_N.json,runs[].nominal.teacher.reward_per_tick,Nominal group within fit,D240,reward_per_tick,reward/tick,M1
+audit_N.json,runs[].nominal.teacher.survival_rate,Nominal group within fit,D235,survival_rate,fraction,M1
+audit_N.json,runs[].nominal.teacher.tick_weighted_reach_m,Nominal group within fit,D242,tick_weighted_reach_m,m,M1
+audit_N.json,runs[].nominal.teacher.tracking_rmse,Nominal group within fit,D072,tracking_rmse,m/s,M1
+audit_N.json,runs[].push_recovery[].assigned,Pulse group within fit,D246,assigned,episodes,M1
+audit_N.json,runs[].push_recovery[].delay_ms,Pulse group within fit,D023,delay_ms,ms,M1
+audit_N.json,runs[].push_recovery[].exposed,Pulse group within fit,D248,exposed / push_exposed,episodes,M1
+audit_N.json,runs[].push_recovery[].exposed_outcomes.early_window_n,Pulse group within fit,D083,early_window_n,episodes,M1
+audit_N.json,runs[].push_recovery[].exposed_outcomes.falls,Pulse group within fit,D234,falls,events,M1
+audit_N.json,runs[].push_recovery[].exposed_outcomes.falls_per_100_ticks,Pulse group within fit,D238,falls_per_100_ticks,events/100 ticks,M1
+audit_N.json,runs[].push_recovery[].exposed_outcomes.first_25_reach_m,Pulse group within fit,D081,first_25_reach_m,m,M1
+audit_N.json,runs[].push_recovery[].exposed_outcomes.first_25_tracking_rmse,Pulse group within fit,D082,first_25_tracking_rmse,m/s,M1
+audit_N.json,runs[].push_recovery[].exposed_outcomes.mean_return,Pulse group within fit,D239,mean_return,reward,M1
+audit_N.json,runs[].push_recovery[].exposed_outcomes.mean_steps,Pulse group within fit,D236,mean_steps,ticks,M1
+audit_N.json,runs[].push_recovery[].exposed_outcomes.median_steps,Pulse group within fit,D237,median_steps,ticks,M1
+audit_N.json,runs[].push_recovery[].exposed_outcomes.n,Pulse group within fit,D231,n,count,M1
+audit_N.json,runs[].push_recovery[].exposed_outcomes.pooled_tracking_rmse,Pulse group within fit,D243,pooled_tracking_rmse,m/s,M1
+audit_N.json,runs[].push_recovery[].exposed_outcomes.reach_m,Pulse group within fit,D241,reach_m,m,M1
+audit_N.json,runs[].push_recovery[].exposed_outcomes.reward_per_tick,Pulse group within fit,D240,reward_per_tick,reward/tick,M1
+audit_N.json,runs[].push_recovery[].exposed_outcomes.survival_rate,Pulse group within fit,D235,survival_rate,fraction,M1
+audit_N.json,runs[].push_recovery[].exposed_outcomes.tick_weighted_reach_m,Pulse group within fit,D242,tick_weighted_reach_m,m,M1
+audit_N.json,runs[].push_recovery[].exposed_outcomes.tracking_rmse,Pulse group within fit,D072,tracking_rmse,m/s,M1
+audit_N.json,runs[].push_recovery[].fully_exposed,Pulse group within fit,D249,fully_exposed,episodes,M1
+audit_N.json,runs[].push_recovery[].horizon_survivors,Pulse group within fit,D250,horizon_survivors,episodes,M1
+audit_N.json,runs[].push_recovery[].paired_controls,Pulse group within fit,D251,paired_controls,pairs,M1
+audit_N.json,runs[].push_recovery[].policy,Pulse group within fit,D054,policy,identifier,M1
+audit_N.json,runs[].push_recovery[].pre_push_dropped,Pulse group within fit,D247,pre_push_dropped,episodes,M1
+audit_N.json,runs[].push_recovery[].push_minus_no_push.mean_reach_error,Mean paired difference within fit,D070,mean_reach_error,m,M1
+audit_N.json,runs[].push_recovery[].push_minus_no_push.return,Mean paired difference within fit,D061,return,reward,M1
+audit_N.json,runs[].push_recovery[].push_minus_no_push.steps,Mean paired difference within fit,D056,steps,ticks,M1
+audit_N.json,runs[].push_recovery[].push_minus_no_push.terminated,Mean paired difference within fit,D058,terminated,fraction,M1
+audit_N.json,runs[].push_recovery[].push_minus_no_push.tracking_rmse,Mean paired difference within fit,D072,tracking_rmse,m/s,M1
+audit_N.json,runs[].push_recovery[].push_scale,Pulse group within fit,D049,push_scale,factor,M1
+audit_N.json,runs[].round_comparison,One training seed,D254,round_comparison,optional record,M1
+audit_N.json,runs[].sensitivity[].delay_ms,Unpushed condition within fit,D023,delay_ms,ms,M1
+audit_N.json,runs[].sensitivity[].friction,Unpushed condition within fit,D035,friction,coefficient,M1
+audit_N.json,runs[].sensitivity[].minus_nominal.mean_reach_error,Mean paired difference within fit,D070,mean_reach_error,m,M1
+audit_N.json,runs[].sensitivity[].minus_nominal.return,Mean paired difference within fit,D061,return,reward,M1
+audit_N.json,runs[].sensitivity[].minus_nominal.steps,Mean paired difference within fit,D056,steps,ticks,M1
+audit_N.json,runs[].sensitivity[].minus_nominal.terminated,Mean paired difference within fit,D058,terminated,fraction,M1
+audit_N.json,runs[].sensitivity[].minus_nominal.tracking_rmse,Mean paired difference within fit,D072,tracking_rmse,m/s,M1
+audit_N.json,runs[].sensitivity[].policy,Unpushed condition within fit,D054,policy,identifier,M1
+audit_N.json,runs[].sensitivity[].summary.early_window_n,Unpushed condition within fit,D083,early_window_n,episodes,M1
+audit_N.json,runs[].sensitivity[].summary.falls,Unpushed condition within fit,D234,falls,events,M1
+audit_N.json,runs[].sensitivity[].summary.falls_per_100_ticks,Unpushed condition within fit,D238,falls_per_100_ticks,events/100 ticks,M1
+audit_N.json,runs[].sensitivity[].summary.first_25_reach_m,Unpushed condition within fit,D081,first_25_reach_m,m,M1
+audit_N.json,runs[].sensitivity[].summary.first_25_tracking_rmse,Unpushed condition within fit,D082,first_25_tracking_rmse,m/s,M1
+audit_N.json,runs[].sensitivity[].summary.mean_return,Unpushed condition within fit,D239,mean_return,reward,M1
+audit_N.json,runs[].sensitivity[].summary.mean_steps,Unpushed condition within fit,D236,mean_steps,ticks,M1
+audit_N.json,runs[].sensitivity[].summary.median_steps,Unpushed condition within fit,D237,median_steps,ticks,M1
+audit_N.json,runs[].sensitivity[].summary.n,Unpushed condition within fit,D231,n,count,M1
+audit_N.json,runs[].sensitivity[].summary.pooled_tracking_rmse,Unpushed condition within fit,D243,pooled_tracking_rmse,m/s,M1
+audit_N.json,runs[].sensitivity[].summary.reach_m,Unpushed condition within fit,D241,reach_m,m,M1
+audit_N.json,runs[].sensitivity[].summary.reward_per_tick,Unpushed condition within fit,D240,reward_per_tick,reward/tick,M1
+audit_N.json,runs[].sensitivity[].summary.survival_rate,Unpushed condition within fit,D235,survival_rate,fraction,M1
+audit_N.json,runs[].sensitivity[].summary.tick_weighted_reach_m,Unpushed condition within fit,D242,tick_weighted_reach_m,m,M1
+audit_N.json,runs[].sensitivity[].summary.tracking_rmse,Unpushed condition within fit,D072,tracking_rmse,m/s,M1
+audit_N.json,runs[].train_seed,One training seed,D225,training_seed / train_seed,replicate,M1
+audit_N.json,worst_nominal_pair.delta_ticks,Minimum nominal duration difference,D261,worst_nominal_pair / delta_ticks,ticks,M1
+audit_N.json,worst_nominal_pair.reset_seed,Minimum nominal duration difference,D226,reset_seed,start,M1
+audit_N.json,worst_nominal_pair.train_seed,Minimum nominal duration difference,D225,training_seed / train_seed,replicate,M1
+baseline.json,actual_steps,Gym baseline,D269,actual_steps,transitions,CPU Repo T4
+baseline.json,algorithm,Gym baseline,D264,algorithm,name,CPU Repo T4
+baseline.json,batch_size,Gym baseline,D162,batch / batch_size,minibatch rows,CPU Repo T4
+baseline.json,cloning.action_mse,Gym baseline,D275,action_mse,action²,CPU Repo T4
+baseline.json,cloning.env_id,Gym baseline,D263,env_id,identifier,CPU Repo T4
+baseline.json,cloning.epochs,Gym baseline,D272,epochs,passes,CPU Repo T4
+baseline.json,cloning.holdout_samples,Gym baseline,D274,holdout_samples,rows,CPU Repo T4
+baseline.json,cloning.holdout_seed,Gym baseline,D273,holdout_seed,RNG start,CPU Repo T4
+baseline.json,cloning.samples,Gym baseline,D271,samples,labels,CPU Repo T4
+baseline.json,cloning.seed,Gym baseline,D055,seed,integer,CPU Repo T4
+baseline.json,cloning.student,Gym baseline,D136,student,filename or actor,CPU Repo T4
+baseline.json,cloning.zero_action_mse,Gym baseline,D276,zero_action_mse,action²,CPU Repo T4
+baseline.json,device,Gym baseline,D160,device,label,CPU Repo T4
+baseline.json,env_id,Gym baseline,D263,env_id,identifier,CPU Repo T4
+baseline.json,model,Gym baseline,D265,model,filename,CPU Repo T4
+baseline.json,n_envs,Gym baseline,D266,n_envs,slots,CPU Repo T4
+baseline.json,n_steps,Gym baseline,D267,n_steps,ticks per slot,CPU Repo T4
+baseline.json,requested_steps,Gym baseline,D268,requested_steps,transitions,CPU Repo T4
+baseline.json,seed,Gym baseline,D055,seed,integer,CPU Repo T4
+baseline.json,summary[].delay,"Condition across resets, episode quantities averaged",D022,delay,ticks,CPU Repo T4
+baseline.json,summary[].endings,"Condition across resets, episode quantities averaged",D233,endings,events,CPU Repo T4
+baseline.json,summary[].episodes,"Condition across resets, episode quantities averaged",D232,episodes,count or rows,CPU Repo T4
+baseline.json,summary[].friction,"Condition across resets, episode quantities averaged",D035,friction,coefficient,CPU Repo T4
+baseline.json,summary[].mean_x_velocity,"Condition across resets, episode quantities averaged",D071,mean_x_velocity,m/s,CPU Repo T4
+baseline.json,summary[].policy,"Condition across resets, episode quantities averaged",D054,policy,identifier,CPU Repo T4
+baseline.json,summary[].return,"Condition across resets, episode quantities averaged",D061,return,reward,CPU Repo T4
+baseline.json,summary[].steps,"Condition across resets, episode quantities averaged",D056,steps,ticks,CPU Repo T4
+baseline_episodes.json,[].delay,One episode,D022,delay,ticks,CPU Repo T4
+baseline_episodes.json,[].dt_seconds,One episode,D212,dt_seconds,s/tick,CPU Repo T4
+baseline_episodes.json,[].env_id,One episode,D263,env_id,identifier,CPU Repo T4
+baseline_episodes.json,[].mean_x_velocity,One episode,D071,mean_x_velocity,m/s,CPU Repo T4
+baseline_episodes.json,[].policy,One episode,D054,policy,identifier,CPU Repo T4
+baseline_episodes.json,[].reason,One episode,D270,reason,label,CPU Repo T4
+baseline_episodes.json,[].return,One episode,D061,return,reward,CPU Repo T4
+baseline_episodes.json,[].seed,One episode,D055,seed,integer,CPU Repo T4
+baseline_episodes.json,[].steps,One episode,D056,steps,ticks,CPU Repo T4
+baseline_episodes.json,[].terminated,One episode,D058,terminated,flag,CPU Repo T4
+baseline_episodes.json,[].truncated,One episode,D059,truncated,flag,CPU Repo T4
+environment.json,platform,Report metadata or summary,D201,platform,label,M1
+environment.json,python,Report metadata or summary,D202,python,version,M1
+environment.json,versions.{package},Report metadata or summary,D200,versions,mapping,M1
+episodes.json,[].chest_mass_factor,One episode,D036,chest_mass_factor,factor,CPU M1 Repo T4
+episodes.json,[].command[],One episode,D037,command,3 components,CPU M1 Repo T4
+episodes.json,[].contact_fraction,One episode,D080,in_contact / contact_fraction,fraction,M1 Repo
+episodes.json,[].decomposed_rewards.action_rate,Signed sum in one episode,D066,action_rate,episode reward sum,M1 Repo
+episodes.json,[].decomposed_rewards.cmd_vel_tracking,Signed sum in one episode,D063,cmd_vel_tracking,episode reward sum,M1 Repo
+episodes.json,[].decomposed_rewards.ctrl_effort,Signed sum in one episode,D067,ctrl_effort,episode reward sum,M1 Repo
+episodes.json,[].decomposed_rewards.reach_reward,Signed sum in one episode,D065,reach_reward,episode reward sum,M1 Repo
+episodes.json,[].decomposed_rewards.upright_cost,Signed sum in one episode,D068,upright_cost,episode reward sum,M1 Repo
+episodes.json,[].decomposed_rewards.yaw_tracking,Signed sum in one episode,D064,yaw_tracking,episode reward sum,M1 Repo
+episodes.json,[].delay,One episode,D022,delay,ticks,CPU M1 Repo T4
+episodes.json,[].delay_ms,One episode,D023,delay_ms,ms,CPU M1 Repo T4
+episodes.json,[].dx_m,One episode,D074,dx_m,m,M1 Repo
+episodes.json,[].dy_m,One episode,D075,dy_m,m,M1 Repo
+episodes.json,[].effort,One episode,D069,effort,normalised²,CPU M1 Repo T4
+episodes.json,[].first_25_reach_m,One episode,D081,first_25_reach_m,m,M1 Repo
+episodes.json,[].first_25_tracking_rmse,One episode,D082,first_25_tracking_rmse,m/s,M1 Repo
+episodes.json,[].friction,One episode,D035,friction,coefficient,CPU M1 Repo T4
+episodes.json,[].horizon,One episode,D057,horizon,ticks,M1 Repo
+episodes.json,[].lateral_drift_ratio,One episode,D076,lateral_drift_ratio,ratio,M1 Repo
+episodes.json,[].mean_action_gap,One episode,D079,action_gap / mean_action_gap,L2,M1 Repo
+episodes.json,[].mean_action_jerk,One episode,D078,applied_delta / mean_action_jerk,L2,M1 Repo
+episodes.json,[].mean_heading_cos,One episode,D073,mean_heading_cos,cosine,M1 Repo
+episodes.json,[].mean_issued_delta,One episode,D077,issued_delta / mean_issued_delta,L2,M1 Repo
+episodes.json,[].mean_reach_error,One episode,D070,mean_reach_error,m,CPU M1 Repo T4
+episodes.json,[].mean_x_velocity,One episode,D071,mean_x_velocity,m/s,CPU M1 Repo T4
+episodes.json,[].policy,One episode,D054,policy,identifier,CPU M1 Repo T4
+episodes.json,[].pulse_start_tick,One episode,D050,pulse_start_tick,tick index,CPU M1 Repo T4
+episodes.json,[].pulse_ticks_observed,One episode,D052,pulse_ticks_observed,0…3 ticks,CPU M1 Repo T4
+episodes.json,[].pulse_xy_newtons[],One episode,D048,pulse_xy_newtons,2 N,CPU M1 Repo T4
+episodes.json,[].push_scale,One episode,D049,push_scale,factor,CPU M1 Repo T4
+episodes.json,[].push_tick,One episode,D051,push_tick,tick index,M1 Repo
+episodes.json,[].return,One episode,D061,return,reward,CPU M1 Repo T4
+episodes.json,[].seed,One episode,D055,seed,integer,CPU M1 Repo T4
+episodes.json,[].steps,One episode,D056,steps,ticks,CPU M1 Repo T4
+episodes.json,[].survived_horizon,One episode,D060,survived_horizon,flag,CPU M1 Repo T4
+episodes.json,[].terminated,One episode,D058,terminated,flag,CPU M1 Repo T4
+episodes.json,[].timing.actor_ms_per_tick,One episode,D192,actor_ms_per_tick,ms/tick,M1 Repo T4
+episodes.json,[].timing.env_step_ms_per_tick,One episode,D193,env_step_ms_per_tick,ms/tick,M1 Repo T4
+episodes.json,[].timing.observation_ms_per_tick,One episode,D191,observation_ms_per_tick,ms/tick,M1 Repo T4
+episodes.json,[].timing.setup_ms,One episode,D190,setup_ms,ms/episode,M1 Repo T4
+episodes.json,[].tracking_rmse,One episode,D072,tracking_rmse,m/s,CPU M1 Repo T4
+episodes.json,[].truncated,One episode,D059,truncated,flag,CPU M1 Repo T4
+gpu-*.csv,index,GPU device sample,D185,index,device ordinal,T4
+gpu-*.csv,memory.total [MiB],GPU device sample,D188,memory.total [MiB],MiB,T4
+gpu-*.csv,memory.used [MiB],GPU device sample,D187,memory.used [MiB],MiB,T4
+gpu-*.csv,name,GPU device sample,D186,name,device label,T4
+gpu-*.csv,timestamp,GPU device sample,D184,timestamp,device sample,T4
+gpu-*.csv,utilization.gpu [%],GPU device sample,D189,utilization.gpu [%],percent,T4
+historical_cpu.json,bootstrap.nominal.student_minus_neutral.mean_reach_error.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_neutral.mean_reach_error.median,Across independent fits,D259,median,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_neutral.mean_reach_error.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_cpu.json,bootstrap.nominal.student_minus_neutral.return.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_neutral.return.median,Across independent fits,D259,median,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_neutral.return.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_cpu.json,bootstrap.nominal.student_minus_neutral.steps.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_neutral.steps.median,Across independent fits,D259,median,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_neutral.steps.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_cpu.json,bootstrap.nominal.student_minus_neutral.terminated.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_neutral.terminated.median,Across independent fits,D259,median,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_neutral.terminated.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_cpu.json,bootstrap.nominal.student_minus_neutral.tracking_rmse.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_neutral.tracking_rmse.median,Across independent fits,D259,median,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_neutral.tracking_rmse.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_cpu.json,bootstrap.nominal.student_minus_teacher.mean_reach_error.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_teacher.mean_reach_error.median,Across independent fits,D259,median,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_teacher.mean_reach_error.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_cpu.json,bootstrap.nominal.student_minus_teacher.return.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_teacher.return.median,Across independent fits,D259,median,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_teacher.return.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_cpu.json,bootstrap.nominal.student_minus_teacher.steps.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_teacher.steps.median,Across independent fits,D259,median,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_teacher.steps.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_cpu.json,bootstrap.nominal.student_minus_teacher.terminated.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_teacher.terminated.median,Across independent fits,D259,median,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_teacher.terminated.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_cpu.json,bootstrap.nominal.student_minus_teacher.tracking_rmse.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_teacher.tracking_rmse.median,Across independent fits,D259,median,metric units,M1
+historical_cpu.json,bootstrap.nominal.student_minus_teacher.tracking_rmse.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_cpu.json,bootstrap.nominal.teacher_minus_neutral.mean_reach_error.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_cpu.json,bootstrap.nominal.teacher_minus_neutral.mean_reach_error.median,Across independent fits,D259,median,metric units,M1
+historical_cpu.json,bootstrap.nominal.teacher_minus_neutral.mean_reach_error.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_cpu.json,bootstrap.nominal.teacher_minus_neutral.return.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_cpu.json,bootstrap.nominal.teacher_minus_neutral.return.median,Across independent fits,D259,median,metric units,M1
+historical_cpu.json,bootstrap.nominal.teacher_minus_neutral.return.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_cpu.json,bootstrap.nominal.teacher_minus_neutral.steps.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_cpu.json,bootstrap.nominal.teacher_minus_neutral.steps.median,Across independent fits,D259,median,metric units,M1
+historical_cpu.json,bootstrap.nominal.teacher_minus_neutral.steps.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_cpu.json,bootstrap.nominal.teacher_minus_neutral.terminated.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_cpu.json,bootstrap.nominal.teacher_minus_neutral.terminated.median,Across independent fits,D259,median,metric units,M1
+historical_cpu.json,bootstrap.nominal.teacher_minus_neutral.terminated.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_cpu.json,bootstrap.nominal.teacher_minus_neutral.tracking_rmse.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_cpu.json,bootstrap.nominal.teacher_minus_neutral.tracking_rmse.median,Across independent fits,D259,median,metric units,M1
+historical_cpu.json,bootstrap.nominal.teacher_minus_neutral.tracking_rmse.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_cpu.json,bootstrap.resamples,Resampling configuration,D256,bootstrap / resamples,draws,M1
+historical_cpu.json,bootstrap.seed,Resampling configuration,D256,bootstrap / resamples,RNG seed,M1
+historical_cpu.json,bootstrap.unit,Resampling configuration,D257,unit,label,M1
+historical_cpu.json,config.amp,Shared configuration,D117,amp,flag,M1
+historical_cpu.json,config.backend,Shared configuration,D159,backend,label,M1
+historical_cpu.json,config.batch,Shared configuration,D162,batch / batch_size,slots,M1
+historical_cpu.json,config.evaluation_horizon[],Shared configuration,D230,evaluation_horizon,ticks,M1
+historical_cpu.json,config.horizon,Shared configuration,D057,horizon,ticks,M1
+historical_cpu.json,config.prior,Shared configuration,D118,prior,label,M1
+historical_cpu.json,config.prior_sha256,Shared configuration,D119,prior_sha256,digest,M1
+historical_cpu.json,config.steps,Shared configuration,D167,env_steps,transitions,M1
+historical_cpu.json,config.updates,Shared configuration,D163,updates,blocks,M1
+historical_cpu.json,minimal_results,Report metadata or summary,D262,minimal_results,text,M1
+historical_cpu.json,runs[].checkpoint,One training seed,D204,checkpoint,digest,M1
+historical_cpu.json,runs[].contrasts.student_minus_neutral.mean_reach_error,Mean paired difference within fit,D070,mean_reach_error,m,M1
+historical_cpu.json,runs[].contrasts.student_minus_neutral.return,Mean paired difference within fit,D061,return,reward,M1
+historical_cpu.json,runs[].contrasts.student_minus_neutral.steps,Mean paired difference within fit,D056,steps,ticks,M1
+historical_cpu.json,runs[].contrasts.student_minus_neutral.terminated,Mean paired difference within fit,D058,terminated,fraction,M1
+historical_cpu.json,runs[].contrasts.student_minus_neutral.tracking_rmse,Mean paired difference within fit,D072,tracking_rmse,m/s,M1
+historical_cpu.json,runs[].contrasts.student_minus_teacher.mean_reach_error,Mean paired difference within fit,D070,mean_reach_error,m,M1
+historical_cpu.json,runs[].contrasts.student_minus_teacher.return,Mean paired difference within fit,D061,return,reward,M1
+historical_cpu.json,runs[].contrasts.student_minus_teacher.steps,Mean paired difference within fit,D056,steps,ticks,M1
+historical_cpu.json,runs[].contrasts.student_minus_teacher.terminated,Mean paired difference within fit,D058,terminated,fraction,M1
+historical_cpu.json,runs[].contrasts.student_minus_teacher.tracking_rmse,Mean paired difference within fit,D072,tracking_rmse,m/s,M1
+historical_cpu.json,runs[].contrasts.teacher_minus_neutral.mean_reach_error,Mean paired difference within fit,D070,mean_reach_error,m,M1
+historical_cpu.json,runs[].contrasts.teacher_minus_neutral.return,Mean paired difference within fit,D061,return,reward,M1
+historical_cpu.json,runs[].contrasts.teacher_minus_neutral.steps,Mean paired difference within fit,D056,steps,ticks,M1
+historical_cpu.json,runs[].contrasts.teacher_minus_neutral.terminated,Mean paired difference within fit,D058,terminated,fraction,M1
+historical_cpu.json,runs[].contrasts.teacher_minus_neutral.tracking_rmse,Mean paired difference within fit,D072,tracking_rmse,m/s,M1
+historical_cpu.json,runs[].export.budgets,Student fit or export,D166,budgets,record,M1
+historical_cpu.json,runs[].export.fit_loss,Student fit or export,D144,fit_loss,loss,M1
+historical_cpu.json,runs[].export.holdout_action_mse,Student fit or export,D146,holdout_action_mse / heldout_action_mse,normalised²,M1
+historical_cpu.json,runs[].export.max_abs_export_error,Student fit or export,D149,max_abs_export_error / onnx_max_abs_diff,absolute,M1
+historical_cpu.json,runs[].export.onnx_cpu_batch1_ms,Student fit or export,D150,onnx_cpu_batch1_ms,ms,M1
+historical_cpu.json,runs[].manifest_verified,One training seed,D207,manifest_verified,flag,M1
+historical_cpu.json,runs[].nominal.neutral.early_window_n,Nominal group within fit,D083,early_window_n,episodes,M1
+historical_cpu.json,runs[].nominal.neutral.falls,Nominal group within fit,D234,falls,events,M1
+historical_cpu.json,runs[].nominal.neutral.falls_per_100_ticks,Nominal group within fit,D238,falls_per_100_ticks,events/100 ticks,M1
+historical_cpu.json,runs[].nominal.neutral.first_25_reach_m,Nominal group within fit,D081,first_25_reach_m,m,M1
+historical_cpu.json,runs[].nominal.neutral.first_25_tracking_rmse,Nominal group within fit,D082,first_25_tracking_rmse,m/s,M1
+historical_cpu.json,runs[].nominal.neutral.mean_return,Nominal group within fit,D239,mean_return,reward,M1
+historical_cpu.json,runs[].nominal.neutral.mean_steps,Nominal group within fit,D236,mean_steps,ticks,M1
+historical_cpu.json,runs[].nominal.neutral.median_steps,Nominal group within fit,D237,median_steps,ticks,M1
+historical_cpu.json,runs[].nominal.neutral.n,Nominal group within fit,D231,n,count,M1
+historical_cpu.json,runs[].nominal.neutral.pooled_tracking_rmse,Nominal group within fit,D243,pooled_tracking_rmse,m/s,M1
+historical_cpu.json,runs[].nominal.neutral.reach_m,Nominal group within fit,D241,reach_m,m,M1
+historical_cpu.json,runs[].nominal.neutral.reward_per_tick,Nominal group within fit,D240,reward_per_tick,reward/tick,M1
+historical_cpu.json,runs[].nominal.neutral.survival_rate,Nominal group within fit,D235,survival_rate,fraction,M1
+historical_cpu.json,runs[].nominal.neutral.tick_weighted_reach_m,Nominal group within fit,D242,tick_weighted_reach_m,m,M1
+historical_cpu.json,runs[].nominal.neutral.tracking_rmse,Nominal group within fit,D072,tracking_rmse,m/s,M1
+historical_cpu.json,runs[].nominal.student.early_window_n,Nominal group within fit,D083,early_window_n,episodes,M1
+historical_cpu.json,runs[].nominal.student.falls,Nominal group within fit,D234,falls,events,M1
+historical_cpu.json,runs[].nominal.student.falls_per_100_ticks,Nominal group within fit,D238,falls_per_100_ticks,events/100 ticks,M1
+historical_cpu.json,runs[].nominal.student.first_25_reach_m,Nominal group within fit,D081,first_25_reach_m,m,M1
+historical_cpu.json,runs[].nominal.student.first_25_tracking_rmse,Nominal group within fit,D082,first_25_tracking_rmse,m/s,M1
+historical_cpu.json,runs[].nominal.student.mean_return,Nominal group within fit,D239,mean_return,reward,M1
+historical_cpu.json,runs[].nominal.student.mean_steps,Nominal group within fit,D236,mean_steps,ticks,M1
+historical_cpu.json,runs[].nominal.student.median_steps,Nominal group within fit,D237,median_steps,ticks,M1
+historical_cpu.json,runs[].nominal.student.n,Nominal group within fit,D231,n,count,M1
+historical_cpu.json,runs[].nominal.student.pooled_tracking_rmse,Nominal group within fit,D243,pooled_tracking_rmse,m/s,M1
+historical_cpu.json,runs[].nominal.student.reach_m,Nominal group within fit,D241,reach_m,m,M1
+historical_cpu.json,runs[].nominal.student.reward_per_tick,Nominal group within fit,D240,reward_per_tick,reward/tick,M1
+historical_cpu.json,runs[].nominal.student.survival_rate,Nominal group within fit,D235,survival_rate,fraction,M1
+historical_cpu.json,runs[].nominal.student.tick_weighted_reach_m,Nominal group within fit,D242,tick_weighted_reach_m,m,M1
+historical_cpu.json,runs[].nominal.student.tracking_rmse,Nominal group within fit,D072,tracking_rmse,m/s,M1
+historical_cpu.json,runs[].nominal.teacher.early_window_n,Nominal group within fit,D083,early_window_n,episodes,M1
+historical_cpu.json,runs[].nominal.teacher.falls,Nominal group within fit,D234,falls,events,M1
+historical_cpu.json,runs[].nominal.teacher.falls_per_100_ticks,Nominal group within fit,D238,falls_per_100_ticks,events/100 ticks,M1
+historical_cpu.json,runs[].nominal.teacher.first_25_reach_m,Nominal group within fit,D081,first_25_reach_m,m,M1
+historical_cpu.json,runs[].nominal.teacher.first_25_tracking_rmse,Nominal group within fit,D082,first_25_tracking_rmse,m/s,M1
+historical_cpu.json,runs[].nominal.teacher.mean_return,Nominal group within fit,D239,mean_return,reward,M1
+historical_cpu.json,runs[].nominal.teacher.mean_steps,Nominal group within fit,D236,mean_steps,ticks,M1
+historical_cpu.json,runs[].nominal.teacher.median_steps,Nominal group within fit,D237,median_steps,ticks,M1
+historical_cpu.json,runs[].nominal.teacher.n,Nominal group within fit,D231,n,count,M1
+historical_cpu.json,runs[].nominal.teacher.pooled_tracking_rmse,Nominal group within fit,D243,pooled_tracking_rmse,m/s,M1
+historical_cpu.json,runs[].nominal.teacher.reach_m,Nominal group within fit,D241,reach_m,m,M1
+historical_cpu.json,runs[].nominal.teacher.reward_per_tick,Nominal group within fit,D240,reward_per_tick,reward/tick,M1
+historical_cpu.json,runs[].nominal.teacher.survival_rate,Nominal group within fit,D235,survival_rate,fraction,M1
+historical_cpu.json,runs[].nominal.teacher.tick_weighted_reach_m,Nominal group within fit,D242,tick_weighted_reach_m,m,M1
+historical_cpu.json,runs[].nominal.teacher.tracking_rmse,Nominal group within fit,D072,tracking_rmse,m/s,M1
+historical_cpu.json,runs[].push_recovery[].assigned,Pulse group within fit,D246,assigned,episodes,M1
+historical_cpu.json,runs[].push_recovery[].delay_ms,Pulse group within fit,D023,delay_ms,ms,M1
+historical_cpu.json,runs[].push_recovery[].exposed,Pulse group within fit,D248,exposed / push_exposed,episodes,M1
+historical_cpu.json,runs[].push_recovery[].exposed_outcomes.early_window_n,Pulse group within fit,D083,early_window_n,episodes,M1
+historical_cpu.json,runs[].push_recovery[].exposed_outcomes.falls,Pulse group within fit,D234,falls,events,M1
+historical_cpu.json,runs[].push_recovery[].exposed_outcomes.falls_per_100_ticks,Pulse group within fit,D238,falls_per_100_ticks,events/100 ticks,M1
+historical_cpu.json,runs[].push_recovery[].exposed_outcomes.first_25_reach_m,Pulse group within fit,D081,first_25_reach_m,m,M1
+historical_cpu.json,runs[].push_recovery[].exposed_outcomes.first_25_tracking_rmse,Pulse group within fit,D082,first_25_tracking_rmse,m/s,M1
+historical_cpu.json,runs[].push_recovery[].exposed_outcomes.mean_return,Pulse group within fit,D239,mean_return,reward,M1
+historical_cpu.json,runs[].push_recovery[].exposed_outcomes.mean_steps,Pulse group within fit,D236,mean_steps,ticks,M1
+historical_cpu.json,runs[].push_recovery[].exposed_outcomes.median_steps,Pulse group within fit,D237,median_steps,ticks,M1
+historical_cpu.json,runs[].push_recovery[].exposed_outcomes.n,Pulse group within fit,D231,n,count,M1
+historical_cpu.json,runs[].push_recovery[].exposed_outcomes.pooled_tracking_rmse,Pulse group within fit,D243,pooled_tracking_rmse,m/s,M1
+historical_cpu.json,runs[].push_recovery[].exposed_outcomes.reach_m,Pulse group within fit,D241,reach_m,m,M1
+historical_cpu.json,runs[].push_recovery[].exposed_outcomes.reward_per_tick,Pulse group within fit,D240,reward_per_tick,reward/tick,M1
+historical_cpu.json,runs[].push_recovery[].exposed_outcomes.survival_rate,Pulse group within fit,D235,survival_rate,fraction,M1
+historical_cpu.json,runs[].push_recovery[].exposed_outcomes.tick_weighted_reach_m,Pulse group within fit,D242,tick_weighted_reach_m,m,M1
+historical_cpu.json,runs[].push_recovery[].exposed_outcomes.tracking_rmse,Pulse group within fit,D072,tracking_rmse,m/s,M1
+historical_cpu.json,runs[].push_recovery[].fully_exposed,Pulse group within fit,D249,fully_exposed,episodes,M1
+historical_cpu.json,runs[].push_recovery[].horizon_survivors,Pulse group within fit,D250,horizon_survivors,episodes,M1
+historical_cpu.json,runs[].push_recovery[].paired_controls,Pulse group within fit,D251,paired_controls,pairs,M1
+historical_cpu.json,runs[].push_recovery[].policy,Pulse group within fit,D054,policy,identifier,M1
+historical_cpu.json,runs[].push_recovery[].pre_push_dropped,Pulse group within fit,D247,pre_push_dropped,episodes,M1
+historical_cpu.json,runs[].push_recovery[].push_minus_no_push.mean_reach_error,Mean paired difference within fit,D070,mean_reach_error,m,M1
+historical_cpu.json,runs[].push_recovery[].push_minus_no_push.return,Mean paired difference within fit,D061,return,reward,M1
+historical_cpu.json,runs[].push_recovery[].push_minus_no_push.steps,Mean paired difference within fit,D056,steps,ticks,M1
+historical_cpu.json,runs[].push_recovery[].push_minus_no_push.terminated,Mean paired difference within fit,D058,terminated,fraction,M1
+historical_cpu.json,runs[].push_recovery[].push_minus_no_push.tracking_rmse,Mean paired difference within fit,D072,tracking_rmse,m/s,M1
+historical_cpu.json,runs[].push_recovery[].push_scale,Pulse group within fit,D049,push_scale,factor,M1
+historical_cpu.json,runs[].round_comparison,One training seed,D254,round_comparison,optional record,M1
+historical_cpu.json,runs[].sensitivity[].delay_ms,Unpushed condition within fit,D023,delay_ms,ms,M1
+historical_cpu.json,runs[].sensitivity[].friction,Unpushed condition within fit,D035,friction,coefficient,M1
+historical_cpu.json,runs[].sensitivity[].minus_nominal.mean_reach_error,Mean paired difference within fit,D070,mean_reach_error,m,M1
+historical_cpu.json,runs[].sensitivity[].minus_nominal.return,Mean paired difference within fit,D061,return,reward,M1
+historical_cpu.json,runs[].sensitivity[].minus_nominal.steps,Mean paired difference within fit,D056,steps,ticks,M1
+historical_cpu.json,runs[].sensitivity[].minus_nominal.terminated,Mean paired difference within fit,D058,terminated,fraction,M1
+historical_cpu.json,runs[].sensitivity[].minus_nominal.tracking_rmse,Mean paired difference within fit,D072,tracking_rmse,m/s,M1
+historical_cpu.json,runs[].sensitivity[].policy,Unpushed condition within fit,D054,policy,identifier,M1
+historical_cpu.json,runs[].sensitivity[].summary.early_window_n,Unpushed condition within fit,D083,early_window_n,episodes,M1
+historical_cpu.json,runs[].sensitivity[].summary.falls,Unpushed condition within fit,D234,falls,events,M1
+historical_cpu.json,runs[].sensitivity[].summary.falls_per_100_ticks,Unpushed condition within fit,D238,falls_per_100_ticks,events/100 ticks,M1
+historical_cpu.json,runs[].sensitivity[].summary.first_25_reach_m,Unpushed condition within fit,D081,first_25_reach_m,m,M1
+historical_cpu.json,runs[].sensitivity[].summary.first_25_tracking_rmse,Unpushed condition within fit,D082,first_25_tracking_rmse,m/s,M1
+historical_cpu.json,runs[].sensitivity[].summary.mean_return,Unpushed condition within fit,D239,mean_return,reward,M1
+historical_cpu.json,runs[].sensitivity[].summary.mean_steps,Unpushed condition within fit,D236,mean_steps,ticks,M1
+historical_cpu.json,runs[].sensitivity[].summary.median_steps,Unpushed condition within fit,D237,median_steps,ticks,M1
+historical_cpu.json,runs[].sensitivity[].summary.n,Unpushed condition within fit,D231,n,count,M1
+historical_cpu.json,runs[].sensitivity[].summary.pooled_tracking_rmse,Unpushed condition within fit,D243,pooled_tracking_rmse,m/s,M1
+historical_cpu.json,runs[].sensitivity[].summary.reach_m,Unpushed condition within fit,D241,reach_m,m,M1
+historical_cpu.json,runs[].sensitivity[].summary.reward_per_tick,Unpushed condition within fit,D240,reward_per_tick,reward/tick,M1
+historical_cpu.json,runs[].sensitivity[].summary.survival_rate,Unpushed condition within fit,D235,survival_rate,fraction,M1
+historical_cpu.json,runs[].sensitivity[].summary.tick_weighted_reach_m,Unpushed condition within fit,D242,tick_weighted_reach_m,m,M1
+historical_cpu.json,runs[].sensitivity[].summary.tracking_rmse,Unpushed condition within fit,D072,tracking_rmse,m/s,M1
+historical_cpu.json,runs[].train_seed,One training seed,D225,training_seed / train_seed,replicate,M1
+historical_cpu.json,worst_nominal_pair.delta_ticks,Minimum nominal duration difference,D261,worst_nominal_pair / delta_ticks,ticks,M1
+historical_cpu.json,worst_nominal_pair.reset_seed,Minimum nominal duration difference,D226,reset_seed,start,M1
+historical_cpu.json,worst_nominal_pair.train_seed,Minimum nominal duration difference,D225,training_seed / train_seed,replicate,M1
+historical_t4.json,bootstrap.nominal.student_minus_neutral.mean_reach_error.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_neutral.mean_reach_error.median,Across independent fits,D259,median,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_neutral.mean_reach_error.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_t4.json,bootstrap.nominal.student_minus_neutral.return.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_neutral.return.median,Across independent fits,D259,median,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_neutral.return.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_t4.json,bootstrap.nominal.student_minus_neutral.steps.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_neutral.steps.median,Across independent fits,D259,median,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_neutral.steps.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_t4.json,bootstrap.nominal.student_minus_neutral.terminated.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_neutral.terminated.median,Across independent fits,D259,median,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_neutral.terminated.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_t4.json,bootstrap.nominal.student_minus_neutral.tracking_rmse.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_neutral.tracking_rmse.median,Across independent fits,D259,median,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_neutral.tracking_rmse.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_t4.json,bootstrap.nominal.student_minus_teacher.mean_reach_error.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_teacher.mean_reach_error.median,Across independent fits,D259,median,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_teacher.mean_reach_error.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_t4.json,bootstrap.nominal.student_minus_teacher.return.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_teacher.return.median,Across independent fits,D259,median,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_teacher.return.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_t4.json,bootstrap.nominal.student_minus_teacher.steps.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_teacher.steps.median,Across independent fits,D259,median,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_teacher.steps.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_t4.json,bootstrap.nominal.student_minus_teacher.terminated.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_teacher.terminated.median,Across independent fits,D259,median,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_teacher.terminated.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_t4.json,bootstrap.nominal.student_minus_teacher.tracking_rmse.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_teacher.tracking_rmse.median,Across independent fits,D259,median,metric units,M1
+historical_t4.json,bootstrap.nominal.student_minus_teacher.tracking_rmse.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_t4.json,bootstrap.nominal.teacher_minus_neutral.mean_reach_error.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_t4.json,bootstrap.nominal.teacher_minus_neutral.mean_reach_error.median,Across independent fits,D259,median,metric units,M1
+historical_t4.json,bootstrap.nominal.teacher_minus_neutral.mean_reach_error.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_t4.json,bootstrap.nominal.teacher_minus_neutral.return.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_t4.json,bootstrap.nominal.teacher_minus_neutral.return.median,Across independent fits,D259,median,metric units,M1
+historical_t4.json,bootstrap.nominal.teacher_minus_neutral.return.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_t4.json,bootstrap.nominal.teacher_minus_neutral.steps.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_t4.json,bootstrap.nominal.teacher_minus_neutral.steps.median,Across independent fits,D259,median,metric units,M1
+historical_t4.json,bootstrap.nominal.teacher_minus_neutral.steps.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_t4.json,bootstrap.nominal.teacher_minus_neutral.terminated.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_t4.json,bootstrap.nominal.teacher_minus_neutral.terminated.median,Across independent fits,D259,median,metric units,M1
+historical_t4.json,bootstrap.nominal.teacher_minus_neutral.terminated.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_t4.json,bootstrap.nominal.teacher_minus_neutral.tracking_rmse.ci95,Across independent fits,D260,ci95,metric units,M1
+historical_t4.json,bootstrap.nominal.teacher_minus_neutral.tracking_rmse.median,Across independent fits,D259,median,metric units,M1
+historical_t4.json,bootstrap.nominal.teacher_minus_neutral.tracking_rmse.per_training_seed.{seed},Within-fit mean paired difference,D258,per_training_seed,mapping,M1
+historical_t4.json,bootstrap.resamples,Resampling configuration,D256,bootstrap / resamples,draws,M1
+historical_t4.json,bootstrap.seed,Resampling configuration,D256,bootstrap / resamples,RNG seed,M1
+historical_t4.json,bootstrap.unit,Resampling configuration,D257,unit,label,M1
+historical_t4.json,config.amp,Shared configuration,D117,amp,flag,M1
+historical_t4.json,config.backend,Shared configuration,D159,backend,label,M1
+historical_t4.json,config.batch,Shared configuration,D162,batch / batch_size,slots,M1
+historical_t4.json,config.evaluation_horizon[],Shared configuration,D230,evaluation_horizon,ticks,M1
+historical_t4.json,config.horizon,Shared configuration,D057,horizon,ticks,M1
+historical_t4.json,config.prior,Shared configuration,D118,prior,label,M1
+historical_t4.json,config.prior_sha256,Shared configuration,D119,prior_sha256,digest,M1
+historical_t4.json,config.steps,Shared configuration,D167,env_steps,transitions,M1
+historical_t4.json,config.updates,Shared configuration,D163,updates,blocks,M1
+historical_t4.json,minimal_results,Report metadata or summary,D262,minimal_results,text,M1
+historical_t4.json,runs[].checkpoint,One training seed,D204,checkpoint,digest,M1
+historical_t4.json,runs[].contrasts.student_minus_neutral.mean_reach_error,Mean paired difference within fit,D070,mean_reach_error,m,M1
+historical_t4.json,runs[].contrasts.student_minus_neutral.return,Mean paired difference within fit,D061,return,reward,M1
+historical_t4.json,runs[].contrasts.student_minus_neutral.steps,Mean paired difference within fit,D056,steps,ticks,M1
+historical_t4.json,runs[].contrasts.student_minus_neutral.terminated,Mean paired difference within fit,D058,terminated,fraction,M1
+historical_t4.json,runs[].contrasts.student_minus_neutral.tracking_rmse,Mean paired difference within fit,D072,tracking_rmse,m/s,M1
+historical_t4.json,runs[].contrasts.student_minus_teacher.mean_reach_error,Mean paired difference within fit,D070,mean_reach_error,m,M1
+historical_t4.json,runs[].contrasts.student_minus_teacher.return,Mean paired difference within fit,D061,return,reward,M1
+historical_t4.json,runs[].contrasts.student_minus_teacher.steps,Mean paired difference within fit,D056,steps,ticks,M1
+historical_t4.json,runs[].contrasts.student_minus_teacher.terminated,Mean paired difference within fit,D058,terminated,fraction,M1
+historical_t4.json,runs[].contrasts.student_minus_teacher.tracking_rmse,Mean paired difference within fit,D072,tracking_rmse,m/s,M1
+historical_t4.json,runs[].contrasts.teacher_minus_neutral.mean_reach_error,Mean paired difference within fit,D070,mean_reach_error,m,M1
+historical_t4.json,runs[].contrasts.teacher_minus_neutral.return,Mean paired difference within fit,D061,return,reward,M1
+historical_t4.json,runs[].contrasts.teacher_minus_neutral.steps,Mean paired difference within fit,D056,steps,ticks,M1
+historical_t4.json,runs[].contrasts.teacher_minus_neutral.terminated,Mean paired difference within fit,D058,terminated,fraction,M1
+historical_t4.json,runs[].contrasts.teacher_minus_neutral.tracking_rmse,Mean paired difference within fit,D072,tracking_rmse,m/s,M1
+historical_t4.json,runs[].export.budgets,Student fit or export,D166,budgets,record,M1
+historical_t4.json,runs[].export.fit_loss,Student fit or export,D144,fit_loss,loss,M1
+historical_t4.json,runs[].export.holdout_action_mse,Student fit or export,D146,holdout_action_mse / heldout_action_mse,normalised²,M1
+historical_t4.json,runs[].export.max_abs_export_error,Student fit or export,D149,max_abs_export_error / onnx_max_abs_diff,absolute,M1
+historical_t4.json,runs[].export.onnx_cpu_batch1_ms.p50,Student fit or export,D152,p50 / onnx_p50_ms,ms,M1
+historical_t4.json,runs[].export.onnx_cpu_batch1_ms.p95,Student fit or export,D153,p95 / onnx_p95_ms,ms,M1
+historical_t4.json,runs[].export.onnx_cpu_batch1_ms.p99,Student fit or export,D154,p99 / onnx_p99_ms,ms,M1
+historical_t4.json,runs[].manifest_verified,One training seed,D207,manifest_verified,flag,M1
+historical_t4.json,runs[].nominal.neutral.early_window_n,Nominal group within fit,D083,early_window_n,episodes,M1
+historical_t4.json,runs[].nominal.neutral.falls,Nominal group within fit,D234,falls,events,M1
+historical_t4.json,runs[].nominal.neutral.falls_per_100_ticks,Nominal group within fit,D238,falls_per_100_ticks,events/100 ticks,M1
+historical_t4.json,runs[].nominal.neutral.first_25_reach_m,Nominal group within fit,D081,first_25_reach_m,m,M1
+historical_t4.json,runs[].nominal.neutral.first_25_tracking_rmse,Nominal group within fit,D082,first_25_tracking_rmse,m/s,M1
+historical_t4.json,runs[].nominal.neutral.mean_return,Nominal group within fit,D239,mean_return,reward,M1
+historical_t4.json,runs[].nominal.neutral.mean_steps,Nominal group within fit,D236,mean_steps,ticks,M1
+historical_t4.json,runs[].nominal.neutral.median_steps,Nominal group within fit,D237,median_steps,ticks,M1
+historical_t4.json,runs[].nominal.neutral.n,Nominal group within fit,D231,n,count,M1
+historical_t4.json,runs[].nominal.neutral.pooled_tracking_rmse,Nominal group within fit,D243,pooled_tracking_rmse,m/s,M1
+historical_t4.json,runs[].nominal.neutral.reach_m,Nominal group within fit,D241,reach_m,m,M1
+historical_t4.json,runs[].nominal.neutral.reward_per_tick,Nominal group within fit,D240,reward_per_tick,reward/tick,M1
+historical_t4.json,runs[].nominal.neutral.survival_rate,Nominal group within fit,D235,survival_rate,fraction,M1
+historical_t4.json,runs[].nominal.neutral.tick_weighted_reach_m,Nominal group within fit,D242,tick_weighted_reach_m,m,M1
+historical_t4.json,runs[].nominal.neutral.tracking_rmse,Nominal group within fit,D072,tracking_rmse,m/s,M1
+historical_t4.json,runs[].nominal.student.early_window_n,Nominal group within fit,D083,early_window_n,episodes,M1
+historical_t4.json,runs[].nominal.student.falls,Nominal group within fit,D234,falls,events,M1
+historical_t4.json,runs[].nominal.student.falls_per_100_ticks,Nominal group within fit,D238,falls_per_100_ticks,events/100 ticks,M1
+historical_t4.json,runs[].nominal.student.first_25_reach_m,Nominal group within fit,D081,first_25_reach_m,m,M1
+historical_t4.json,runs[].nominal.student.first_25_tracking_rmse,Nominal group within fit,D082,first_25_tracking_rmse,m/s,M1
+historical_t4.json,runs[].nominal.student.mean_return,Nominal group within fit,D239,mean_return,reward,M1
+historical_t4.json,runs[].nominal.student.mean_steps,Nominal group within fit,D236,mean_steps,ticks,M1
+historical_t4.json,runs[].nominal.student.median_steps,Nominal group within fit,D237,median_steps,ticks,M1
+historical_t4.json,runs[].nominal.student.n,Nominal group within fit,D231,n,count,M1
+historical_t4.json,runs[].nominal.student.pooled_tracking_rmse,Nominal group within fit,D243,pooled_tracking_rmse,m/s,M1
+historical_t4.json,runs[].nominal.student.reach_m,Nominal group within fit,D241,reach_m,m,M1
+historical_t4.json,runs[].nominal.student.reward_per_tick,Nominal group within fit,D240,reward_per_tick,reward/tick,M1
+historical_t4.json,runs[].nominal.student.survival_rate,Nominal group within fit,D235,survival_rate,fraction,M1
+historical_t4.json,runs[].nominal.student.tick_weighted_reach_m,Nominal group within fit,D242,tick_weighted_reach_m,m,M1
+historical_t4.json,runs[].nominal.student.tracking_rmse,Nominal group within fit,D072,tracking_rmse,m/s,M1
+historical_t4.json,runs[].nominal.teacher.early_window_n,Nominal group within fit,D083,early_window_n,episodes,M1
+historical_t4.json,runs[].nominal.teacher.falls,Nominal group within fit,D234,falls,events,M1
+historical_t4.json,runs[].nominal.teacher.falls_per_100_ticks,Nominal group within fit,D238,falls_per_100_ticks,events/100 ticks,M1
+historical_t4.json,runs[].nominal.teacher.first_25_reach_m,Nominal group within fit,D081,first_25_reach_m,m,M1
+historical_t4.json,runs[].nominal.teacher.first_25_tracking_rmse,Nominal group within fit,D082,first_25_tracking_rmse,m/s,M1
+historical_t4.json,runs[].nominal.teacher.mean_return,Nominal group within fit,D239,mean_return,reward,M1
+historical_t4.json,runs[].nominal.teacher.mean_steps,Nominal group within fit,D236,mean_steps,ticks,M1
+historical_t4.json,runs[].nominal.teacher.median_steps,Nominal group within fit,D237,median_steps,ticks,M1
+historical_t4.json,runs[].nominal.teacher.n,Nominal group within fit,D231,n,count,M1
+historical_t4.json,runs[].nominal.teacher.pooled_tracking_rmse,Nominal group within fit,D243,pooled_tracking_rmse,m/s,M1
+historical_t4.json,runs[].nominal.teacher.reach_m,Nominal group within fit,D241,reach_m,m,M1
+historical_t4.json,runs[].nominal.teacher.reward_per_tick,Nominal group within fit,D240,reward_per_tick,reward/tick,M1
+historical_t4.json,runs[].nominal.teacher.survival_rate,Nominal group within fit,D235,survival_rate,fraction,M1
+historical_t4.json,runs[].nominal.teacher.tick_weighted_reach_m,Nominal group within fit,D242,tick_weighted_reach_m,m,M1
+historical_t4.json,runs[].nominal.teacher.tracking_rmse,Nominal group within fit,D072,tracking_rmse,m/s,M1
+historical_t4.json,runs[].push_recovery[].assigned,Pulse group within fit,D246,assigned,episodes,M1
+historical_t4.json,runs[].push_recovery[].delay_ms,Pulse group within fit,D023,delay_ms,ms,M1
+historical_t4.json,runs[].push_recovery[].exposed,Pulse group within fit,D248,exposed / push_exposed,episodes,M1
+historical_t4.json,runs[].push_recovery[].exposed_outcomes.early_window_n,Pulse group within fit,D083,early_window_n,episodes,M1
+historical_t4.json,runs[].push_recovery[].exposed_outcomes.falls,Pulse group within fit,D234,falls,events,M1
+historical_t4.json,runs[].push_recovery[].exposed_outcomes.falls_per_100_ticks,Pulse group within fit,D238,falls_per_100_ticks,events/100 ticks,M1
+historical_t4.json,runs[].push_recovery[].exposed_outcomes.first_25_reach_m,Pulse group within fit,D081,first_25_reach_m,m,M1
+historical_t4.json,runs[].push_recovery[].exposed_outcomes.first_25_tracking_rmse,Pulse group within fit,D082,first_25_tracking_rmse,m/s,M1
+historical_t4.json,runs[].push_recovery[].exposed_outcomes.mean_return,Pulse group within fit,D239,mean_return,reward,M1
+historical_t4.json,runs[].push_recovery[].exposed_outcomes.mean_steps,Pulse group within fit,D236,mean_steps,ticks,M1
+historical_t4.json,runs[].push_recovery[].exposed_outcomes.median_steps,Pulse group within fit,D237,median_steps,ticks,M1
+historical_t4.json,runs[].push_recovery[].exposed_outcomes.n,Pulse group within fit,D231,n,count,M1
+historical_t4.json,runs[].push_recovery[].exposed_outcomes.pooled_tracking_rmse,Pulse group within fit,D243,pooled_tracking_rmse,m/s,M1
+historical_t4.json,runs[].push_recovery[].exposed_outcomes.reach_m,Pulse group within fit,D241,reach_m,m,M1
+historical_t4.json,runs[].push_recovery[].exposed_outcomes.reward_per_tick,Pulse group within fit,D240,reward_per_tick,reward/tick,M1
+historical_t4.json,runs[].push_recovery[].exposed_outcomes.survival_rate,Pulse group within fit,D235,survival_rate,fraction,M1
+historical_t4.json,runs[].push_recovery[].exposed_outcomes.tick_weighted_reach_m,Pulse group within fit,D242,tick_weighted_reach_m,m,M1
+historical_t4.json,runs[].push_recovery[].exposed_outcomes.tracking_rmse,Pulse group within fit,D072,tracking_rmse,m/s,M1
+historical_t4.json,runs[].push_recovery[].fully_exposed,Pulse group within fit,D249,fully_exposed,episodes,M1
+historical_t4.json,runs[].push_recovery[].horizon_survivors,Pulse group within fit,D250,horizon_survivors,episodes,M1
+historical_t4.json,runs[].push_recovery[].paired_controls,Pulse group within fit,D251,paired_controls,pairs,M1
+historical_t4.json,runs[].push_recovery[].policy,Pulse group within fit,D054,policy,identifier,M1
+historical_t4.json,runs[].push_recovery[].pre_push_dropped,Pulse group within fit,D247,pre_push_dropped,episodes,M1
+historical_t4.json,runs[].push_recovery[].push_minus_no_push.mean_reach_error,Mean paired difference within fit,D070,mean_reach_error,m,M1
+historical_t4.json,runs[].push_recovery[].push_minus_no_push.return,Mean paired difference within fit,D061,return,reward,M1
+historical_t4.json,runs[].push_recovery[].push_minus_no_push.steps,Mean paired difference within fit,D056,steps,ticks,M1
+historical_t4.json,runs[].push_recovery[].push_minus_no_push.terminated,Mean paired difference within fit,D058,terminated,fraction,M1
+historical_t4.json,runs[].push_recovery[].push_minus_no_push.tracking_rmse,Mean paired difference within fit,D072,tracking_rmse,m/s,M1
+historical_t4.json,runs[].push_recovery[].push_scale,Pulse group within fit,D049,push_scale,factor,M1
+historical_t4.json,runs[].round_comparison,One training seed,D254,round_comparison,optional record,M1
+historical_t4.json,runs[].sensitivity[].delay_ms,Unpushed condition within fit,D023,delay_ms,ms,M1
+historical_t4.json,runs[].sensitivity[].friction,Unpushed condition within fit,D035,friction,coefficient,M1
+historical_t4.json,runs[].sensitivity[].minus_nominal.mean_reach_error,Mean paired difference within fit,D070,mean_reach_error,m,M1
+historical_t4.json,runs[].sensitivity[].minus_nominal.return,Mean paired difference within fit,D061,return,reward,M1
+historical_t4.json,runs[].sensitivity[].minus_nominal.steps,Mean paired difference within fit,D056,steps,ticks,M1
+historical_t4.json,runs[].sensitivity[].minus_nominal.terminated,Mean paired difference within fit,D058,terminated,fraction,M1
+historical_t4.json,runs[].sensitivity[].minus_nominal.tracking_rmse,Mean paired difference within fit,D072,tracking_rmse,m/s,M1
+historical_t4.json,runs[].sensitivity[].policy,Unpushed condition within fit,D054,policy,identifier,M1
+historical_t4.json,runs[].sensitivity[].summary.early_window_n,Unpushed condition within fit,D083,early_window_n,episodes,M1
+historical_t4.json,runs[].sensitivity[].summary.falls,Unpushed condition within fit,D234,falls,events,M1
+historical_t4.json,runs[].sensitivity[].summary.falls_per_100_ticks,Unpushed condition within fit,D238,falls_per_100_ticks,events/100 ticks,M1
+historical_t4.json,runs[].sensitivity[].summary.first_25_reach_m,Unpushed condition within fit,D081,first_25_reach_m,m,M1
+historical_t4.json,runs[].sensitivity[].summary.first_25_tracking_rmse,Unpushed condition within fit,D082,first_25_tracking_rmse,m/s,M1
+historical_t4.json,runs[].sensitivity[].summary.mean_return,Unpushed condition within fit,D239,mean_return,reward,M1
+historical_t4.json,runs[].sensitivity[].summary.mean_steps,Unpushed condition within fit,D236,mean_steps,ticks,M1
+historical_t4.json,runs[].sensitivity[].summary.median_steps,Unpushed condition within fit,D237,median_steps,ticks,M1
+historical_t4.json,runs[].sensitivity[].summary.n,Unpushed condition within fit,D231,n,count,M1
+historical_t4.json,runs[].sensitivity[].summary.pooled_tracking_rmse,Unpushed condition within fit,D243,pooled_tracking_rmse,m/s,M1
+historical_t4.json,runs[].sensitivity[].summary.reach_m,Unpushed condition within fit,D241,reach_m,m,M1
+historical_t4.json,runs[].sensitivity[].summary.reward_per_tick,Unpushed condition within fit,D240,reward_per_tick,reward/tick,M1
+historical_t4.json,runs[].sensitivity[].summary.survival_rate,Unpushed condition within fit,D235,survival_rate,fraction,M1
+historical_t4.json,runs[].sensitivity[].summary.tick_weighted_reach_m,Unpushed condition within fit,D242,tick_weighted_reach_m,m,M1
+historical_t4.json,runs[].sensitivity[].summary.tracking_rmse,Unpushed condition within fit,D072,tracking_rmse,m/s,M1
+historical_t4.json,runs[].train_seed,One training seed,D225,training_seed / train_seed,replicate,M1
+historical_t4.json,worst_nominal_pair.delta_ticks,Minimum nominal duration difference,D261,worst_nominal_pair / delta_ticks,ticks,M1
+historical_t4.json,worst_nominal_pair.reset_seed,Minimum nominal duration difference,D226,reset_seed,start,M1
+historical_t4.json,worst_nominal_pair.train_seed,Minimum nominal duration difference,D225,training_seed / train_seed,replicate,M1
+manifest.json,history[].budgets,Invocation,D166,budgets,record,M1
+manifest.json,history[].budgets.env_steps,Invocation,D167,env_steps,transitions,M1
+manifest.json,history[].budgets.student_grad_steps,Invocation,D169,student_grad_steps,updates,M1
+manifest.json,history[].budgets.teacher_queries,Invocation,D168,teacher_queries,calls,M1
+manifest.json,history[].command[],Invocation,D194,command argv,arguments,CPU M1 T4
+manifest.json,history[].git_sha,Invocation,D199,git_sha,revision,M1
+manifest.json,history[].seconds,Invocation,D195,seconds,s,CPU M1 T4
+manifest.json,history[].source.{file},Invocation,D198,source,digest map,CPU M1 T4
+manifest.json,history[].versions.{package},Invocation,D200,versions,mapping,CPU M1 T4
+manifest.json,sha256.{file},Tracked artifact,D197,sha256 / digest,hex,CPU M1 T4
+measurements.json,audits.{horizon},Report metadata or summary,D262,minimal_results,text,Repo
+measurements.json,max_height_error_m,Report metadata or summary,D215,max_height_error_m,m,Repo
+measurements.json,parity.backend,Paired open-loop tape,D159,backend,label,Repo
+measurements.json,parity.censored,Paired open-loop tape,D221,censored,flag,Repo
+measurements.json,parity.device,Paired open-loop tape,D160,device,label,Repo
+measurements.json,parity.dt_seconds,Paired open-loop tape,D212,dt_seconds,s/tick,Repo
+measurements.json,parity.first_contact_tick,Paired open-loop tape,D216,first_contact_tick,index,Repo
+measurements.json,parity.height_limit_m,Paired open-loop tape,D219,height_limit_m,m,Repo
+measurements.json,parity.minimum_ticks,Paired open-loop tape,D223,minimum_ticks,index,Repo
+measurements.json,parity.passed,Paired open-loop tape,D224,passed,flag,Repo
+measurements.json,parity.position_limit,Paired open-loop tape,D218,position_limit,mixed L2,Repo
+measurements.json,parity.pre_contact_max,Paired open-loop tape,D217,pre_contact_max,mixed L2,Repo
+measurements.json,parity.tau_div,Paired open-loop tape,D220,tau_div / τ_div,index,Repo
+measurements.json,parity.ticks,Paired open-loop tape,D211,ticks,intervals,Repo
+measurements.json,parity.ticks_from_contact,Paired open-loop tape,D222,ticks_from_contact,ticks,Repo
+measurements.json,probe[].checkpoint,Development checkpoint,D204,checkpoint,digest,Repo
+measurements.json,probe[].n,Development checkpoint,D231,n,count,Repo
+measurements.json,probe[].prior,Development checkpoint,D118,prior,label,Repo
+measurements.json,probe[].steps,Development checkpoint,D056,steps,ticks,Repo
+measurements.json,probe[].teacher_minus_neutral.mean_reach_error,Mean paired difference within fit,D070,mean_reach_error,m,Repo
+measurements.json,probe[].teacher_minus_neutral.return,Mean paired difference within fit,D061,return,reward,Repo
+measurements.json,probe[].teacher_minus_neutral.steps,Mean paired difference within fit,D056,steps,ticks,Repo
+measurements.json,probe[].teacher_minus_neutral.terminated,Mean paired difference within fit,D058,terminated,fraction,Repo
+measurements.json,probe[].teacher_minus_neutral.tracking_rmse,Mean paired difference within fit,D072,tracking_rmse,m/s,Repo
+measurements.json,probe[].training_seed,Development checkpoint,D225,training_seed / train_seed,replicate,Repo
+measurements.json,probe[].verified_against_weights,Development checkpoint,D208,verified_against_weights,flag,Repo
+measurements.json,sha256.{file},Report metadata or summary,D197,sha256 / digest,hex,Repo
+measurements.json,student.arch_contract.history_len,Student fit or export,D131,history_len,16 frames,Repo
+measurements.json,student.arch_contract.public_features,Student fit or export,D045,o / obs / public_features,63 values,Repo
+measurements.json,student.arch_contract.train_delays[],Student fit or export,D135,train_delays,ticks,Repo
+measurements.json,student.budgets.env_steps,Student fit or export,D167,env_steps,transitions,Repo
+measurements.json,student.budgets.student_grad_steps,Student fit or export,D169,student_grad_steps,updates,Repo
+measurements.json,student.budgets.teacher_queries,Student fit or export,D168,teacher_queries,calls,Repo
+measurements.json,student.epochs_per_round,Student fit or export,D140,epochs_per_round,passes,Repo
+measurements.json,student.evaluation_budgets.env_steps,Evaluation collection only,D167,env_steps,transitions,Repo
+measurements.json,student.evaluation_budgets.student_grad_steps,Evaluation collection only,D169,student_grad_steps,updates,Repo
+measurements.json,student.evaluation_budgets.teacher_queries,Evaluation collection only,D168,teacher_queries,calls,Repo
+measurements.json,student.fit_loss,Student fit or export,D144,fit_loss,loss,Repo
+measurements.json,student.heldout_action_mse,Student fit or export,D146,holdout_action_mse / heldout_action_mse,normalised²,Repo
+measurements.json,student.holdout_action_mse,Student fit or export,D146,holdout_action_mse / heldout_action_mse,normalised²,Repo
+measurements.json,student.holdout_rows,Student fit or export,D145,holdout_rows,rows,Repo
+measurements.json,student.holdout_zero_mse,Student fit or export,D147,holdout_zero_mse,normalised²,Repo
+measurements.json,student.max_abs_export_error,Student fit or export,D149,max_abs_export_error / onnx_max_abs_diff,absolute,Repo
+measurements.json,student.onnx_calls,Student fit or export,D151,onnx_calls,calls,Repo
+measurements.json,student.onnx_cpu_batch1_ms.p50,Student fit or export,D152,p50 / onnx_p50_ms,ms,Repo
+measurements.json,student.onnx_cpu_batch1_ms.p95,Student fit or export,D153,p95 / onnx_p95_ms,ms,Repo
+measurements.json,student.onnx_cpu_batch1_ms.p99,Student fit or export,D154,p99 / onnx_p99_ms,ms,Repo
+measurements.json,student.onnx_max_abs_diff,Student fit or export,D149,max_abs_export_error / onnx_max_abs_diff,absolute,Repo
+measurements.json,student.onnx_p50_ms,Student fit or export,D152,p50 / onnx_p50_ms,ms,Repo
+measurements.json,student.onnx_p95_ms,Student fit or export,D153,p95 / onnx_p95_ms,ms,Repo
+measurements.json,student.onnx_p99_ms,Student fit or export,D154,p99 / onnx_p99_ms,ms,Repo
+measurements.json,student.rounds[].aggregate_rows,"Student round, counters cumulative",D139,aggregate_rows,labels,Repo
+measurements.json,student.rounds[].env_steps,"Student round, counters cumulative",D167,env_steps,transitions,Repo
+measurements.json,student.rounds[].episodes_started,"Student round, counters cumulative",D138,episodes_started,episodes,Repo
+measurements.json,student.rounds[].fit_loss,"Student round, counters cumulative",D144,fit_loss,loss,Repo
+measurements.json,student.rounds[].student_grad_steps,"Student round, counters cumulative",D169,student_grad_steps,updates,Repo
+measurements.json,student.rounds[].teacher_queries,"Student round, counters cumulative",D168,teacher_queries,calls,Repo
+measurements.json,student.rounds[].train_action_mse,"Student round, counters cumulative",D142,train_action_mse,normalised²,Repo
+measurements.json,student.rounds[].train_latent_mse,"Student round, counters cumulative",D143,train_latent_mse,latent²,Repo
+measurements.json,student.rounds[].visiting_policy,"Student round, counters cumulative",D137,visiting_policy,label,Repo
+measurements.json,student.seed,Student fit or export,D055,seed,integer,Repo
+measurements.json,student.student,Student fit or export,D136,student,filename or actor,Repo
+measurements.json,training.backend,Teacher run,D159,backend,label,Repo
+measurements.json,training.batch,Teacher run,D162,batch / batch_size,slots,Repo
+measurements.json,training.horizon,Teacher run,D057,horizon,ticks,Repo
+measurements.json,training.prior,Teacher run,D118,prior,label,Repo
+measurements.json,training.seed,Teacher run,D055,seed,integer,Repo
+measurements.json,training.steps,Teacher run,D167,env_steps,transitions,Repo
+measurements.json,training.systems_telemetry.batch_size,Teacher run,D162,batch / batch_size,slots,Repo
+measurements.json,training.systems_telemetry.budgets.env_steps,Teacher run,D167,env_steps,transitions,Repo
+measurements.json,training.systems_telemetry.budgets.student_grad_steps,Teacher run,D169,student_grad_steps,updates,Repo
+measurements.json,training.systems_telemetry.budgets.teacher_queries,Teacher run,D168,teacher_queries,calls,Repo
+measurements.json,training.systems_telemetry.checkpoint_save_ms,Teacher run,D180,checkpoint_save_ms,ms,Repo
+measurements.json,training.systems_telemetry.cold_updates[],Teacher run,D175,cold_updates,indices,Repo
+measurements.json,training.systems_telemetry.gpu_memory_scope,Teacher run,D183,gpu_memory_scope,label,Repo
+measurements.json,training.systems_telemetry.horizon,Teacher run,D057,horizon,ticks,Repo
+measurements.json,training.systems_telemetry.peak_gpu_memory_mib,Teacher run,D182,peak_gpu_memory_mib,MiB,Repo
+measurements.json,training.systems_telemetry.steady_state_median_update_s,Teacher run,D177,steady_state_median_update_s,s,Repo
+measurements.json,training.systems_telemetry.steady_state_steps_per_sec,Teacher run,D178,steady_state_steps_per_sec / SPS,transitions/s,Repo
+measurements.json,training.systems_telemetry.steady_state_updates,Teacher run,D176,steady_state_updates,blocks,Repo
+measurements.json,training.systems_telemetry.transitions_per_update,Teacher run,D165,transitions_per_update,transitions,Repo
+measurements.json,training.systems_telemetry.update_1_wall_s,Teacher run,D174,update_1_wall_s,s,Repo
+measurements.json,training.updates,Teacher run,D163,updates,blocks,Repo
+parity.json,backend,Paired open-loop tape,D159,backend,label,M1
+parity.json,censored,Paired open-loop tape,D221,censored,flag,M1
+parity.json,device,Paired open-loop tape,D160,device,label,M1
+parity.json,dt_seconds,Paired open-loop tape,D212,dt_seconds,s/tick,M1
+parity.json,first_contact_tick,Paired open-loop tape,D216,first_contact_tick,index,M1
+parity.json,height_error_m[],Paired open-loop tape,D214,height_error_m,m,M1
+parity.json,height_limit_m,Paired open-loop tape,D219,height_limit_m,m,M1
+parity.json,minimum_ticks,Paired open-loop tape,D223,minimum_ticks,index,M1
+parity.json,passed,Paired open-loop tape,D224,passed,flag,M1
+parity.json,position_limit,Paired open-loop tape,D218,position_limit,mixed L2,M1
+parity.json,pre_contact_max,Paired open-loop tape,D217,pre_contact_max,mixed L2,M1
+parity.json,qpos_error[],Paired open-loop tape,D213,qpos_error,mixed L2,M1
+parity.json,tau_div,Paired open-loop tape,D220,tau_div / τ_div,index,M1
+parity.json,ticks,Paired open-loop tape,D211,ticks,intervals,M1
+parity.json,ticks_from_contact,Paired open-loop tape,D222,ticks_from_contact,ticks,M1
+probe_N.json,checkpoint,Development checkpoint,D204,checkpoint,digest,CPU M1 Repo T4
+probe_N.json,episodes[].chest_mass_factor,One episode,D036,chest_mass_factor,factor,CPU M1 Repo T4
+probe_N.json,episodes[].command[],One episode,D037,command,3 components,CPU M1 Repo T4
+probe_N.json,episodes[].contact_fraction,One episode,D080,in_contact / contact_fraction,fraction,M1
+probe_N.json,episodes[].decomposed_rewards.action_rate,Signed sum in one episode,D066,action_rate,episode reward sum,M1
+probe_N.json,episodes[].decomposed_rewards.cmd_vel_tracking,Signed sum in one episode,D063,cmd_vel_tracking,episode reward sum,M1
+probe_N.json,episodes[].decomposed_rewards.ctrl_effort,Signed sum in one episode,D067,ctrl_effort,episode reward sum,M1
+probe_N.json,episodes[].decomposed_rewards.reach_reward,Signed sum in one episode,D065,reach_reward,episode reward sum,M1
+probe_N.json,episodes[].decomposed_rewards.upright_cost,Signed sum in one episode,D068,upright_cost,episode reward sum,M1
+probe_N.json,episodes[].decomposed_rewards.yaw_tracking,Signed sum in one episode,D064,yaw_tracking,episode reward sum,M1
+probe_N.json,episodes[].delay,One episode,D022,delay,ticks,CPU M1 Repo T4
+probe_N.json,episodes[].delay_ms,One episode,D023,delay_ms,ms,CPU M1 Repo T4
+probe_N.json,episodes[].dx_m,One episode,D074,dx_m,m,M1
+probe_N.json,episodes[].dy_m,One episode,D075,dy_m,m,M1
+probe_N.json,episodes[].effort,One episode,D069,effort,normalised²,CPU M1 Repo T4
+probe_N.json,episodes[].first_25_reach_m,One episode,D081,first_25_reach_m,m,M1
+probe_N.json,episodes[].first_25_tracking_rmse,One episode,D082,first_25_tracking_rmse,m/s,M1
+probe_N.json,episodes[].friction,One episode,D035,friction,coefficient,CPU M1 Repo T4
+probe_N.json,episodes[].horizon,One episode,D057,horizon,ticks,M1
+probe_N.json,episodes[].lateral_drift_ratio,One episode,D076,lateral_drift_ratio,ratio,M1
+probe_N.json,episodes[].mean_action_gap,One episode,D079,action_gap / mean_action_gap,L2,M1
+probe_N.json,episodes[].mean_action_jerk,One episode,D078,applied_delta / mean_action_jerk,L2,M1
+probe_N.json,episodes[].mean_heading_cos,One episode,D073,mean_heading_cos,cosine,M1
+probe_N.json,episodes[].mean_issued_delta,One episode,D077,issued_delta / mean_issued_delta,L2,M1
+probe_N.json,episodes[].mean_reach_error,One episode,D070,mean_reach_error,m,CPU M1 Repo T4
+probe_N.json,episodes[].mean_x_velocity,One episode,D071,mean_x_velocity,m/s,CPU M1 Repo T4
+probe_N.json,episodes[].policy,One episode,D054,policy,identifier,CPU M1 Repo T4
+probe_N.json,episodes[].pulse_start_tick,One episode,D050,pulse_start_tick,tick index,CPU M1 Repo T4
+probe_N.json,episodes[].pulse_ticks_observed,One episode,D052,pulse_ticks_observed,0…3 ticks,CPU M1 Repo T4
+probe_N.json,episodes[].pulse_xy_newtons[],One episode,D048,pulse_xy_newtons,2 N,CPU M1 Repo T4
+probe_N.json,episodes[].push_scale,One episode,D049,push_scale,factor,CPU M1 Repo T4
+probe_N.json,episodes[].push_tick,One episode,D051,push_tick,tick index,M1
+probe_N.json,episodes[].return,One episode,D061,return,reward,CPU M1 Repo T4
+probe_N.json,episodes[].seed,One episode,D055,seed,integer,CPU M1 Repo T4
+probe_N.json,episodes[].steps,One episode,D056,steps,ticks,CPU M1 Repo T4
+probe_N.json,episodes[].survived_horizon,One episode,D060,survived_horizon,flag,CPU M1 Repo T4
+probe_N.json,episodes[].terminated,One episode,D058,terminated,flag,CPU M1 Repo T4
+probe_N.json,episodes[].timing.actor_ms_per_tick,One episode,D192,actor_ms_per_tick,ms/tick,M1 T4
+probe_N.json,episodes[].timing.env_step_ms_per_tick,One episode,D193,env_step_ms_per_tick,ms/tick,M1 T4
+probe_N.json,episodes[].timing.observation_ms_per_tick,One episode,D191,observation_ms_per_tick,ms/tick,M1 T4
+probe_N.json,episodes[].timing.setup_ms,One episode,D190,setup_ms,ms/episode,M1 T4
+probe_N.json,episodes[].tracking_rmse,One episode,D072,tracking_rmse,m/s,CPU M1 Repo T4
+probe_N.json,episodes[].truncated,One episode,D059,truncated,flag,CPU M1 Repo T4
+probe_N.json,horizon,Development checkpoint,D057,horizon,ticks,M1
+probe_N.json,means[].contact_fraction,"Condition across resets, episode quantities averaged",D080,in_contact / contact_fraction,fraction,M1
+probe_N.json,means[].decomposed_rewards.action_rate,"Condition across resets, episode quantities averaged",D066,action_rate,episode reward sum,M1
+probe_N.json,means[].decomposed_rewards.cmd_vel_tracking,"Condition across resets, episode quantities averaged",D063,cmd_vel_tracking,episode reward sum,M1
+probe_N.json,means[].decomposed_rewards.ctrl_effort,"Condition across resets, episode quantities averaged",D067,ctrl_effort,episode reward sum,M1
+probe_N.json,means[].decomposed_rewards.reach_reward,"Condition across resets, episode quantities averaged",D065,reach_reward,episode reward sum,M1
+probe_N.json,means[].decomposed_rewards.upright_cost,"Condition across resets, episode quantities averaged",D068,upright_cost,episode reward sum,M1
+probe_N.json,means[].decomposed_rewards.yaw_tracking,"Condition across resets, episode quantities averaged",D064,yaw_tracking,episode reward sum,M1
+probe_N.json,means[].delay,"Condition across resets, episode quantities averaged",D022,delay,ticks,CPU M1 Repo T4
+probe_N.json,means[].dx_m,"Condition across resets, episode quantities averaged",D074,dx_m,m,M1
+probe_N.json,means[].dy_m,"Condition across resets, episode quantities averaged",D075,dy_m,m,M1
+probe_N.json,means[].early_window_n,"Condition across resets, episode quantities averaged",D083,early_window_n,episodes,M1
+probe_N.json,means[].effort,"Condition across resets, episode quantities averaged",D069,effort,normalised²,CPU M1 Repo T4
+probe_N.json,means[].endings,"Condition across resets, episode quantities averaged",D233,endings,events,CPU M1 Repo T4
+probe_N.json,means[].episodes,"Condition across resets, episode quantities averaged",D232,episodes,count or rows,CPU M1 Repo T4
+probe_N.json,means[].first_25_reach_m,"Condition across resets, episode quantities averaged",D081,first_25_reach_m,m,M1
+probe_N.json,means[].first_25_tracking_rmse,"Condition across resets, episode quantities averaged",D082,first_25_tracking_rmse,m/s,M1
+probe_N.json,means[].friction,"Condition across resets, episode quantities averaged",D035,friction,coefficient,CPU M1 Repo T4
+probe_N.json,means[].lateral_drift_ratio,"Condition across resets, episode quantities averaged",D076,lateral_drift_ratio,ratio,M1
+probe_N.json,means[].mean_action_gap,"Condition across resets, episode quantities averaged",D079,action_gap / mean_action_gap,L2,M1
+probe_N.json,means[].mean_action_jerk,"Condition across resets, episode quantities averaged",D078,applied_delta / mean_action_jerk,L2,M1
+probe_N.json,means[].mean_heading_cos,"Condition across resets, episode quantities averaged",D073,mean_heading_cos,cosine,M1
+probe_N.json,means[].mean_issued_delta,"Condition across resets, episode quantities averaged",D077,issued_delta / mean_issued_delta,L2,M1
+probe_N.json,means[].mean_reach_error,"Condition across resets, episode quantities averaged",D070,mean_reach_error,m,CPU M1 Repo T4
+probe_N.json,means[].mean_x_velocity,"Condition across resets, episode quantities averaged",D071,mean_x_velocity,m/s,CPU M1 Repo T4
+probe_N.json,means[].policy,"Condition across resets, episode quantities averaged",D054,policy,identifier,CPU M1 Repo T4
+probe_N.json,means[].pulse_ticks_observed,"Condition across resets, episode quantities averaged",D052,pulse_ticks_observed,0…3 ticks,M1
+probe_N.json,means[].push_exposed,"Condition across resets, episode quantities averaged",D248,exposed / push_exposed,episodes,M1
+probe_N.json,means[].push_ticks[],"Condition across resets, episode quantities averaged",D253,push_ticks,tick indices,M1
+probe_N.json,means[].return,"Condition across resets, episode quantities averaged",D061,return,reward,CPU M1 Repo T4
+probe_N.json,means[].steps,"Condition across resets, episode quantities averaged",D056,steps,ticks,CPU M1 Repo T4
+probe_N.json,means[].survived_horizon,"Condition across resets, episode quantities averaged",D060,survived_horizon,fraction,M1
+probe_N.json,means[].terminated,"Condition across resets, episode quantities averaged",D058,terminated,fraction,M1
+probe_N.json,means[].tracking_rmse,"Condition across resets, episode quantities averaged",D072,tracking_rmse,m/s,CPU M1 Repo T4
+probe_N.json,means[].truncated,"Condition across resets, episode quantities averaged",D059,truncated,fraction,M1
+probe_N.json,prior,Development checkpoint,D118,prior,label,M1
+probe_N.json,steps,Development checkpoint,D167,env_steps,transitions,CPU M1 Repo T4
+probe_N.json,training_seed,Development checkpoint,D225,training_seed / train_seed,replicate,M1
+probe_series.json,[].checkpoint,Development checkpoint,D204,checkpoint,digest,M1
+probe_series.json,[].n,Development checkpoint,D231,n,count,M1
+probe_series.json,[].prior,Development checkpoint,D118,prior,label,M1
+probe_series.json,[].steps,Development checkpoint,D056,steps,ticks,M1
+probe_series.json,[].teacher_minus_neutral.mean_reach_error,Mean paired difference within fit,D070,mean_reach_error,m,M1
+probe_series.json,[].teacher_minus_neutral.return,Mean paired difference within fit,D061,return,reward,M1
+probe_series.json,[].teacher_minus_neutral.steps,Mean paired difference within fit,D056,steps,ticks,M1
+probe_series.json,[].teacher_minus_neutral.terminated,Mean paired difference within fit,D058,terminated,fraction,M1
+probe_series.json,[].teacher_minus_neutral.tracking_rmse,Mean paired difference within fit,D072,tracking_rmse,m/s,M1
+probe_series.json,[].training_seed,Development checkpoint,D225,training_seed / train_seed,replicate,M1
+probe_series.json,[].verified_against_weights,Development checkpoint,D208,verified_against_weights,flag,M1
+profiled_episodes.json,[].chest_mass_factor,One episode,D036,chest_mass_factor,factor,Repo
+profiled_episodes.json,[].command[],One episode,D037,command,3 components,Repo
+profiled_episodes.json,[].delay,One episode,D022,delay,ticks,Repo
+profiled_episodes.json,[].delay_ms,One episode,D023,delay_ms,ms,Repo
+profiled_episodes.json,[].effort,One episode,D069,effort,normalised²,Repo
+profiled_episodes.json,[].friction,One episode,D035,friction,coefficient,Repo
+profiled_episodes.json,[].mean_reach_error,One episode,D070,mean_reach_error,m,Repo
+profiled_episodes.json,[].mean_x_velocity,One episode,D071,mean_x_velocity,m/s,Repo
+profiled_episodes.json,[].policy,One episode,D054,policy,identifier,Repo
+profiled_episodes.json,[].pulse_start_tick,One episode,D050,pulse_start_tick,tick index,Repo
+profiled_episodes.json,[].pulse_ticks_observed,One episode,D052,pulse_ticks_observed,0…3 ticks,Repo
+profiled_episodes.json,[].pulse_xy_newtons[],One episode,D048,pulse_xy_newtons,2 N,Repo
+profiled_episodes.json,[].push_scale,One episode,D049,push_scale,factor,Repo
+profiled_episodes.json,[].return,One episode,D061,return,reward,Repo
+profiled_episodes.json,[].seed,One episode,D055,seed,integer,Repo
+profiled_episodes.json,[].steps,One episode,D056,steps,ticks,Repo
+profiled_episodes.json,[].survived_horizon,One episode,D060,survived_horizon,flag,Repo
+profiled_episodes.json,[].terminated,One episode,D058,terminated,flag,Repo
+profiled_episodes.json,[].timing.actor_ms_per_tick,One episode,D192,actor_ms_per_tick,ms/tick,Repo
+profiled_episodes.json,[].timing.env_step_ms_per_tick,One episode,D193,env_step_ms_per_tick,ms/tick,Repo
+profiled_episodes.json,[].timing.observation_ms_per_tick,One episode,D191,observation_ms_per_tick,ms/tick,Repo
+profiled_episodes.json,[].timing.setup_ms,One episode,D190,setup_ms,ms/episode,Repo
+profiled_episodes.json,[].tracking_rmse,One episode,D072,tracking_rmse,m/s,Repo
+profiled_episodes.json,[].truncated,One episode,D059,truncated,flag,Repo
+profiled_teacher.json,amp,Teacher run,D117,amp,flag,Repo
+profiled_teacher.json,backend,Teacher run,D159,backend,label,Repo
+profiled_teacher.json,batch,Teacher run,D162,batch / batch_size,slots,Repo
+profiled_teacher.json,horizon,Teacher run,D057,horizon,ticks,Repo
+profiled_teacher.json,metrics[].approx_kl,Teacher update,D101,approx_kl,nats,Repo
+profiled_teacher.json,metrics[].checkpoint_seconds,Teacher update,D179,checkpoint_seconds,s,Repo
+profiled_teacher.json,metrics[].control_steps_per_second,Teacher update,D173,control_steps_per_second,transitions/s,Repo
+profiled_teacher.json,metrics[].first_update_this_process,Teacher update,D171,first_update_this_process,flag,Repo
+profiled_teacher.json,metrics[].mean_reach_error,Teacher update,D070,mean_reach_error,m,Repo
+profiled_teacher.json,metrics[].mean_velocity,Teacher update,D112,mean_velocity,m/s,Repo
+profiled_teacher.json,metrics[].policy_loss,Teacher update,D098,policy_loss,loss,Repo
+profiled_teacher.json,metrics[].task_reward_per_step,Update mean over transitions,D110,task_reward_per_step,reward/tick,Repo
+profiled_teacher.json,metrics[].terminations,Teacher update,D113,terminations,events/update,Repo
+profiled_teacher.json,metrics[].total_reward_per_step,Update mean over transitions,D111,total_reward_per_step,reward/tick,Repo
+profiled_teacher.json,metrics[].truncations,Teacher update,D114,truncations,events/update,Repo
+profiled_teacher.json,metrics[].update,Teacher update,D164,update,index,Repo
+profiled_teacher.json,metrics[].update_seconds,Teacher update,D172,update_seconds,s,Repo
+profiled_teacher.json,metrics[].value_loss,Teacher update,D099,value_loss,reward²,Repo
+profiled_teacher.json,prior,Teacher run,D118,prior,label,Repo
+profiled_teacher.json,prior_sha256,Teacher run,D119,prior_sha256,digest,Repo
+profiled_teacher.json,profiling_note,Teacher run,D206,profiling_note,annotation,Repo
+profiled_teacher.json,schema,Teacher run,D203,schema,version,Repo
+profiled_teacher.json,seed,Teacher run,D055,seed,integer,Repo
+profiled_teacher.json,steps,Teacher run,D167,env_steps,transitions,Repo
+profiled_teacher.json,updates,Teacher run,D163,updates,blocks,Repo
+student_metrics.json,arch_contract.history_len,Student fit or export,D131,history_len,16 frames,M1
+student_metrics.json,arch_contract.public_features,Student fit or export,D045,o / obs / public_features,63 values,M1
+student_metrics.json,arch_contract.train_delays[],Student fit or export,D135,train_delays,ticks,M1
+student_metrics.json,budgets.env_steps,Student fit or export,D167,env_steps,transitions,M1
+student_metrics.json,budgets.student_grad_steps,Student fit or export,D169,student_grad_steps,updates,M1
+student_metrics.json,budgets.teacher_queries,Student fit or export,D168,teacher_queries,calls,M1
+student_metrics.json,epochs_per_round,Student fit or export,D140,epochs_per_round,passes,M1 Repo T4
+student_metrics.json,evaluation_budgets.env_steps,Evaluation collection only,D167,env_steps,transitions,M1
+student_metrics.json,evaluation_budgets.student_grad_steps,Evaluation collection only,D169,student_grad_steps,updates,M1
+student_metrics.json,evaluation_budgets.teacher_queries,Evaluation collection only,D168,teacher_queries,calls,M1
+student_metrics.json,fit_loss,Student fit or export,D144,fit_loss,loss,M1
+student_metrics.json,heldout_action_mse,Student fit or export,D146,holdout_action_mse / heldout_action_mse,normalised²,M1
+student_metrics.json,holdout_action_mse,Student fit or export,D146,holdout_action_mse / heldout_action_mse,normalised²,M1 Repo T4
+student_metrics.json,holdout_rows,Student fit or export,D145,holdout_rows,rows,M1 Repo T4
+student_metrics.json,holdout_zero_mse,Student fit or export,D147,holdout_zero_mse,normalised²,M1 Repo T4
+student_metrics.json,max_abs_export_error,Student fit or export,D149,max_abs_export_error / onnx_max_abs_diff,absolute,M1 Repo T4
+student_metrics.json,onnx_calls,Student fit or export,D151,onnx_calls,calls,M1 Repo T4
+student_metrics.json,onnx_cpu_batch1_ms.p50,Student fit or export,D152,p50 / onnx_p50_ms,ms,M1 Repo T4
+student_metrics.json,onnx_cpu_batch1_ms.p95,Student fit or export,D153,p95 / onnx_p95_ms,ms,M1 Repo T4
+student_metrics.json,onnx_cpu_batch1_ms.p99,Student fit or export,D154,p99 / onnx_p99_ms,ms,M1 Repo T4
+student_metrics.json,onnx_max_abs_diff,Student fit or export,D149,max_abs_export_error / onnx_max_abs_diff,absolute,M1
+student_metrics.json,onnx_p50_ms,Student fit or export,D152,p50 / onnx_p50_ms,ms,M1
+student_metrics.json,onnx_p95_ms,Student fit or export,D153,p95 / onnx_p95_ms,ms,M1
+student_metrics.json,onnx_p99_ms,Student fit or export,D154,p99 / onnx_p99_ms,ms,M1
+student_metrics.json,rounds[].aggregate_rows,"Student round, counters cumulative",D139,aggregate_rows,labels,M1 Repo T4
+student_metrics.json,rounds[].env_steps,"Student round, counters cumulative",D167,env_steps,transitions,M1
+student_metrics.json,rounds[].episodes_started,"Student round, counters cumulative",D138,episodes_started,episodes,M1 Repo T4
+student_metrics.json,rounds[].fit_loss,"Student round, counters cumulative",D144,fit_loss,loss,M1
+student_metrics.json,rounds[].student_grad_steps,"Student round, counters cumulative",D169,student_grad_steps,updates,M1
+student_metrics.json,rounds[].teacher_queries,"Student round, counters cumulative",D168,teacher_queries,calls,M1
+student_metrics.json,rounds[].train_action_mse,"Student round, counters cumulative",D142,train_action_mse,normalised²,M1 Repo T4
+student_metrics.json,rounds[].train_latent_mse,"Student round, counters cumulative",D143,train_latent_mse,latent²,M1 Repo T4
+student_metrics.json,rounds[].visiting_policy,"Student round, counters cumulative",D137,visiting_policy,label,M1 Repo T4
+student_metrics.json,seed,Student fit or export,D055,seed,integer,M1 Repo T4
+student_metrics.json,student,Student fit or export,D136,student,filename or actor,M1 Repo T4
+summary.json,[].conditions[].contact_fraction,"Condition across resets, episode quantities averaged",D080,in_contact / contact_fraction,fraction,M1
+summary.json,[].conditions[].decomposed_rewards.action_rate,"Condition across resets, episode quantities averaged",D066,action_rate,episode reward sum,M1
+summary.json,[].conditions[].decomposed_rewards.cmd_vel_tracking,"Condition across resets, episode quantities averaged",D063,cmd_vel_tracking,episode reward sum,M1
+summary.json,[].conditions[].decomposed_rewards.ctrl_effort,"Condition across resets, episode quantities averaged",D067,ctrl_effort,episode reward sum,M1
+summary.json,[].conditions[].decomposed_rewards.reach_reward,"Condition across resets, episode quantities averaged",D065,reach_reward,episode reward sum,M1
+summary.json,[].conditions[].decomposed_rewards.upright_cost,"Condition across resets, episode quantities averaged",D068,upright_cost,episode reward sum,M1
+summary.json,[].conditions[].decomposed_rewards.yaw_tracking,"Condition across resets, episode quantities averaged",D064,yaw_tracking,episode reward sum,M1
+summary.json,[].conditions[].delay,"Condition across resets, episode quantities averaged",D022,delay,ticks,CPU M1 Repo T4
+summary.json,[].conditions[].dx_m,"Condition across resets, episode quantities averaged",D074,dx_m,m,M1
+summary.json,[].conditions[].dy_m,"Condition across resets, episode quantities averaged",D075,dy_m,m,M1
+summary.json,[].conditions[].early_window_n,"Condition across resets, episode quantities averaged",D083,early_window_n,episodes,M1
+summary.json,[].conditions[].effort,"Condition across resets, episode quantities averaged",D069,effort,normalised²,CPU M1 Repo T4
+summary.json,[].conditions[].endings,"Condition across resets, episode quantities averaged",D233,endings,events,CPU M1 Repo T4
+summary.json,[].conditions[].episodes,"Condition across resets, episode quantities averaged",D232,episodes,count or rows,CPU M1 Repo T4
+summary.json,[].conditions[].first_25_reach_m,"Condition across resets, episode quantities averaged",D081,first_25_reach_m,m,M1
+summary.json,[].conditions[].first_25_tracking_rmse,"Condition across resets, episode quantities averaged",D082,first_25_tracking_rmse,m/s,M1
+summary.json,[].conditions[].friction,"Condition across resets, episode quantities averaged",D035,friction,coefficient,CPU M1 Repo T4
+summary.json,[].conditions[].lateral_drift_ratio,"Condition across resets, episode quantities averaged",D076,lateral_drift_ratio,ratio,M1
+summary.json,[].conditions[].mean_action_gap,"Condition across resets, episode quantities averaged",D079,action_gap / mean_action_gap,L2,M1
+summary.json,[].conditions[].mean_action_jerk,"Condition across resets, episode quantities averaged",D078,applied_delta / mean_action_jerk,L2,M1
+summary.json,[].conditions[].mean_heading_cos,"Condition across resets, episode quantities averaged",D073,mean_heading_cos,cosine,M1
+summary.json,[].conditions[].mean_issued_delta,"Condition across resets, episode quantities averaged",D077,issued_delta / mean_issued_delta,L2,M1
+summary.json,[].conditions[].mean_reach_error,"Condition across resets, episode quantities averaged",D070,mean_reach_error,m,CPU M1 Repo T4
+summary.json,[].conditions[].mean_x_velocity,"Condition across resets, episode quantities averaged",D071,mean_x_velocity,m/s,CPU M1 Repo T4
+summary.json,[].conditions[].policy,"Condition across resets, episode quantities averaged",D054,policy,identifier,CPU M1 Repo T4
+summary.json,[].conditions[].pulse_ticks_observed,"Condition across resets, episode quantities averaged",D052,pulse_ticks_observed,0…3 ticks,M1
+summary.json,[].conditions[].push_exposed,"Condition across resets, episode quantities averaged",D248,exposed / push_exposed,episodes,M1
+summary.json,[].conditions[].push_ticks[],"Condition across resets, episode quantities averaged",D253,push_ticks,tick indices,M1
+summary.json,[].conditions[].return,"Condition across resets, episode quantities averaged",D061,return,reward,CPU M1 Repo T4
+summary.json,[].conditions[].steps,"Condition across resets, episode quantities averaged",D056,steps,ticks,CPU M1 Repo T4
+summary.json,[].conditions[].survived_horizon,"Condition across resets, episode quantities averaged",D060,survived_horizon,fraction,M1
+summary.json,[].conditions[].terminated,"Condition across resets, episode quantities averaged",D058,terminated,fraction,M1
+summary.json,[].conditions[].tracking_rmse,"Condition across resets, episode quantities averaged",D072,tracking_rmse,m/s,CPU M1 Repo T4
+summary.json,[].conditions[].truncated,"Condition across resets, episode quantities averaged",D059,truncated,fraction,M1
+summary.json,[].push_scale,Report metadata or summary,D049,push_scale,factor,CPU M1 Repo T4
+teacher.json,amp,Teacher run,D117,amp,flag,CPU M1 Repo T4
+teacher.json,backend,Teacher run,D159,backend,label,CPU M1 Repo T4
+teacher.json,batch,Teacher run,D162,batch / batch_size,slots,CPU M1 Repo T4
+teacher.json,budgets.env_steps,Teacher run,D167,env_steps,transitions,M1
+teacher.json,budgets.student_grad_steps,Teacher run,D169,student_grad_steps,updates,M1
+teacher.json,budgets.teacher_queries,Teacher run,D168,teacher_queries,calls,M1
+teacher.json,device,Teacher run,D160,device,label,M1
+teacher.json,horizon,Teacher run,D057,horizon,ticks,CPU M1 Repo T4
+teacher.json,metrics[].approx_kl,Teacher update,D101,approx_kl,nats,CPU M1 Repo T4
+teacher.json,metrics[].checkpoint_seconds,Teacher update,D179,checkpoint_seconds,s,M1 T4
+teacher.json,metrics[].clip_fraction,Teacher update,D102,clip_fraction,fraction,M1
+teacher.json,metrics[].control_steps_per_second,Teacher update,D173,control_steps_per_second,transitions/s,M1 T4
+teacher.json,metrics[].discriminator_loss,Teacher update,D123,R1 / discriminator_loss,loss,CPU Repo
+teacher.json,metrics[].entropy,Teacher update,D100,entropy,nats,M1
+teacher.json,metrics[].explained_variance,Teacher update,D105,explained_variance,ratio,M1
+teacher.json,metrics[].first_update_this_process,Teacher update,D171,first_update_this_process,flag,M1 T4
+teacher.json,metrics[].gpu_peak_bytes,Teacher update,D181,gpu_peak_bytes,bytes,M1
+teacher.json,metrics[].grad_norm,Teacher update,D103,grad_norm,L2,M1
+teacher.json,metrics[].mean_reach_error,Teacher update,D070,mean_reach_error,m,CPU M1 Repo T4
+teacher.json,metrics[].mean_velocity,Teacher update,D112,mean_velocity,m/s,CPU M1 Repo T4
+teacher.json,metrics[].obs_mean[],Teacher update,D106,obs_mean,63 mixed,M1
+teacher.json,metrics[].obs_mean_max_abs_drift,Teacher update,D108,obs_mean_max_abs_drift,mixed,M1
+teacher.json,metrics[].obs_std[],Teacher update,D107,obs_std,63 mixed,M1
+teacher.json,metrics[].obs_std_max_abs_drift,Teacher update,D109,obs_std_max_abs_drift,mixed,M1
+teacher.json,metrics[].policy_loss,Teacher update,D098,policy_loss,loss,CPU M1 Repo T4
+teacher.json,metrics[].reward_action_rate,Update mean over transitions,D066,action_rate,reward/tick,M1
+teacher.json,metrics[].reward_cmd_vel_tracking,Update mean over transitions,D063,cmd_vel_tracking,reward/tick,M1
+teacher.json,metrics[].reward_ctrl_effort,Update mean over transitions,D067,ctrl_effort,reward/tick,M1
+teacher.json,metrics[].reward_reach_reward,Update mean over transitions,D065,reach_reward,reward/tick,M1
+teacher.json,metrics[].reward_upright_cost,Update mean over transitions,D068,upright_cost,reward/tick,M1
+teacher.json,metrics[].reward_yaw_tracking,Update mean over transitions,D064,yaw_tracking,reward/tick,M1
+teacher.json,metrics[].task_reward_per_step,Update mean over transitions,D110,task_reward_per_step,reward/tick,CPU M1 Repo T4
+teacher.json,metrics[].terminations,Teacher update,D113,terminations,events/update,CPU M1 Repo T4
+teacher.json,metrics[].total_reward_per_step,Update mean over transitions,D111,total_reward_per_step,reward/tick,CPU M1 Repo T4
+teacher.json,metrics[].truncations,Teacher update,D114,truncations,events/update,CPU M1 Repo T4
+teacher.json,metrics[].update,Teacher update,D164,update,index,CPU M1 Repo T4
+teacher.json,metrics[].update_seconds,Teacher update,D172,update_seconds,s,M1 T4
+teacher.json,metrics[].value_loss,Teacher update,D099,value_loss,reward²,CPU M1 Repo T4
+teacher.json,prior,Teacher run,D118,prior,label,CPU M1 Repo T4
+teacher.json,prior_sha256,Teacher run,D119,prior_sha256,digest,CPU M1 Repo T4
+teacher.json,schema,Teacher run,D203,schema,version,CPU M1 Repo T4
+teacher.json,seed,Teacher run,D055,seed,integer,CPU M1 Repo T4
+teacher.json,steps,Teacher run,D167,env_steps,transitions,CPU M1 Repo T4
+teacher.json,systems_telemetry.batch_size,Teacher run,D162,batch / batch_size,slots,M1
+teacher.json,systems_telemetry.budgets.env_steps,Teacher run,D167,env_steps,transitions,M1
+teacher.json,systems_telemetry.budgets.student_grad_steps,Teacher run,D169,student_grad_steps,updates,M1
+teacher.json,systems_telemetry.budgets.teacher_queries,Teacher run,D168,teacher_queries,calls,M1
+teacher.json,systems_telemetry.checkpoint_save_ms,Teacher run,D180,checkpoint_save_ms,ms,M1
+teacher.json,systems_telemetry.cold_updates[],Teacher run,D175,cold_updates,indices,M1
+teacher.json,systems_telemetry.gpu_memory_scope,Teacher run,D183,gpu_memory_scope,label,M1
+teacher.json,systems_telemetry.horizon,Teacher run,D057,horizon,ticks,M1
+teacher.json,systems_telemetry.peak_gpu_memory_mib,Teacher run,D182,peak_gpu_memory_mib,MiB,M1
+teacher.json,systems_telemetry.steady_state_median_update_s,Teacher run,D177,steady_state_median_update_s,s,M1
+teacher.json,systems_telemetry.steady_state_steps_per_sec,Teacher run,D178,steady_state_steps_per_sec / SPS,transitions/s,M1
+teacher.json,systems_telemetry.steady_state_updates,Teacher run,D176,steady_state_updates,blocks,M1
+teacher.json,systems_telemetry.transitions_per_update,Teacher run,D165,transitions_per_update,transitions,M1
+teacher.json,systems_telemetry.update_1_wall_s,Teacher run,D174,update_1_wall_s,s,M1
+teacher.json,updates,Teacher run,D163,updates,blocks,CPU M1 Repo T4

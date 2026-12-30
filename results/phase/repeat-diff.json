@@ -1,0 +1,26 @@
+{
+  "changed_counts": {},
+  "episodes": 290,
+  "exact_csv_fields": true,
+  "fit": "tracking-s0",
+  "max_abs_delta": {
+    "contact_fraction": 0.0,
+    "dx_m": 0.0,
+    "dy_m": 0.0,
+    "impulse_ns": 0.0,
+    "mean_action_gap": 0.0,
+    "mean_heading_cos": 0.0,
+    "mean_reach_error": 0.0,
+    "progress_m": 0.0,
+    "pulse_ticks": 0.0,
+    "return": 0.0,
+    "slip_m_s": 0.0,
+    "steps": 0.0,
+    "support_switches": 0.0,
+    "tracking_rmse": 0.0
+  },
+  "missing_deltas": {},
+  "scope": "Paired episode CSV fields only. Host, worker count and training internals excluded.",
+  "trace_differences": 0,
+  "walking_flips": []
+}

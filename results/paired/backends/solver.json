@@ -1,0 +1,246 @@
+{
+  "source": "7f1e1656834f65a8fcd466a846761b1c30d05937cf21619def423e6c4a2d4581",
+  "prefix": "cc0d833330e6d4e95c03c57d48276779134573fe524f722e2a582fc9ac694dc3",
+  "rows": [
+    {
+      "seed": 0,
+      "regime": "mixed",
+      "iterations": 5,
+      "ls_iterations": 5,
+      "native_change": 0.0,
+      "mjx_change": 0.0,
+      "velocity_gap": 0.0016394504224570006,
+      "mask_changed": false
+    },
+    {
+      "seed": 0,
+      "regime": "clean",
+      "iterations": 5,
+      "ls_iterations": 5,
+      "native_change": 0.0,
+      "mjx_change": 0.0,
+      "velocity_gap": 0.023625004287069484,
+      "mask_changed": false
+    },
+    {
+      "seed": 1,
+      "regime": "mixed",
+      "iterations": 5,
+      "ls_iterations": 5,
+      "native_change": 0.0,
+      "mjx_change": 0.0,
+      "velocity_gap": 0.0028458199778198523,
+      "mask_changed": false
+    },
+    {
+      "seed": 1,
+      "regime": "clean",
+      "iterations": 5,
+      "ls_iterations": 5,
+      "native_change": 0.0,
+      "mjx_change": 0.0,
+      "velocity_gap": 0.006500958727621797,
+      "mask_changed": false
+    },
+    {
+      "seed": 2,
+      "regime": "mixed",
+      "iterations": 5,
+      "ls_iterations": 5,
+      "native_change": 0.0,
+      "mjx_change": 0.0,
+      "velocity_gap": 0.0007518362486200747,
+      "mask_changed": false
+    },
+    {
+      "seed": 2,
+      "regime": "clean",
+      "iterations": 5,
+      "ls_iterations": 5,
+      "native_change": 0.0,
+      "mjx_change": 0.0,
+      "velocity_gap": 0.01439308505654232,
+      "mask_changed": false
+    },
+    {
+      "seed": 0,
+      "regime": "mixed",
+      "iterations": 25,
+      "ls_iterations": 5,
+      "native_change": 0.0,
+      "mjx_change": 0.0,
+      "velocity_gap": 0.0016394504224570006,
+      "mask_changed": false
+    },
+    {
+      "seed": 0,
+      "regime": "clean",
+      "iterations": 25,
+      "ls_iterations": 5,
+      "native_change": 0.0,
+      "mjx_change": 0.0,
+      "velocity_gap": 0.023625004287069484,
+      "mask_changed": false
+    },
+    {
+      "seed": 1,
+      "regime": "mixed",
+      "iterations": 25,
+      "ls_iterations": 5,
+      "native_change": 0.0,
+      "mjx_change": 0.0,
+      "velocity_gap": 0.0028458199778198523,
+      "mask_changed": false
+    },
+    {
+      "seed": 1,
+      "regime": "clean",
+      "iterations": 25,
+      "ls_iterations": 5,
+      "native_change": 0.0,
+      "mjx_change": 0.0,
+      "velocity_gap": 0.006500958727621797,
+      "mask_changed": false
+    },
+    {
+      "seed": 2,
+      "regime": "mixed",
+      "iterations": 25,
+      "ls_iterations": 5,
+      "native_change": 0.0,
+      "mjx_change": 0.0,
+      "velocity_gap": 0.0007518362486200747,
+      "mask_changed": false
+    },
+    {
+      "seed": 2,
+      "regime": "clean",
+      "iterations": 25,
+      "ls_iterations": 5,
+      "native_change": 0.0,
+      "mjx_change": 0.0,
+      "velocity_gap": 0.01439308505654232,
+      "mask_changed": false
+    },
+    {
+      "seed": 0,
+      "regime": "mixed",
+      "iterations": 5,
+      "ls_iterations": 25,
+      "native_change": 0.0016394504224340745,
+      "mjx_change": 0.0,
+      "velocity_gap": 3.735900477863652e-14,
+      "mask_changed": false
+    },
+    {
+      "seed": 0,
+      "regime": "clean",
+      "iterations": 5,
+      "ls_iterations": 25,
+      "native_change": 0.023625004287064044,
+      "mjx_change": 0.0,
+      "velocity_gap": 3.93574062229618e-14,
+      "mask_changed": false
+    },
+    {
+      "seed": 1,
+      "regime": "mixed",
+      "iterations": 5,
+      "ls_iterations": 25,
+      "native_change": 0.002845819977806141,
+      "mjx_change": 0.0,
+      "velocity_gap": 2.6645352591003757e-14,
+      "mask_changed": false
+    },
+    {
+      "seed": 1,
+      "regime": "clean",
+      "iterations": 5,
+      "ls_iterations": 25,
+      "native_change": 0.006500958727641448,
+      "mjx_change": 0.0,
+      "velocity_gap": 2.1760371282653068e-14,
+      "mask_changed": false
+    },
+    {
+      "seed": 2,
+      "regime": "mixed",
+      "iterations": 5,
+      "ls_iterations": 25,
+      "native_change": 0.0007518362486198527,
+      "mjx_change": 0.0,
+      "velocity_gap": 1.63202784619898e-14,
+      "mask_changed": false
+    },
+    {
+      "seed": 2,
+      "regime": "clean",
+      "iterations": 5,
+      "ls_iterations": 25,
+      "native_change": 0.014393085056551208,
+      "mjx_change": 0.0,
+      "velocity_gap": 9.076073226310655e-15,
+      "mask_changed": false
+    },
+    {
+      "seed": 0,
+      "regime": "mixed",
+      "iterations": 25,
+      "ls_iterations": 25,
+      "native_change": 0.0016394504224340745,
+      "mjx_change": 0.0,
+      "velocity_gap": 3.735900477863652e-14,
+      "mask_changed": false
+    },
+    {
+      "seed": 0,
+      "regime": "clean",
+      "iterations": 25,
+      "ls_iterations": 25,
+      "native_change": 0.023625004287064044,
+      "mjx_change": 0.0,
+      "velocity_gap": 3.93574062229618e-14,
+      "mask_changed": false
+    },
+    {
+      "seed": 1,
+      "regime": "mixed",
+      "iterations": 25,
+      "ls_iterations": 25,
+      "native_change": 0.002845819977806141,
+      "mjx_change": 0.0,
+      "velocity_gap": 2.6645352591003757e-14,
+      "mask_changed": false
+    },
+    {
+      "seed": 1,
+      "regime": "clean",
+      "iterations": 25,
+      "ls_iterations": 25,
+      "native_change": 0.006500958727641448,
+      "mjx_change": 0.0,
+      "velocity_gap": 2.1760371282653068e-14,
+      "mask_changed": false
+    },
+    {
+      "seed": 2,
+      "regime": "mixed",
+      "iterations": 25,
+      "ls_iterations": 25,
+      "native_change": 0.0007518362486198527,
+      "mjx_change": 0.0,
+      "velocity_gap": 1.63202784619898e-14,
+      "mask_changed": false
+    },
+    {
+      "seed": 2,
+      "regime": "clean",
+      "iterations": 25,
+      "ls_iterations": 25,
+      "native_change": 0.014393085056551208,
+      "mjx_change": 0.0,
+      "velocity_gap": 9.076073226310655e-15,
+      "mask_changed": false
+    }
+  ]
+}
