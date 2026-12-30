@@ -1,0 +1,11 @@
+# Walking transfer across three donor policies · development replication v1
+
+This protocol was written before scoring. The runner records its SHA-256 before fitting and checks it again after scoring. No results from this extension were used to select starts, arms or thresholds.
+
+Use all three archived native phase tracking donors (seeds 0, 1 and 2 at update 480) via `delay.evaluate.prior`. Fit two students independently per donor with `walking.student.fit` and fit seeds 11 and 29. Reuse the registered training resets, noise, delay heads, gate, regularization and four-thread native batch implementation without tuning. Keep every fit.
+
+Use `walking.transfer.factories` and `walking.transfer.run` on the eight development reset IDs 61001 through 61008 inclusive. Native CPUWorld uses friction 0.8, a straight 0.5 m/s command, no external push, and 0, 20 or 40 ms motor delay. Score seven arms at each reset and lag for every donor. These are the calibrated donor, two public students, both matching mean-action playback arms with head selection retained, and both matching fixed-zero-head arms with state feedback retained. This gives 504 episodes. The same eight starts recur throughout. No reserved evaluation or recovery branch is included.
+
+Primary estimand for each donor and lag is the matched student gait-pass fraction minus its own donor's fraction, averaged equally over the two student fits. Compute the corresponding matched differences against each fit's playback control and fixed-zero-head control. Publish each fit separately, gains and losses over paired starts, and donor-level percentage-point changes. Retain failed starts. A positive change favors the full student. Apply the existing straight-walk criteria over 250 ticks without altering thresholds. Foreground individual donor differences. No best-fit selection, significance test, population claim or extrapolation to other tasks.
+
+Before scoring, an exact-ID search of public source, scripts, tests, docs, notebooks and result tables found no earlier use of these eight reset IDs. The declared development and student training ranges are disjoint. This is a repository-level check of previously published data and definitions. It cannot rule out private activity outside this repository.
