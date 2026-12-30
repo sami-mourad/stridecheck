@@ -58,6 +58,8 @@ At 40 ms the ranking reverses across simulators. On MJX the mixed lead was alrea
 
 [Seven arms × four starts × three delays](walking.md) yield 84 trials. The teacher scored 12/12. Both students chose the correct delay 12/12 and walked 11/12. Removing continuous feedback gave 0/12 for each. Both full students fell on start 51004 at 40 ms, after 129 and 222 ticks. Correct routing leaves a feedback problem to investigate.
 
+A [later three-donor experiment](../results/replication/README.md) tested walking transfer on eight fresh starts. Its 504 evaluations cover the three existing teachers and the corresponding student arms. The load experiment below still concerns only the first teacher and original students.
+
 ## M5 · Did an exposed robot recover?
 
 **General commands.** In [1,080 assignments](milestone-5.md), only 42 of 540 scheduled hand loads began. [Restoring 15 states](recovery.md) gave 90 branches, 60 with measured force. None of the three mission states met the pre-load tracking criterion. Prepared stances answer a separate handoff question.

@@ -20,6 +20,8 @@ Look for **0/60 without prediction → 60/60 with prediction**. The checker matc
 
 [Walk through all five milestones](notebooks/00_Start_Here.ipynb) · [How the teacher and student differ](docs/teacher-to-student.md) · [Test sensitivity to the training seed](results/uncertainty/README.md)
 
+**Run your own experiment** with the [Colab study](notebooks/README.md#run-the-public-study-on-colab) or the [Ubuntu training recipe](docs/release.md). The offline walkthrough is a recount. A new run produces its own timing, version and result records.
+
 ## What the repository demonstrates
 
 StrideCheck trains controllers, replays their decisions in an independent evaluator and tests which parts of the system explain a successful walk. The stack combines **Python, MuJoCo, MJX, JAX/Flax, PyTorch and ONNX Runtime**. The walking experiments use one synthetic 17-joint biped and local CPU evaluation. A trial lasts at most five seconds. Training seeds, starts and repeated branches count different things.
@@ -60,6 +62,20 @@ The [walking study](docs/walking.md) freezes one update-480 teacher and varies a
 
 A 45 N sideways push lasted 60 ms. **33/36** trials passed the gait screen after that push, compared with **34/36** under sham and **0/36** under sustained force. Only six starts met the stricter pre-load recovery criterion. All six returned to the target band under both sham and the short push. That comparison leaves a push-specific recovery advantage unproven.
 
+## Does the result depend on which teacher trained the student?
+
+A [follow-up experiment](results/replication/README.md) reused all three archived update-480 teachers and refitted two students for each. Eight fresh development starts replaced the original four. We kept the rules and thresholds fixed. The counts below are from **504 new CPU evaluations** across seven experimental arms per teacher.
+
+| Motor delay | Teachers | Students | Students without feedback | Students locked to zero delay |
+|---|---:|---:|---:|---:|
+| 0 ms | 24/24 | 47/48 | 0/48 | 47/48 |
+| 20 ms | 24/24 | 48/48 | 0/48 | 1/48 |
+| 40 ms | 24/24 | 41/48 | 0/48 | 0/48 |
+
+The students selected the correct delay on all 144 trials. Four failures were early falls. Four reached the time cap and missed the gait criteria. Five of seven misses at 40 ms came from students of the same teacher. The [paired table](results/replication/paired.csv) preserves the individual losses. The three teachers share the same planned motion, and the evaluation reuses eight starts.
+
+A [proposed experiment](docs/teacher-to-student.md#a-testable-next-paper-question) would change only the earliest routing decisions to test whether the first two commands explain some of the remaining gap.
+
 ## What failed in the original study?
 
 The original general-command experiment used a different teacher. Changing its private delay label changed a normalized action by up to 0.17827, even though that input was always zero during training. [The weights and optimizer moments](docs/milestone-3.md) explain why a visible response alone cannot establish learned delay compensation.
@@ -73,6 +89,8 @@ That teacher failed gait screening. Its seven students, the teacher and a neutra
 From the repository root, recount the stored tables using Python 3.11–3.13 and the standard library.
 
 ~~~bash
+python3 -I -B -S results/replication/check.py
+python3 -I -B -S results/uncertainty/check.py
 python3 -I -B -S results/hosted/check.py
 python3 -I -B -S results/m1/check_horizons.py
 python3 -I -B -S results/phase/check.py

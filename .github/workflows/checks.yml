@@ -12,8 +12,8 @@ jobs:
       MKL_NUM_THREADS: "1"
       OPENBLAS_NUM_THREADS: "1"
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -24,6 +24,9 @@ jobs:
           python3 -I -B -S results/hosted/check.py
           python3 -I -B -S results/uncertainty/check.py
           python3 -I -B -S results/uncertainty/test_check.py
+          python3 -I -B -S results/replication/check.py
+          python3 -I -B -S results/replication/test_check.py
+          python3 -I -B -S scripts/prepare_colab.py
       - name: Select the reference CPU kernels where supported
         shell: bash
         run: |

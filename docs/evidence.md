@@ -84,7 +84,7 @@ The [hosted evidence](../results/hosted/README.md) covers the default notebook p
 | Did a run finish? | Command and receipt | [Source and file identity](../scripts/release.py), host metadata, completed stages, preserved failures | Recounting a stored result reuses its data. |
 | Did training change? | Paired fit by seed | [Update histories and paired outcomes](../results/paired/backends/report.json) | Three seeds per recipe and backend. Repeating a seed on a GPU adds a device comparison. |
 | Did privileged information help? | Action at fixed state, then paired rollout | [3,200 probes](../results/accountability/probes.json), optimizer activity and [6,000 walking contrasts](../results/walking/information.json) | A sensitivity test measures dependence. It does not estimate mutual information or prove learned compensation. |
-| Did transfer work? | Start and fitted student | [Teacher, students and ablations](../results/walking/transfer.json) | One teacher, two fits, four shared starts, three delays. |
+| Did transfer work? | Start and fitted student | [Teacher, students and ablations](../results/walking/transfer.json) | Original grid of one teacher and two fits. [Follow-up](../results/replication/README.md) uses three teachers and six fits on eight new development starts. |
 | Did a push cause recovery? | Pre-load history paired to sham | [Eligibility and load telemetry](../results/walking/recovery.json) | Six eligible histories recovered under both sham and short push. A specific recovery benefit is unresolved. |
 
 ## Inspect without spending a GPU hour

@@ -1,0 +1,41 @@
+{
+  "sha256": {
+    "episodes-0.json": "49443e99e0242521d64b18a4e28ae27ffb08b4422079babeeb41c2f7d0602c18",
+    "episodes-1.json": "6a4bf411583ba09a4086d95138a81cb235e8cfc83b233334c7aa7f04ce3fb7d8",
+    "episodes-2.json": "0d8badf7b235ce8b0252fbbf59a2641a2e6e72fa62aaf6007f2ee8beb40fd9e7",
+    "plan.json": "68990c11af23ac15d9a35afd3b7ff3fe9e1c8a706c9a53ec7c44fcae506556ed",
+    "training-0.json": "7d06503a61f569d997aaa78cb04fbabf3e4f19dfd5aa0ece715ccf4e9e64f198",
+    "training-1.json": "6e6dea20434e77812cfa22d59ba9cf8d7962d8431d92bc981963398e201d5e65",
+    "training-2.json": "0efe8fb8ab6fad46dbf82de219eb0d4a467f0d29c9313f0fc0fb5b099bd31943"
+  },
+  "elapsed_s": 249.3270176669903,
+  "timings": [
+    {
+      "donor": 0,
+      "prior_s": 3.372506781000993,
+      "fit_s": [
+        26.41597911401186,
+        25.869339204989956
+      ],
+      "score_s": 28.868429846988874
+    },
+    {
+      "donor": 1,
+      "prior_s": 0.00698382398695685,
+      "fit_s": [
+        27.54754515500099,
+        26.759590616013156
+      ],
+      "score_s": 27.709309057012433
+    },
+    {
+      "donor": 2,
+      "prior_s": 0.00849880299938377,
+      "fit_s": [
+        25.84161680500256,
+        26.941186487994855
+      ],
+      "score_s": 29.928996840011678
+    }
+  ]
+}

@@ -96,6 +96,10 @@ Each detector fits a regularized linear score on 17 joint velocities plus an int
 
 The teacher passed 12/12. The [gait screen](gait.md) requires five seconds upright plus forward travel, alternating support, floor contact, limited slip and velocity tracking. Four starts crossed with three delays produce twelve conditions per controller. The two student datasets share one teacher. [Information probes](walking-information.md) reuse factual histories and [sham rollouts](walking-recovery.md) repeat the unloaded traces. Neither adds independent training replicates. Only six of 36 pre-push histories qualified for recovery analysis. All six returned to the tracking band under both sham and short push.
 
+## What changes across teachers?
+
+A [local comparison with a protocol fixed before fitting](../results/replication/protocol.md) extended the walking experiment to the three existing PPO teachers, two student fits each and eight different starts. At 40 ms, the teachers all walked. Student deficits averaged 6.25, 31.25 and 6.25 percentage points by donor. The final delay choices were right in all 144 full-student trials, including every miss. Read the [paired losses](../results/replication/paired.csv) alongside the no-feedback and fixed-head controls. The new evidence covers more teachers and starts, while retaining one body and one prior. It does not resolve whether a student's early commands matter more than later feedback errors.
+
 ## A testable next paper question
 
 **How much of the transfer gap at 40 ms comes from commands issued before the delay becomes observable?** A correct final selection still uses rules 0, 1 and 2 on the first three decisions. The first two commands enter the physical queue and take effect after the selection has caught up. The current evidence isolates routing and feedback separately but leaves this startup cost unresolved.

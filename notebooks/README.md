@@ -2,24 +2,38 @@
 
 **First visit?** Open [00 Start Here](00_Start_Here.ipynb) for a three-minute walk through M1–M5. Read the illustrated results in place or run the cells on a local checkout with a Python kernel. The examples use only the standard library and read the versioned CPU measurements. [Start_here.ipynb](Start_here.ipynb) is the earlier hosted M1 workflow.
 
-**Current M2–M5 route.** The private companion is **Colab-Walking.ipynb** with **StrideCheck-Walking.zip**. Start with defaults, then turn on `WALKING` in section 3. The same [walking study](../docs/walking.md) runs directly from this checkout on CPU. Earlier notebooks below use their own bundles.
+## Run the public study on Colab
+
+[Colab Study](Colab_Study.ipynb) runs the current experiment from this checkout. The [three-minute walkthrough](00_Start_Here.ipynb) works offline if you only want to read and recount the measurements.
+
+1. Build the upload **locally** from a clean checkout with Python 3.11–3.13. From the repository root run `python3 -I -B -S scripts/prepare_colab.py`. No package installation or network connection is needed for this step. The [builder](../scripts/prepare_colab.py) reads an [explicit file list](colab-inputs.txt), preserves the recorded CPU references and checks the archive digest against the notebook. It skips your local runs and refuses to replace a different archive.
+2. Open `notebooks/Colab_Study.ipynb` in Colab, select a GPU runtime and choose **Run all**. When prompted for source, upload only `runs/StrideCheck-Study.zip`. Temporary storage is the default. Set `USE_DRIVE = True` before setup if you want to resume from Drive. Start with the baseline, then review the [previous hosted comparison](../results/hosted/README.md). If CPU preflight cannot reproduce the saved motion after the guarded retry, keep the traceback and versions. Leave the verification checks intact.
+3. Download each return ZIP and copy its printed SHA-256. Replace both placeholders below. The checker validates the returned bytes and source identity before publishing a fresh extraction folder.
+
+```bash
+python3 -I -B -S scripts/unpack_colab.py RETURN.zip --into runs/returns --source runs/StrideCheck-Study.zip --sha256 PRINTED_SHA256
+```
+
+4. For [walking transfer and recovery](../docs/walking.md) set `WALKING = True` in section 3 and run sections 3–4 in the same session. Review the two films and gait results. Select `PAIRED_SEEDS` and `FULL_STUDY` separately for longer experiments. Compare each archive’s `PASS.json` with your intended settings. The public bundle has its own source digest. Existing historical sessions and archives retain their original source identity.
 
 **Paired studies.** [Equal-budget clean and mixed PPO](../docs/paired.md) and [controlled hand-load response](../docs/recovery.md) extend the development evidence. [Release checks](../docs/release.md) cover both studies.
 
 [Reading order](../docs/reading-order.md) · [Release procedure](../docs/release.md) · [VS Code walkthrough](../docs/debugging.md) · [Training receipts](../results/research/tally.csv)
 
-**Start with [05 Delay and release](05_Delay_and_release.ipynb)** for the earlier single mixed-fit workflow. Use [03 Information](03_Information.ipynb) if your main question is accountability. Use [S1 Control](S1_Control.ipynb) to understand a delayed motor command without training anything.
+## Earlier notebook editions
+
+Use [05 Delay and release](05_Delay_and_release.ipynb) for the earlier single mixed-fit workflow. Use [03 Information](03_Information.ipynb) if your main question is accountability. Use [S1 Control](S1_Control.ipynb) to understand a delayed motor command without training anything.
 
 The numbers describe notebook editions and study routes. They are independent of the milestone numbers. The two 03 notebooks serve different purposes. Choose by title. Each study has its own evidence contract, expected workload and source revision. Start a new output directory for a new run. Retain the original source bundle with every receipt.
 
-## Milestone notebooks
+### Milestone notebooks
 
 | Goal | Notebook and environment | What to check before continuing |
 |---|---|---|
 | **M1 · Measurement** | [Start here](Start_here.ipynb), hosted GPU worker with native CPU checks | A 128-transition teacher and five paired starts. Set `RUN_STUDENT_SMOKE = True` for export and both audit caps. Check [the M1 contract](../docs/milestone-1.md) and [receipt](../docs/reconciliation.md). |
 | **M2 · General command baseline** | [02 Progression](02_Progression.ipynb), isolated GPU worker and CPU replay | Sections 3–5 check restart, sizing and teacher checkpoints. Sections 6–8 are optional blind, four-student and stress comparisons. Use [the gait criteria](../docs/gait.md) before interpreting a film. |
 | **M2 · Learn the planned walk** | [04 Phase PPO](04_Phase_PPO.ipynb), CPU runtime | Compare tracking and task-only fits under [the same motion prior](../docs/phase.md). Preserve the clean, delay, pulse and combined results. This is the original phase comparison. |
-| **M2 · Learn with a queue** | [05 Delay and release](05_Delay_and_release.ipynb), current workflow | Read [the delay protocol](../docs/delay.md) and [MJX checks](../docs/mjx.md). Record the plant, prediction model, actual backend and retained clean results with each delayed comparison. |
+| **M2 · Learn with a queue** | [05 Delay and release](05_Delay_and_release.ipynb), historical workflow | Read [the delay protocol](../docs/delay.md) and [MJX checks](../docs/mjx.md). Record the plant, prediction model, actual backend and retained clean results with each delayed comparison. |
 | **M3 · Audit private inputs** | [03 Information](03_Information.ipynb), [M3 CLI](../scripts/run_m3.py) | Check training identity, actor access and critic access separately. The [M3 runbook](../docs/milestone-3.md) distinguishes a public recount, model checks and retraining. |
 | **M4 · Compare students** | [03 Learn and audit](03_Learn_and_audit.ipynb), stages through `students` | [Seven arms](../docs/milestone-4.md) test public frame coverage, caller, assignment of delay, label budget and behavior after export. The earlier four-arm design lives in 02. |
 | **M5 · Rehearse a stress audit** | [03 Learn and audit](03_Learn_and_audit.ipynb), stages through `stress`, `films` and `receipt` | Compare the roster, exposure counts and matched adverse film. Read [the held-out boundary](../docs/milestone-5.md) before describing generalization. This route also includes earlier M1–M3 experiments. |
