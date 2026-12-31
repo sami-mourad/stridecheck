@@ -75,7 +75,7 @@ The [hosted evidence](../results/hosted/README.md) covers the default notebook p
 
 * **Agreement.** Across 324 M1 records, push timing, duration, fall status and delivered pulse counts matched the CPU reference. This does not establish equality of every floating-point state or weight.
 * **Disagreement.** Both Gym repeats produced 1,171 ticks on the hosted CPU versus 2,504 locally. The zero-action trajectories accounted for 603 ticks on each host. All 30 learned-policy durations changed. Python and Torch versions differed too. Isolating the cause would require changing one factor at a time.
-* **Scope.** The T4 physics check compared 2,250 fixed-input transitions. The [CPU training audit](backends.md) found 23 velocity discrepancies in 24,576 exploratory one-step comparisons despite a passing fixed tape. Training can encounter states outside that tape. Compare the six GPU-trained policies on the same native scorer before making any GPU training claim.
+* **Scope.** The T4 physics check compared 2,250 fixed-input transitions. The [CPU training audit](backends.md) found 23 velocity discrepancies in 24,576 exploratory one-step comparisons despite a passing fixed tape. Training can encounter states outside that tape. Scoring the [six T4-trained policies](../results/t4/README.md) on the same native evaluator changed 170 of 1,080 gait decisions relative to MJX CPU training. The separate T4 restart trial did not pass.
 
 ## What counts as evidence?
 

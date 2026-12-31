@@ -6,6 +6,8 @@
 
 **The ranking depends on the training simulator.** At 40 ms, native training favored the clean recipe by three passes across the three seeds. MJX CPU training favored mixed by five. The mixed advantage on MJX was already six at zero delay. These results support keeping the predictor as a control and reporting both training backends. They give little evidence that exposure to delay during training was the reason for the higher MJX score.
 
+For the [later Tesla T4 comparison](../results/t4/README.md), the same native scorer recorded 51 clean passes and 52 mixed passes at 40 ms. All three T4 pairs finished before the separate restart experiment.
+
 ## What actually changed
 
 The physical transition inside the training loop uses native MuJoCo or MJX on CPU. Both use the same motion, seeds, 64 lanes, eight ticks per update, 640 updates, 327,680 physical transitions per fit and 5,120 optimizer steps per network. Torch optimization and native queue prediction stay on CPU. The mixed recipe spends another 409,600 forecast transitions per fit. Every reported walk uses the same independent native MuJoCo evaluator, frozen update 640 and the same 20 initial conditions. A GPU played no part in these measurements.

@@ -1,3 +1,4 @@
+LICENSE
 pyproject.toml
 results/accountability/probes.json
 results/accountability/sha256.json

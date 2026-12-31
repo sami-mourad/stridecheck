@@ -22,7 +22,7 @@ def build():
             if (
                 (
                     not name.startswith(("src/stridecheck/", "scripts/", "results/"))
-                    and name != "pyproject.toml"
+                    and name not in ("pyproject.toml", "LICENSE")
                 )
                 or path.resolve() != path
                 or not path.is_file()

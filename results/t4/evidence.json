@@ -1,0 +1,79 @@
+{
+  "protocol": "t4-paired-development-v1",
+  "source_bundle": "47e4ea4b54a05dbf7f17f4db9700d60efa85eaad17aead72eea4501ec3087664",
+  "return_sha256": "63a94f803d099ab0487d57a3213a23cf585cd4b31dc895231076e55853385a5f",
+  "full_study_status": "partial",
+  "completed_stages": 28,
+  "failed_stage": "study-restart-r1",
+  "parity_exit": 1,
+  "checkpoint_retry_ran": false,
+  "episodes_sha256": "d4b6e27bbc561b152311d84e1c71b80d46626b8475c2fc9003bf171223565a2f",
+  "fits": [
+    {
+      "seed": 0,
+      "arm": "clean",
+      "updates": 640,
+      "physical_steps": 327680,
+      "forecast_steps": 0,
+      "optimizer_steps": 5120,
+      "plan_sha256": "298568404a59493e4fcda46278b5b3b0bbd63e70eedae9d57a11cded56902379"
+    },
+    {
+      "seed": 0,
+      "arm": "mixed",
+      "updates": 640,
+      "physical_steps": 327680,
+      "forecast_steps": 409600,
+      "optimizer_steps": 5120,
+      "plan_sha256": "d41d3aecdd0f971678bd285c4c19fb9cf5d9ca6e8b9a50b309d3f5ddcbe20ec4"
+    },
+    {
+      "seed": 1,
+      "arm": "clean",
+      "updates": 640,
+      "physical_steps": 327680,
+      "forecast_steps": 0,
+      "optimizer_steps": 5120,
+      "plan_sha256": "86a72fe1ab7e1a643509688f6a9468914f564dc06bc5988961db6d75736fb923"
+    },
+    {
+      "seed": 1,
+      "arm": "mixed",
+      "updates": 640,
+      "physical_steps": 327680,
+      "forecast_steps": 409600,
+      "optimizer_steps": 5120,
+      "plan_sha256": "b5a282f811f89ea8c78e1a48a16f4aac7cbd8fb143c8017972b113ff1394af90"
+    },
+    {
+      "seed": 2,
+      "arm": "clean",
+      "updates": 640,
+      "physical_steps": 327680,
+      "forecast_steps": 0,
+      "optimizer_steps": 5120,
+      "plan_sha256": "0a715e940b9557ef7366f63dde707d9af375defc6d849a8b7f424d26a260de0f"
+    },
+    {
+      "seed": 2,
+      "arm": "mixed",
+      "updates": 640,
+      "physical_steps": 327680,
+      "forecast_steps": 409600,
+      "optimizer_steps": 5120,
+      "plan_sha256": "dde4f4e7ac03a626434b8bb7d16643250fee0c9835a27b087d06bfcd01df66f3"
+    }
+  ],
+  "walking_hashes": {
+    "information": "b29563e118ebce768b8f39976325c3851f20869fadd51146170d7cf97af6c600",
+    "transfer": "2741e4a0eedb33aa1dea38b71626c1c61fa85d42c54943c3aaafb688b6b4b4db",
+    "recovery": "b6812c3ff574ea0f7b21198254625422cfa92df4abda3827fdad9c711299d0f5",
+    "report": "bbab7dd29cf4b17c545b8af22aa42e0273917d8089eb3cdede210f88839edb2f"
+  },
+  "walking_replay": 228,
+  "paired_replay": 1080,
+  "changed_gait": {
+    "native": 177,
+    "mjx-cpu": 170
+  }
+}

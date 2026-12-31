@@ -4,6 +4,8 @@
 
 ## Run the public study on Colab
 
+**Start with a fresh run name.** The new upload includes the [MIT License](../LICENSE) and has a different digest from the historical source. Its packaging has been checked locally. Hosted execution of this exact ZIP remains unverified. The [three T4 training pairs](../results/t4/README.md) finished under the historical source. The larger GPU study stopped at the restart check, then at physics parity on retry. Keep those checks enabled and preserve partial returns.
+
 [Colab Study](Colab_Study.ipynb) runs the current experiment from this checkout. The [three-minute walkthrough](00_Start_Here.ipynb) works offline if you only want to read and recount the measurements.
 
 1. Build the upload **locally** from a clean checkout with Python 3.11–3.13. From the repository root run `python3 -I -B -S scripts/prepare_colab.py`. No package installation or network connection is needed for this step. The [builder](../scripts/prepare_colab.py) reads an [explicit file list](colab-inputs.txt), preserves the recorded CPU references and checks the archive digest against the notebook. It skips your local runs and refuses to replace a different archive.

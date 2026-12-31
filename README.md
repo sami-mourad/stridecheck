@@ -40,7 +40,7 @@ StrideCheck trains controllers, replays their decisions in an independent evalua
 
 ![CPU performance of paired PPO fits and ONNX student inference including observation handling](docs/figures/systems-evidence.png)
 
-The [Colab T4 run](results/hosted/README.md) matched **324/324 M1 endpoints** and passed the **2,250-step MJX physics check**. The separate Gym pilot repeated exactly on its host, yet 30 of 45 episode durations differed from local CPU. The tested claims cover specific outputs. The six longer GPU training fits are a separate comparison.
+The [Colab T4 run](results/hosted/README.md) matched **324/324 M1 endpoints** and passed the **2,250-step MJX physics check**. The separate Gym pilot repeated exactly on its host, yet 30 of 45 episode durations differed from local CPU. The tested claims cover specific outputs. The [three paired T4 runs](results/t4/README.md) completed. A separate general-command study stopped at the physics check on retry.
 
 ## From surviving to walking
 
@@ -50,7 +50,7 @@ M2 gives PPO a clock, a planned motion and four model-based feedback features. T
 
 ![M1 survival, fixed-controller delay responses and clean versus mixed PPO under two training simulators](docs/figures/horizon-and-delay.png)
 
-A separate update-640 experiment asks whether adding delays to training helps. Each fit received 327,680 physical transitions. Mixed training also spent 409,600 simulation ticks on forecasts. At 40 ms, clean versus mixed training scored **53 vs 50** passes with native MuJoCo and **52 vs 57** with MJX CPU, each out of 60. Both used the same native evaluator. The MJX mixed advantage was already six passes at zero delay. [Inspect all three seeds](docs/backends.md) before attributing a gain to delay exposure.
+A separate update-640 experiment asks whether adding delays to training helps. Each fit received 327,680 physical transitions. Mixed training also spent 409,600 simulation ticks on forecasts. At 40 ms, clean versus mixed training scored **53 vs 50** passes with native MuJoCo and **52 vs 57** with MJX CPU, each out of 60. Both used the same native evaluator. The MJX CPU mixed advantage was already six passes at zero delay. MJX on a Tesla T4 yielded **51 vs 52** at 40 ms and **53 vs 53** at zero delay. Omitting one training seed reversed the T4 result. [Inspect all three seeds](docs/backends.md) before attributing a gain to delay exposure.
 
 **How sensitive is this to a single fit?** Subtracting the zero-delay gap from the 40 ms gap gives +10 percentage points on native CPU. One seed accounts for five of the six net gains. Omitting it drops the estimate to +2.5 points. The [seed-by-seed analysis](results/uncertainty/README.md) reports all 33 contrasts and their leave-one-seed-out ranges.
 
@@ -92,6 +92,7 @@ From the repository root, recount the stored tables using Python 3.11–3.13 and
 python3 -I -B -S results/replication/check.py
 python3 -I -B -S results/uncertainty/check.py
 python3 -I -B -S results/hosted/check.py
+python3 -I -B -S results/t4/check.py
 python3 -I -B -S results/m1/check_horizons.py
 python3 -I -B -S results/phase/check.py
 python3 -I -B -S results/delay/check.py
@@ -109,6 +110,10 @@ python scripts/release.py runs/release-01 --execute
 
 The 17-stage rehearsal includes an MJX physics check, a fresh PPO fit, a 565-episode comparison and two films. The [walking recipe](docs/walking.md) fits and replays both students separately. Rebuild the charts with [plot_readme.py](scripts/plot_readme.py) and the time sequence with [plot_transfer.py](scripts/plot_transfer.py) using a local walking fit that reproduces the recorded traces.
 
-**Limits.** The walking results cover one motion, fixed delays and a narrow set of starts. Establishing generalization requires fresh donors, changing delays, moving starts and unseen commands. Hardware performance and the three-seed GPU comparison remain open.
+**Limits.** The walking results cover one motion, fixed delays and a narrow set of starts. Establishing generalization requires fresh donors, changing delays, moving starts and unseen commands. The [GPU checkpoint test](results/t4/README.md#what-stopped-the-larger-study) remains unresolved. We have no physical robot measurements.
 
 [Reading order](docs/reading-order.md) · [Code architecture](docs/architecture.md) · [VS Code workspace](StrideCheck.code-workspace) · [Reproduction tally](results/research/tally.csv) · [Earlier baselines](docs/archive/design/earlier-release.md)
+
+## License
+
+StrideCheck is available under the [MIT License](LICENSE). The Colab source ZIP includes the same notice. Dependencies retain their own licenses.

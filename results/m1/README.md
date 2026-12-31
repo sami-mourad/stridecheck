@@ -31,4 +31,4 @@ For the nominal cell, student duration averaged 4.33 ticks less than the teacher
 
 ![Native and CPU MJX height gap by control tick](parity.png)
 
-See the [protocol and commands](../../docs/milestone-1.md), [calculation guide](../../docs/first-principles-companion.md) and [machine-readable measurements](measurements.json). Local figures used Matplotlib. The optional Seaborn renderer and hosted GPU execution remain unverified. The next hardware check is the same parity and smoke protocol on an isolated GPU worker.
+See the [protocol and commands](../../docs/milestone-1.md), [calculation guide](../../docs/first-principles-companion.md) and [machine-readable measurements](measurements.json). Local figures used Matplotlib. A [hosted T4 follow-up](../hosted/README.md) matched all 324 endpoints. The optional Seaborn renderer remains unverified.
