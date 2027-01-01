@@ -1,5 +1,0 @@
-# Before paying for longer training
-
-> **Historical proposal.** [Current study guide](../../README.md) · [Design archive](README.md). The statements below describe the planning snapshot.
-
-**Current decision — withhold the long campaign.** Both straight survivors of the prior arm stayed almost still. The strongest next M2 intervention is to test a time-aligned imitation target alongside task reward. Start with a fixed straight command and the same reviewed trajectory. Compare identical phase inputs with and without tracking reward. For the tracking treatment, score pose, velocity and foot support against the corresponding reference, preserve a separate task-only score and report imitation cost. Test a phase-only feedforward control and state feedback ablation. Keep privileged observations fixed across arms. Avoid leaking privileged state, expert corrections or desired future contacts into a public student. This is a proposal for the next protocol. The current AMP arm receives unordered adjacent pairs during training.

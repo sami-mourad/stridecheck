@@ -1,6 +1,6 @@
 # M2 results · Learning a five-second walk
 
-[Reproduce and debug](../../docs/phase.md) · [Per-reset results](episodes.csv) · [Learning curves](learning.csv) · [Offline check](check.py) · [Personal tally](../research/tally.csv)
+[Reproduce and debug](../../docs/experiments/m2-phase.md) · [Per-reset results](episodes.csv) · [Learning curves](learning.csv) · [Offline check](check.py)
 
 **Three PPO fits each passed 20/20 additional nominal starts.** All three started at zero deterministic command and learned to activate and stabilize a known motion. This conclusion applies to a full-state controller on the synthetic StrideCheck body. The offline motion, clock and model-based corrections carry much of the structure of walking.
 
@@ -32,8 +32,8 @@ The [existing screen](../../src/stridecheck/gait.py) requires surviving 250 tick
 
 ## Recount and repeat
 
-Run `python -I -S results/phase/check.py` to verify the six-fit grid and recount the recorded labels. The compact CSV omits contact traces. The underlying 1,740 labels were also checked from the switch lists in the full episode JSON. Run `python scripts/plot_phase.py` to regenerate the figure. For activation, controls, scoring, films and cross-host comparison see the [runbook](../../docs/phase.md).
+Run `python -I -S results/phase/check.py` to verify the six-fit grid and recount the recorded labels. The compact CSV omits contact traces. The underlying 1,740 labels were also checked from the switch lists in the full episode JSON. Run `python scripts/plot_phase.py` to regenerate the figure. For activation, controls, scoring, films and cross-host comparison see the [runbook](../../docs/experiments/m2-phase.md).
 
 [Plans](plans.json) capture code versions and settings. [Learning records](learning.csv) show cumulative training falls and caps, setup and elapsed time, checkpoints and actor digests. The primary fits each took about 29–38 s of training plus 4–7 s of setup on this CPU under concurrent load. These are local observations. The [four-thread repeat](repeat-diff.json) of the original six-thread tracking seed 0 matched all 290 scored CSV rows, including the action and state trace digests. This checks one local environment. GPU and hosted Colab agreement remain untested.
 
-The companion evidence archive contains the original manifests, actor snapshots, scored JSON, films, exploratory sources and `pilots.md`. Use `direct_probe.py` from that archive with an unused output path to replay the motor-space check. The [tally](../research/tally.csv) leaves personal receipt fields empty.
+The single motor-space fit is an exploratory observation. Its [recorded output](direct.json) is public. The original pilot tools and weights are unavailable in this release. The six primary phase fits have their own reproducible route above.

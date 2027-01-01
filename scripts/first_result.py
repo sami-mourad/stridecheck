@@ -65,7 +65,7 @@ def main():
                     print(
                         f"  reset {row['seed']}, {row['delay_ms']} ms, {end} at {row['steps'] / 50:.2f} s"
                     )
-    print("Stored development data only. See docs/teacher-to-student.md for assumptions.")
+    print("Stored development data only. See docs/research/teacher-to-student.md for assumptions.")
 
 
 if __name__ == "__main__":

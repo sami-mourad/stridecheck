@@ -31,4 +31,4 @@ For the nominal cell, student duration averaged 4.33 ticks less than the teacher
 
 ![Native and CPU MJX height gap by control tick](parity.png)
 
-See the [protocol and commands](../../docs/milestone-1.md), [calculation guide](../../docs/first-principles-companion.md) and [machine-readable measurements](measurements.json). Local figures used Matplotlib. A [hosted T4 follow-up](../hosted/README.md) matched all 324 endpoints. The optional Seaborn renderer remains unverified.
+See the [protocol and commands](../../docs/experiments/m1-measurement.md), [calculation guide](../../docs/reference/README.md) and [machine-readable measurements](measurements.json). Local figures used Matplotlib. A [hosted T4 follow-up](../hosted/README.md) matched all 324 endpoints. The optional Seaborn renderer remains unverified.

@@ -1,6 +1,6 @@
 # One successful motion and several failed controllers
 
-This CPU study asks three separate questions. Can the body take alternating steps? Can PPO learn to do it from a changing command? Does imitating its actions preserve control? Every result below is a development observation. [Reproduction instructions](../../docs/reproduce.md) cover all stages.
+This CPU study asks three separate questions. Can the body take alternating steps? Can PPO learn to do it from a changing command? Does imitating its actions preserve control? Every result below is a development observation. [Reproduction instructions](../../docs/engineering/earlier-progression.md) cover all stages.
 
 ## A motion the simulator can execute
 
@@ -42,11 +42,11 @@ Neutral posture feedback averaged 137.4 ticks. The fixed oscillator averaged 135
 
 For the final privileged checkpoint, each student used 3,840 labels and 300 gradient steps. All 54 trials ended in falls. The student trained across delays had the lowest held-out action MSE, 0.001095, yet lasted 17 fewer ticks on average than the temporal student at 40 ms. At 20 ms it lasted 12.67 ticks longer. The single-frame model lasted longest averaged across delays but ended behind the starting x coordinate on six of nine trials. Duration alone can reward falling backwards more slowly.
 
-The [student extract](students.csv) includes a separate comparison using the earlier 128-transition teacher. Filter by teacher_transitions before summarizing. Each student MSE is one holdout statistic repeated across that model’s episode rows. The shared teacher is weak. Use the [full protocol](../../docs/milestone-4.md) to interpret what these contrasts can test.
+The [student extract](students.csv) includes a separate comparison using the earlier 128-transition teacher. Filter by teacher_transitions before summarizing. Each student MSE is one holdout statistic repeated across that model’s episode rows. The shared teacher is weak. Use the [full protocol](../../docs/experiments/m4-distillation.md) to interpret what these contrasts can test.
 
 ## Did the hand load happen?
 
-Of 144 assigned-load episodes, only 15 reached a loaded interval. Of 24 assignments per controller, the counts were neutral 0, teacher 0, BC 4, temporal 1, single 7 and delay 3. All 288 loaded and paired control episodes eventually fell. Conditional survival for an unexposed group is undefined. The [exposure table](exposure.csv) and [force convention](../../docs/milestone-5.md) explain the denominator. The held-out starts remain sealed.
+Of 144 assigned-load episodes, only 15 reached a loaded interval. Of 24 assignments per controller, the counts were neutral 0, teacher 0, BC 4, temporal 1, single 7 and delay 3. All 288 loaded and paired control episodes eventually fell. Conditional survival for an unexposed group is undefined. The [exposure table](exposure.csv) and [force convention](../../docs/experiments/m5-stress.md) explain the denominator. The held-out starts remain sealed.
 
 ## What would strengthen external validity?
 

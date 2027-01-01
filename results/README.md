@@ -1,10 +1,47 @@
-# Pilot observations
+# Evidence by experiment
 
-[Walking transfer](../docs/walking.md) connects the update-480 M2 controller to new M3–M5 tests. Inspect [the report](walking/report.json) and use the WC entries in the reproduction tally.
+[Project](../README.md) · [Methods](../docs/experiments/README.md) · [Generate new evidence](../docs/engineering/reproduce.md)
+
+Start with `python3 -I -B -S scripts/first_result.py` in the repository root. Each checker below uses only Python 3.11–3.13 and the stored records. Replace `PATH` in `python3 -I -B -S PATH` with a linked script path. A recount verifies the recorded comparisons. Training and physics replay are separate tests.
+
+## From pilot failures to walking
+
+| Record | What to inspect | Checker or data |
+|---|---|---|
+| [Early pilots](#early-pilots) and [development](development/README.md) | The first 1.599 m plan fell on all four other starts. | [Diagnostic](diagnostics.html) |
+| [M1 horizon](m1/README.md) | Extending the horizon exposed 162 falls. Only 27/81 assigned pulses began at the short horizon versus 81/81 at the long one. | [results/m1/check_horizons.py](m1/check_horizons.py) |
+| [General commands](research/README.md) | Track the 16/20 fitted controller, motion-prior controls, failed transfer and stress grid. | [results/research/check.py](research/check.py) |
+| [Phase tracking](phase/README.md) | Compare task reward, tracking, plan playback and the motor-space pilot. | [results/phase/check.py](phase/check.py) |
+| [Delay](delay/README.md) | Hold the actor fixed while changing prediction, then compare fine-tuning on additional starts. | [results/delay/check.py](delay/check.py) |
+| [Paired training](../docs/engineering/backends.md) | The 2,250 anchored steps passed. On training states, 23/24,576 steps exceeded the velocity tolerance. | [Backend report](paired/backends/report.json) · [Solver controls](paired/backends/solver.json) |
+| [Sensitivity to seeds](uncertainty/README.md) | Inspect all 33 contrasts and their leave-one-seed-out ranges. | [results/uncertainty/check.py](uncertainty/check.py) |
+
+![General-command controller sensitivity, fall times for all nine arms and delivered hand loads](../docs/figures/general-command.png)
+
+## Information, transfer and recovery
+
+| Record | What to inspect | Checker or data |
+|---|---|---|
+| [M3 input audit](../docs/experiments/m3-access.md) | Changing an input fixed at zero throughout training changed an action by 0.17827. Sensitivity alone cannot establish learning. | [results/accountability/check.py](accountability/check.py) |
+| [Hand loads](../docs/experiments/m5-hand-loads.md) | Only 42/540 assigned loads began in the earlier stress grid. Check the controlled branches separately. | [Recovery report](recovery/report.json) |
+| [Connected walking study](../docs/experiments/m4-walking.md) | One update-480 teacher, 36 information trials, 84 transfer trials and 108 recovery branches. Six starts qualified for conditional recovery. | [Walking report](walking/report.json) |
+| [Three-teacher follow-up](replication/README.md) | Separate head selection from gait in 504 evaluations with six student fits. | [results/replication/check.py](replication/check.py) |
+
+## What repeated on Colab?
+
+| Record | What to inspect | Checker |
+|---|---|---|
+| [Hosted baseline](hosted/README.md) | M1 matched 324/324 endpoints. The separate Gym pilot changed 30/45 durations. | [results/hosted/check.py](hosted/check.py) |
+| [Three T4 pairs](t4/README.md) | All 1,080 frozen-actor records replayed on Ubuntu. The larger campaign stopped at 28/46 stages. | [results/t4/check.py](t4/check.py) |
+| [Exploratory push replay on Ubuntu](t4/push/README.md) | Six frozen T4 actors, 360 matched pushes and 360 additional unforced starts. The 720 rows include 240 previously reviewed seed-0 trials. | [results/t4/push/check.py](t4/push/check.py) |
+
+A second host, a different evaluator and a fresh training seed answer different questions. Rows overlap across these summaries. Do not add their denominators.
+
+## Early pilots
 
 **Neither experiment established a walking controller.** Both are short CPU runs. The useful result is a concrete example of why copying action vectors and controlling a body require separate tests. All comparisons below have one training seed. Repeated starts and perturbations are paired measurements, not independent training replications.
 
-## Gymnasium Humanoid-v5
+### Gymnasium Humanoid-v5
 
 [Settings and scores](baseline.json) · [All 45 episodes](baseline_episodes.json)
 
@@ -18,7 +55,7 @@ PPO received 4,096 environment steps. A feed-forward student fitted 1,024 exampl
 
 Every episode terminated. In the first row the clone approximately reproduced a weak teacher's duration. In the last row it lasted longer. This small sample cannot tell us whether delay helps. A policy can survive longer by moving less. Inspect signed speed and return for the same seed before interpreting duration.
 
-## Custom walk-and-reach model
+### Custom walk-and-reach model
 
 [Teacher](teacher.json) · [Student and export](student_metrics.json) · [162 episodes](episodes.json) · [Condition means](summary.json)
 
@@ -30,9 +67,9 @@ A [separate development check](probe_2.json) on five further starts (81–85) he
 
 Single-thread batch-one ONNX inference over 1,000 local CPU calls took 0.065 ms at the median and 0.121 ms at p95. These timings exclude observation construction, feedback, communication, physics and actuation. The measurements apply only to this small network on the test machine.
 
-## Reproduce the check
+### Reproduce the check
 
-Use the [installation instructions](../README.md). These commands recreate the short custom protocol. The notebook deliberately starts with a different, slightly larger no-prior run.
+Use the [installation instructions](../docs/engineering/reproduce.md#environment). These commands recreate the short custom protocol. The historical pilot notebook deliberately starts with a different, slightly larger no-prior run.
 
 ~~~bash
 python -m stridecheck teacher runs/check --batch 2 --horizon 4 --updates 1 --amp
@@ -46,4 +83,4 @@ python -m stridecheck verify runs/check
 
 The initial Windows CPU runs used Python 3.12, MuJoCo 3.3.7, Gymnasium 1.2.3 and Stable-Baselines3 2.7.1. The first baseline ran with NumPy 2.5.5. The custom study used NumPy 2.2.6 and JAX 0.6.2. The shared install now constrains NumPy below 2.3. Different builds and hardware can change trajectories. The JSON files are selected measurements, not restorable models.
 
-**Next decision.** Train without a motion prior. Check that the teacher beats neutral on command tracking and duration while staying within a predeclared reach tolerance on fresh starts. Only then spend a larger budget on distillation or reference motion.
+**Decision at the time.** Train without a motion prior. Check that the teacher beats neutral on command tracking and duration while staying within a predeclared reach tolerance on fresh starts. Only then spend a larger budget on distillation or reference motion.

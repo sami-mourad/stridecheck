@@ -20,7 +20,7 @@ Each cell gives clean / mixed gait passes out of 60. For each delay, subtract cl
 | 1 | 19 / 20 | 20 / 20 | 20 / 20 | −1 |
 | 2 | 14 / 13 | 10 / 14 | 11 / 12 | +2 |
 
-Each seed reused 20 starts. Without seed 2 the T4 change reverses sign. Seed 2 also supplies the four extra mixed passes at 20 ms. Three training seeds provide limited evidence for a delay-specific advantage. The separate [fixed-weight prediction experiment](../../README.md) asks whether forecasting at inference helps.
+Each seed reused 20 starts. Without seed 2, clean and mixed each pass 40/40 at 40 ms. At zero delay they pass 39/40 and 40/40. Only the **baseline-adjusted** contrast reverses sign, from +1/60 (+1.67 percentage points) to −1/40 (−2.5 points). Seed 2 also supplies the four extra mixed passes at 20 ms. Three training seeds provide limited evidence for a delay-specific advantage. The separate [fixed-weight prediction experiment](../../README.md) asks whether forecasting at inference helps.
 
 ## What changed across hosts?
 
@@ -28,7 +28,11 @@ The T4 executed MJX physics during training. Optimization, native forecasts and 
 
 The [episode table](episodes.csv) covers three seeds, two arms, nine delay and inference conditions, and 20 resets. Every row has the same initial state digest as its two CPU comparisons. Across 1,080 matched decisions, T4 training changed 170 gait outcomes versus MJX CPU training and 177 versus native training. Replaying the six fixed T4 actors on Ubuntu reproduced all 1,080 hosted native episode records. Hardware, package versions and numerical execution can all affect training. This comparison cannot assign a cause to a specific operation.
 
-The [M1 follow-up](../hosted/README.md) agreed on 324 endpoints. In the [connected walking study](../../docs/walking.md), both hosts used native CPU. The information, transfer and recovery files matched byte for byte across 36, 84 and 108 trials. The checker compares the recorded hosted hashes against those three Ubuntu files and their report. The private rerun contains the full traces and checkpoints. The [public receipt](evidence.json) identifies the historical source and return by digest.
+The [M1 follow-up](../hosted/README.md) agreed on 324 endpoints. In the [connected walking study](../../docs/experiments/m4-walking.md), both hosts used native CPU. The information, transfer and recovery files matched byte for byte across 36, 84 and 108 trials. The checker compares the recorded hosted hashes against those three Ubuntu files and their report. The private rerun contains the full traces and checkpoints. The [public receipt](evidence.json) identifies the historical source and return by digest.
+
+## What changed under a push?
+
+A [post hoc Ubuntu replay](push/README.md) reused the six fixed actors. On the calibrated 40 ms grid, clean passes dropped from 51 to 32 and mixed passes from 52 to 48 under the pulse. A similar difference in penalties occurred at zero delay. The comparison motivates a robustness hypothesis. It cannot establish a delay-specific mechanism or substitute for the separate M5 recovery protocol.
 
 ## What stopped the larger study?
 

@@ -20,9 +20,11 @@ jobs:
           cache-dependency-path: pyproject.toml
       - name: Verify hosted evidence without installed packages
         run: |
+          python3 -I -B -S scripts/check_links.py
           python3 -I -B -S scripts/first_result.py
           python3 -I -B -S results/hosted/check.py
           python3 -I -B -S results/t4/check.py
+          python3 -I -B -S results/t4/push/check.py
           python3 -I -B -S results/uncertainty/check.py
           python3 -I -B -S results/uncertainty/test_check.py
           python3 -I -B -S results/replication/check.py

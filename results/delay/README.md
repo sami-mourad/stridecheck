@@ -1,8 +1,8 @@
 # M2 · Delay results
 
-[How to run](../../docs/delay.md) · [Protocol](protocol.md) · [Prior phase results](../phase/README.md) · [Interpretation and literature](../../docs/literature.md)
+[How to run](../../docs/experiments/m2-delay.md) · [Protocol](protocol.md) · [Prior phase results](../phase/README.md) · [Interpretation and literature](../../docs/research/README.md)
 
-Run `python -I -S results/delay/check.py` from the root. The checker recounts the tables, verifies recorded digests and matches the earlier actor's outcomes. This checks the supplied evidence. Simulating the trajectories requires the [replay workflow](../../docs/release.md).
+Run `python -I -S results/delay/check.py` from the root. The checker recounts the tables, verifies recorded digests and matches the earlier actor's outcomes. This checks the supplied evidence. Simulating the trajectories requires the [replay workflow](../../docs/engineering/reproduce.md).
 
 ![Walk counts for the delay experiment](delay.png)
 
@@ -34,7 +34,7 @@ After seeing those results we tested a second rule. Leave seed 0 frozen at zero 
 
 ### Where did numerical agreement stop?
 
-The [one-step MJX check](parity.json) passed on 2,250 anchored transitions. After training seed 0 separately on the two backends, [389 of 565 trace hashes differed and 49 walk decisions changed](backends.json). That total includes checkpoint probes and controls. On the primary grid the MJX fit lost two clean passes. The [physics note](../../docs/mjx.md) explains why a transition check and a training comparison answer different questions.
+The [one-step MJX check](parity.json) passed on 2,250 anchored transitions. After training seed 0 separately on the two backends, [389 of 565 trace hashes differed and 49 walk decisions changed](backends.json). That total includes checkpoint probes and controls. On the primary grid the MJX fit lost two clean passes. The [physics note](../../docs/engineering/mjx.md) explains why a transition check and a training comparison answer different questions.
 
 ## Read the records
 

@@ -26,7 +26,7 @@ The [student](../../src/stridecheck/walking/student.py) fits a separate affine m
 
 **One failure to inspect.** On [donor 0](episodes-0.json), start 61007 at 40 ms, fit 11 picked the correct head and still fell at tick 144. It progressed 1.188 m with tracking RMSE 0.528 m/s. The teacher and fit 29 passed that same start. Across the 144 full-student episodes, the final head matched the delay every time. Four episodes ended early and four more missed the gait screen at the time cap. [Donor 1](episodes-1.json) and [donor 2](episodes-2.json) retain every failure too.
 
-The [gait screen](../../docs/gait.md) requires sustained alternating support, progress, low slip, tracking and survival. These straight-line episodes use one surface and no push. The experiment tests transfer across three existing policies under a fixed development protocol. It adds no new PPO training seeds, external test set, hardware results or recovery measurements.
+The [gait screen](../../docs/experiments/m2-gait.md) requires sustained alternating support, progress, low slip, tracking and survival. These straight-line episodes use one surface and no push. The experiment tests transfer across three existing policies under a fixed development protocol. It adds no new PPO training seeds, external test set, hardware results or recovery measurements.
 
 ## Verify or repeat
 
@@ -37,7 +37,7 @@ python3 -I -B -S results/replication/check.py
 python3 -I -B -S results/replication/test_check.py
 ```
 
-To refit and score with the [Ubuntu research environment](../../docs/release.md), choose a fresh destination. The runner writes measurements and model fingerprints only. The final check compares every episode and training ledger with this run. On another CPU use `--emit` on the checker to inspect recomputed contrasts if exact reproduction fails.
+To refit and score with the [Ubuntu research environment](../../docs/engineering/reproduce.md), choose a fresh destination. The runner writes measurements and model fingerprints only. The final check compares every episode and training ledger with this run. On another CPU use `--emit` on the checker to inspect recomputed contrasts if exact reproduction fails.
 
 ```bash
 D=runs/transfer-replication-01

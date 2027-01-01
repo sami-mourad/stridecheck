@@ -1,0 +1,49 @@
+{
+  "method": "post-hoc-matched-push-v1",
+  "training": "mjx-t4",
+  "scoring": "native-cpu",
+  "update": 640,
+  "inference": "calibrated",
+  "fits": [
+    {
+      "fit": 0,
+      "arm": "clean",
+      "plan_sha256": "298568404a59493e4fcda46278b5b3b0bbd63e70eedae9d57a11cded56902379",
+      "actor_sha256": "e54d11230837e7c214297ba800e830480c8953953698525a9dd57a58fd8d01d5"
+    },
+    {
+      "fit": 0,
+      "arm": "mixed",
+      "plan_sha256": "d41d3aecdd0f971678bd285c4c19fb9cf5d9ca6e8b9a50b309d3f5ddcbe20ec4",
+      "actor_sha256": "09ff2cfcee91c78a1d7eadc01ad2f3baccf10fd66b677c69784e58ceaa724649"
+    },
+    {
+      "fit": 1,
+      "arm": "clean",
+      "plan_sha256": "86a72fe1ab7e1a643509688f6a9468914f564dc06bc5988961db6d75736fb923",
+      "actor_sha256": "8fdd349c69e0bd95f942435aaa50f613b20caa57165c5960ea1048071d8331df"
+    },
+    {
+      "fit": 1,
+      "arm": "mixed",
+      "plan_sha256": "b5a282f811f89ea8c78e1a48a16f4aac7cbd8fb143c8017972b113ff1394af90",
+      "actor_sha256": "21ee5dbd001d6330b40f30594d98439914f4c816162b29b6613d475bd1f41f59"
+    },
+    {
+      "fit": 2,
+      "arm": "clean",
+      "plan_sha256": "0a715e940b9557ef7366f63dde707d9af375defc6d849a8b7f424d26a260de0f",
+      "actor_sha256": "dba8acae6f92770a6d40f7733ffded0a819c0eb7c091cceb59f043a90eb2f6a9"
+    },
+    {
+      "fit": 2,
+      "arm": "mixed",
+      "plan_sha256": "dde4f4e7ac03a626434b8bb7d16643250fee0c9835a27b087d06bfcd01df66f3",
+      "actor_sha256": "2b2a9407108062b2b72da4181f7d283a6b27080a86faea87b06347984c011f26"
+    }
+  ],
+  "paired_return_sha256": "d19c2cec628e771cc2cad7f7bb7235fa9a08aedbbdcfe5ff70790f78f1f057af",
+  "later_return_sha256": "63a94f803d099ab0487d57a3213a23cf585cd4b31dc895231076e55853385a5f",
+  "control_sha256": "d4b6e27bbc561b152311d84e1c71b80d46626b8475c2fc9003bf171223565a2f",
+  "episodes_sha256": "b497d5cad7c94ad49bf2c2ad118c770499fa201191054d2bd3edd58e8e0620c3"
+}

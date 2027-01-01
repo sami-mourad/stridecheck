@@ -20,7 +20,7 @@ Each cell below uses calibrated prediction and the same 20 starts per training s
 
 [All 33 contrasts](sensitivity.csv) include the nominal, clock-only and unaware controls. The rows marked `40-0` or `20-0` subtract the zero-delay gap within each training seed. The `mjx-minus-native` rows subtract matched native contrasts before computing spread. Each seed receives equal weight. Sample SD uses two degrees of freedom. Omission ranges describe sensitivity to these particular seeds and carry no confidence level.
 
-**Scope.** These are three matched training seeds, with 12 fitted policies and 2,160 evaluations on 20 reused development starts. Native MuJoCo scored every policy. Repeated starts, the nine evaluation settings and the two training simulators do not expand the number of training seeds. The [equal plant budgets](../../docs/paired.md) allow extra forecast work for mixed training. Ceiling effects, the reused grid and the [training simulator discrepancy](../../docs/backends.md) limit causal interpretation. A confirmatory study should freeze the zero-delay and delayed outcomes, checkpoint, forecast rule, seeds and fresh starts before fitting. This recount adds no new runs or GPU evidence.
+**Scope.** These are three matched training seeds, with 12 fitted policies and 2,160 evaluations on 20 reused development starts. Native MuJoCo scored every policy. Repeated starts, the nine evaluation settings and the two training simulators do not expand the number of training seeds. The [equal plant budgets](../../docs/experiments/m2-paired.md) allow extra forecast work for mixed training. Ceiling effects, the reused grid and the [training simulator discrepancy](../../docs/engineering/backends.md) limit causal interpretation. A confirmatory study should freeze the zero-delay and delayed outcomes, checkpoint, forecast rule, seeds and fresh starts before fitting. This recount adds no new runs or GPU evidence.
 
 ## Recount from the repository root
 
@@ -29,4 +29,4 @@ python3 -I -B -S results/uncertainty/check.py
 python3 -I -B -S results/uncertainty/test_check.py
 ```
 
-The standard-library checker verifies six [pair manifests](../paired/), CPU settings, budgets, common starts, no pushes, endpoint gait decisions and the published paired gains and losses. It regenerates the CSV in memory and compares its bytes. Add `--emit` to the first command to print the CSV. The tests include a changed budget, altered reset, invalid gait flag, push, duplicate and missing trial.
+The standard-library checker verifies six [pair manifests](../paired), CPU settings, budgets, common starts, no pushes, endpoint gait decisions and the published paired gains and losses. It regenerates the CSV in memory and compares its bytes. Add `--emit` to the first command to print the CSV. The tests include a changed budget, altered reset, invalid gait flag, push, duplicate and missing trial.
