@@ -1,20 +1,34 @@
 # StrideCheck
 
-**Can a simulated biped walk when its motor commands arrive 40 ms late?** Three trained policies failed all 60 trials. Forecasting the body state at command delivery raised that to **60/60 walks with the same frozen weights**. The forecast needs a calibrated simulator. How much of that behavior can a student recover with sensors and a clock?
+**Can training with motor delays help a simulated biped withstand a push?** In an exploratory replay at 40 ms of delay, PPO policies trained without delay passed 51/60 walks. Policies trained with mixed delays passed 52/60. A 60 ms push widened that one-walk gap to 16, with **32/60 vs. 48/60** gait passes.
 
-![Matched 40 ms replay from start 51004. The teacher finishes five seconds. The two students fall at 2.58 and 4.44 seconds.](docs/figures/transfer-replay.png)
+[**Download the 19-second replay (MP4)**](https://github.com/sami-mourad/stridecheck/releases/download/v0.1.1/StrideCheck-Push.mp4) · [Full comparison (PNG)](docs/figures/push-comparison.png) · [Trials and methods](results/t4/push/README.md)
+
+<p align="center">
+  <a href="https://github.com/sami-mourad/stridecheck/releases/download/v0.1.1/StrideCheck-Push.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="docs/figures/push-comparison.png">
+      <img src="docs/figures/push-replay.gif" width="640" alt="With a 40 ms motor delay, the same push makes the policy trained without delay fall at 2.68 s. The mixed-delay policy completes the five-second walk.">
+    </picture>
+  </a>
+</p>
+
+*One selected example, training seed 1 and start 1015.* Both policies finish without a push. The preview pauses to show the force, then holds the left policy’s final pose after its fall. The full video includes the unforced walks and the results across three training seeds and 20 shared starts.
 
 [Experiments M1–M5](docs/experiments/README.md) · [Engineering](docs/engineering/README.md) · [Research](docs/research/README.md) · [Reference](docs/reference/README.md) · [Results](results/README.md)
 
 ## Check the headline result
 
-From a checkout with Python 3.11–3.13, run this command. It needs no installation or GPU.
+Run these checks from a checkout with Python 3.11–3.13. They read stored trials and require no installation or GPU.
 
 ~~~bash
+python3 -I -B -S results/t4/push/check.py
 python3 -I -B -S scripts/first_result.py
 ~~~
 
-The checker matches training seed, reset and initial state across the recorded trials. It recounts the **0/60 → 60/60** change and the two student failures shown above. To generate new data, follow the [Ubuntu recipe](docs/engineering/reproduce.md) or [Colab instructions](notebooks/README.md#run-the-public-study-on-colab).
+The first command recounts the push comparison, including how sensitive the scores are to the velocity threshold. The second checks a **separate experiment** with three frozen walking policies. At 40 ms, forecasting the body state at command delivery raised gait passes from **0/60 to 60/60**. The forecast uses calibrated simulator state. How much can a student recover with sensors and a clock?
+
+To generate new data, follow the [Ubuntu recipe](docs/engineering/reproduce.md) or [Colab instructions](notebooks/README.md#run-the-public-study-on-colab).
 
 ## What the controller learned
 
@@ -34,7 +48,9 @@ Walking requires distance, alternating support, contact, slip and velocity check
 
 ## Where the students still fail
 
-The [teacher](docs/research/teacher-to-student.md) forecasts from simulator state. The students use 57 sensor channels and a reset clock, starting from standing with an empty motor queue. The first two students each passed 11/12 trials and fell on the same start. The figure shows this first study.
+The [teacher](docs/research/teacher-to-student.md) forecasts from simulator state. The students use 57 sensor channels and a reset clock, starting from standing with an empty motor queue. The first two students each passed 11/12 trials and fell on the same start. The replay shows that start alongside the teacher.
+
+![Matched 40 ms replay from start 51004. The teacher finishes five seconds. The two students fall at 2.58 and 4.44 seconds.](docs/figures/transfer-replay.png)
 
 ![The original walking study varies the delay estimate, closes the feedback loop and branches the same starts under force](docs/figures/walking-transfer.png)
 
@@ -42,7 +58,7 @@ The [three-teacher follow-up](results/replication/README.md) used eight fresh st
 
 ## Does training with delay help?
 
-A separate experiment trained clean and mixed-delay PPO policies for 640 updates, with 327,680 physical transitions per fit. Mixed training spent another 409,600 simulator ticks forecasting. The table gives **clean / mixed gait passes out of 60**, using the same native MuJoCo evaluator, three training seeds and 20 starts per seed.
+The experiment in the opening video trained clean and mixed-delay PPO policies for 640 updates, with 327,680 physical transitions per fit. Mixed training spent another 409,600 simulator ticks forecasting. The table gives **clean / mixed gait passes out of 60**, using the same native MuJoCo evaluator, three training seeds and 20 starts per seed.
 
 | Training backend | 0 ms | 20 ms | 40 ms |
 |---|---:|---:|---:|
@@ -52,7 +68,11 @@ A separate experiment trained clean and mixed-delay PPO policies for 640 updates
 
 The advantage depends on the backend and seed. On T4, omitting seed 2 leaves a tie at 40 ms and reverses the change in margin relative to zero delay. [Inspect the paired counts](results/t4/README.md) and [CPU sensitivity analysis](results/uncertainty/README.md).
 
-**A stronger lead is disturbance tolerance.** In an [exploratory Ubuntu replay](results/t4/push/README.md) of the six T4-trained policies, a short push reduced the 40 ms counts from 51 / 52 to **32 / 48**. Mixed training lost 15 fewer walks out of 60. The same difference appeared at zero delay. This motivates a fresh test across independent training seeds before attributing the effect to delay.
+**What changed under a push?** In an [exploratory Ubuntu replay](results/t4/push/README.md), the same six T4-trained policies used a calibrated predictor. Neither group trained with pushes. At 40 ms, the push cost the clean group 19 gait passes and the mixed group four. The same difference of 15 appeared at zero delay. This suggests testing disturbance tolerance on fresh training seeds before attributing the effect to delay.
+
+<p align="center">
+  <img src="docs/figures/push-comparison.png" width="480" alt="At 40 ms, gait passes out of 60 drop from 51 to 32 under force for training without delay, and from 52 to 48 for mixed-delay training.">
+</p>
 
 ## What reproduced across machines?
 
